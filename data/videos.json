@@ -1,0 +1,2729 @@
+{
+  "updatedAt": "2026-12-10T16:56:51+07:00",
+  "channels": {
+    "ruengmeeyoowa": {
+      "id": "ruengmeeyoowa",
+      "title": "เรื่อง...มีอยู่ว่า",
+      "avgViews": 661.1,
+      "totalFetched": 83,
+      "videos": [
+        {
+          "id": "iDOLKYCPuZY",
+          "title": "เรื่องมีอยู่ว่า... เครื่องวัดคลื่นมือสอง | เครื่องเปิดเองตอนตีสาม เส้นบนจอคือหัวใจของผม #shorts",
+          "publishedAt": "2026-12-10T05:00:32Z",
+          "thumbnail": "https://i.ytimg.com/vi/iDOLKYCPuZY/mqdefault.jpg",
+          "durationSec": 39,
+          "isShort": true,
+          "views": 526,
+          "likes": 10,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 526.0,
+          "outlier": 0.8,
+          "engRate": 1.9,
+          "dailyViews": {
+            "2026-12-10": 526
+          }
+        },
+        {
+          "id": "l_ONnjBt-6o",
+          "title": "เรื่องมีอยู่ว่า... เครื่องวัดคลื่นมือสอง | ตีสามมันเปิดเอง แล้ววัดหัวใจของผม",
+          "publishedAt": "2026-12-10T04:50:05Z",
+          "thumbnail": "https://i.ytimg.com/vi/l_ONnjBt-6o/mqdefault.jpg",
+          "durationSec": 717,
+          "isShort": false,
+          "views": 5,
+          "likes": 0,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 5.0,
+          "outlier": 0.01,
+          "engRate": 0.0,
+          "dailyViews": {
+            "2026-12-10": 5
+          }
+        },
+        {
+          "id": "OxkCYNwqiuM",
+          "title": "เรื่องมีอยู่ว่า... จักรเย็บผ้าของยาย | จักรของยายที่ตายแล้ว เดินเองทุกตีสอง แล้วเงานั้นหันมา #shorts",
+          "publishedAt": "2026-12-09T07:33:32Z",
+          "thumbnail": "https://i.ytimg.com/vi/OxkCYNwqiuM/mqdefault.jpg",
+          "durationSec": 39,
+          "isShort": true,
+          "views": 919,
+          "likes": 17,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 835.8,
+          "outlier": 1.39,
+          "engRate": 1.85,
+          "dailyViews": {
+            "2026-12-10": 919
+          }
+        },
+        {
+          "id": "twmA0UzuPrc",
+          "title": "เรื่องมีอยู่ว่า... จักรเย็บผ้าของยาย | ตีสองจักรของยายที่ตายแล้วเดินเอง เย็บเสื้อให้คนในบ้านทีละคน",
+          "publishedAt": "2026-12-09T04:50:37Z",
+          "thumbnail": "https://i.ytimg.com/vi/twmA0UzuPrc/mqdefault.jpg",
+          "durationSec": 775,
+          "isShort": false,
+          "views": 61,
+          "likes": 1,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 50.3,
+          "outlier": 0.09,
+          "engRate": 1.64,
+          "dailyViews": {
+            "2026-12-10": 61
+          }
+        },
+        {
+          "id": "O98Fj58HGho",
+          "title": "เรื่องมีอยู่ว่า... บ้านพักครู ตีสองสิบห้า | ตีสองสิบห้า เสียงเคาะรอบที่ 4 ย้ายมาอยู่ใต้เตียง #shorts",
+          "publishedAt": "2026-12-08T05:00:39Z",
+          "thumbnail": "https://i.ytimg.com/vi/O98Fj58HGho/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 980,
+          "likes": 23,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 444.3,
+          "outlier": 1.48,
+          "engRate": 2.35,
+          "dailyViews": {
+            "2026-12-10": 980
+          }
+        },
+        {
+          "id": "iMsokooeeRs",
+          "title": "เรื่องมีอยู่ว่า... บ้านพักครู ตีสองสิบห้า | ตื่นมาคืนเดิมซ้ำ ๆ ผีเคาะประตูเข้าใกล้ขึ้นทุกรอบ",
+          "publishedAt": "2026-12-08T04:50:00Z",
+          "thumbnail": "https://i.ytimg.com/vi/iMsokooeeRs/mqdefault.jpg",
+          "durationSec": 703,
+          "isShort": false,
+          "views": 55,
+          "likes": 0,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 24.9,
+          "outlier": 0.08,
+          "engRate": 0.0,
+          "dailyViews": {
+            "2026-12-10": 55
+          }
+        },
+        {
+          "id": "rxXAMcwFgdo",
+          "title": "เรื่องมีอยู่ว่า... เพื่อนโต๊ะข้าง ๆ ไม่เคยกินข้าว | หิวหมูดิบกลางดึก ยายยืนอยู่ข้างหลัง #shorts",
+          "publishedAt": "2026-12-07T07:47:20Z",
+          "thumbnail": "https://i.ytimg.com/vi/rxXAMcwFgdo/mqdefault.jpg",
+          "durationSec": 39,
+          "isShort": true,
+          "views": 938,
+          "likes": 24,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 303.6,
+          "outlier": 1.42,
+          "engRate": 2.56,
+          "dailyViews": {
+            "2026-12-10": 938
+          }
+        },
+        {
+          "id": "25X5olZZhgA",
+          "title": "เรื่องมีอยู่ว่า... ผู้ดูแลคนที่ห้า | อย่ากินข้าวที่ยายให้ ผู้ดูแลคนก่อนคลานลงมาจากเพดาน #shorts",
+          "publishedAt": "2026-12-07T05:00:15Z",
+          "thumbnail": "https://i.ytimg.com/vi/25X5olZZhgA/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 536,
+          "likes": 21,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 167.2,
+          "outlier": 0.81,
+          "engRate": 3.92,
+          "dailyViews": {
+            "2026-12-10": 536
+          }
+        },
+        {
+          "id": "vVqvDc-uO-Q",
+          "title": "เรื่องมีอยู่ว่า... ผู้ดูแลคนที่ห้า | งานดูแลยายเงินเดือน 35,000 แต่คนก่อน ๆ ไม่มีใครได้กลับบ้าน",
+          "publishedAt": "2026-12-07T04:50:19Z",
+          "thumbnail": "https://i.ytimg.com/vi/vVqvDc-uO-Q/mqdefault.jpg",
+          "durationSec": 660,
+          "isShort": false,
+          "views": 76,
+          "likes": 1,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 23.7,
+          "outlier": 0.11,
+          "engRate": 1.32,
+          "dailyViews": {
+            "2026-12-10": 76
+          }
+        },
+        {
+          "id": "vlyvWKiWMwU",
+          "title": "เรื่องมีอยู่ว่า... รวมเรื่องผี 4 เรื่องรวด | ฟังยาว เสาเรือน โต๊ะข้าง ๆ บวชเจ็ดคืน หอพักชาย",
+          "publishedAt": "2026-12-06T12:00:37Z",
+          "thumbnail": "https://i.ytimg.com/vi/vlyvWKiWMwU/mqdefault.jpg",
+          "durationSec": 2878,
+          "isShort": false,
+          "views": 213,
+          "likes": 0,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 54.4,
+          "outlier": 0.32,
+          "engRate": 0.0,
+          "dailyViews": {
+            "2026-12-10": 213
+          }
+        },
+        {
+          "id": "fjbFpu9t1XQ",
+          "title": "เรื่องมีอยู่ว่า... กระเป๋าไร้เจ้าของ เบอร์ 0419 | เครื่องรับไม่มีถ่าน แต่ดังทุกตีสามสิบเก้า #shorts",
+          "publishedAt": "2026-12-06T11:30:05Z",
+          "thumbnail": "https://i.ytimg.com/vi/fjbFpu9t1XQ/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 959,
+          "likes": 11,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 243.7,
+          "outlier": 1.45,
+          "engRate": 1.15,
+          "dailyViews": {
+            "2026-12-10": 959
+          }
+        },
+        {
+          "id": "zhV8oRY00LA",
+          "title": "เรื่องมีอยู่ว่า... กระเป๋าไร้เจ้าของ เบอร์ 0419 | ประมูลกระเป๋าได้เครื่องรับไม่มีถ่าน แต่ดังทุกตีสาม",
+          "publishedAt": "2026-12-06T11:00:01Z",
+          "thumbnail": "https://i.ytimg.com/vi/zhV8oRY00LA/mqdefault.jpg",
+          "durationSec": 852,
+          "isShort": false,
+          "views": 145,
+          "likes": 0,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 36.7,
+          "outlier": 0.22,
+          "engRate": 0.0,
+          "dailyViews": {
+            "2026-12-10": 145
+          }
+        },
+        {
+          "id": "sQWQvjdKmQM",
+          "title": "เรื่องมีอยู่ว่า... กฎหอพักชายตึก 7 | ห้ามเปิดประตูหลังเที่ยงคืน ต่อให้เสียงเหมือนรูมเมท",
+          "publishedAt": "2026-12-06T04:50:25Z",
+          "thumbnail": "https://i.ytimg.com/vi/sQWQvjdKmQM/mqdefault.jpg",
+          "durationSec": 606,
+          "isShort": false,
+          "views": 32,
+          "likes": 0,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 7.6,
+          "outlier": 0.05,
+          "engRate": 0.0,
+          "dailyViews": {
+            "2026-12-10": 32
+          }
+        },
+        {
+          "id": "sBfURbo_m3I",
+          "title": "เรื่องมีอยู่ว่า... บวชเจ็ดคืนที่วัดป่า | ตีสี่ทุกคืน มีเสียงมาขอน้ำหน้ากุฏิ ห้ามให้น้ำมัน #shorts",
+          "publishedAt": "2026-12-05T11:30:01Z",
+          "thumbnail": "https://i.ytimg.com/vi/sBfURbo_m3I/mqdefault.jpg",
+          "durationSec": 39,
+          "isShort": true,
+          "views": 1438,
+          "likes": 32,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 291.4,
+          "outlier": 2.18,
+          "engRate": 2.29,
+          "dailyViews": {
+            "2026-12-10": 1438
+          }
+        },
+        {
+          "id": "Qh8cq0gHU38",
+          "title": "เรื่องมีอยู่ว่า... บวชเจ็ดคืนที่วัดป่า | ตีสี่ทุกคืน มีเสียงขอน้ำหน้ากุฏิ แต่ห้ามให้น้ำมัน",
+          "publishedAt": "2026-12-05T11:00:08Z",
+          "thumbnail": "https://i.ytimg.com/vi/Qh8cq0gHU38/mqdefault.jpg",
+          "durationSec": 814,
+          "isShort": false,
+          "views": 88,
+          "likes": 1,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 17.8,
+          "outlier": 0.13,
+          "engRate": 1.14,
+          "dailyViews": {
+            "2026-12-10": 88
+          }
+        },
+        {
+          "id": "FKBGCKUznOs",
+          "title": "เรื่องมีอยู่ว่า... เพื่อนโต๊ะข้าง ๆ ไม่เคยกินข้าว | ปอบในออฟฟิศ ทั้งแผนกป่วยทีละคน",
+          "publishedAt": "2026-12-05T04:50:37Z",
+          "thumbnail": "https://i.ytimg.com/vi/FKBGCKUznOs/mqdefault.jpg",
+          "durationSec": 648,
+          "isShort": false,
+          "views": 68,
+          "likes": 3,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 13.0,
+          "outlier": 0.1,
+          "engRate": 4.41,
+          "dailyViews": {
+            "2026-12-10": 68
+          }
+        },
+        {
+          "id": "BDaMrTcmrjE",
+          "title": "เรื่องมีอยู่ว่า... รวมเรื่องผี 4 เรื่องรวด | ฟังยาว เรือข้ามฟาก ร้านถ่ายรูป ข้อความแม่ กล้องหน้ารถ",
+          "publishedAt": "2026-12-04T14:00:30Z",
+          "thumbnail": "https://i.ytimg.com/vi/BDaMrTcmrjE/mqdefault.jpg",
+          "durationSec": 3109,
+          "isShort": false,
+          "views": 495,
+          "likes": 3,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 84.9,
+          "outlier": 0.75,
+          "engRate": 0.61,
+          "dailyViews": {
+            "2026-12-10": 495
+          }
+        },
+        {
+          "id": "Rvwd6S15Q_Y",
+          "title": "เรื่องมีอยู่ว่า... เสาเรือนต้นที่สิบเอ็ด | แบบเรือนมีเสาสิบต้น แต่ทุกเช้าเรานับได้สิบเอ็ด #shorts",
+          "publishedAt": "2026-12-04T11:30:29Z",
+          "thumbnail": "https://i.ytimg.com/vi/Rvwd6S15Q_Y/mqdefault.jpg",
+          "durationSec": 33,
+          "isShort": true,
+          "views": 1019,
+          "likes": 13,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 171.7,
+          "outlier": 1.54,
+          "engRate": 1.28,
+          "dailyViews": {
+            "2026-12-10": 1019
+          }
+        },
+        {
+          "id": "GViEuJUOGQA",
+          "title": "เรื่องมีอยู่ว่า... เสาเรือนต้นที่สิบเอ็ด | รื้อเรือนไทยร้อยปี แบบมีเสาสิบต้น แต่ทุกเช้านับได้สิบเอ็ด",
+          "publishedAt": "2026-12-04T11:00:11Z",
+          "thumbnail": "https://i.ytimg.com/vi/GViEuJUOGQA/mqdefault.jpg",
+          "durationSec": 812,
+          "isShort": false,
+          "views": 53,
+          "likes": 3,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 8.9,
+          "outlier": 0.08,
+          "engRate": 5.66,
+          "dailyViews": {
+            "2026-12-10": 53
+          }
+        },
+        {
+          "id": "RZpPhYpaqQI",
+          "title": "เรื่องมีอยู่ว่า... กล้องหน้ารถมือสอง | คลิปที่ลบไม่ออก รถคันนี้เคยชนคนแล้วหนี",
+          "publishedAt": "2026-12-04T04:50:10Z",
+          "thumbnail": "https://i.ytimg.com/vi/RZpPhYpaqQI/mqdefault.jpg",
+          "durationSec": 660,
+          "isShort": false,
+          "views": 17,
+          "likes": 2,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 2.7,
+          "outlier": 0.03,
+          "engRate": 11.76,
+          "dailyViews": {
+            "2026-12-10": 17
+          }
+        },
+        {
+          "id": "PxUBRfUH7rE",
+          "title": "เรื่องมีอยู่ว่า... รวมเรื่องผี 4 เรื่องรวด | ฟังยาว บ้านยายพิณ เตียง 4 ร้านตัดผม ออเดอร์ตีสาม",
+          "publishedAt": "2026-12-03T14:00:10Z",
+          "thumbnail": "https://i.ytimg.com/vi/PxUBRfUH7rE/mqdefault.jpg",
+          "durationSec": 3211,
+          "isShort": false,
+          "views": 1063,
+          "likes": 12,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 155.6,
+          "outlier": 1.61,
+          "engRate": 1.13,
+          "dailyViews": {
+            "2026-12-10": 1063
+          }
+        },
+        {
+          "id": "dmscMB-jQQs",
+          "title": "เรื่องมีอยู่ว่า... ข้อความเสียงจากแม่ | แม่ที่ตายแล้วยืนเรียกหน้ารั้ว น้องจะวิ่งลงไปเปิด #shorts",
+          "publishedAt": "2026-12-03T13:00:30Z",
+          "thumbnail": "https://i.ytimg.com/vi/dmscMB-jQQs/mqdefault.jpg",
+          "durationSec": 39,
+          "isShort": true,
+          "views": 1133,
+          "likes": 34,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 164.9,
+          "outlier": 1.71,
+          "engRate": 3.0,
+          "dailyViews": {
+            "2026-12-10": 1133
+          }
+        },
+        {
+          "id": "Zh3jFHxUiAA",
+          "title": "เรื่องมีอยู่ว่า... ข้อความเสียงจากแม่ | โทรหาน้าตอนตีสาม ริงโทนดังอยู่หน้าประตู #shorts",
+          "publishedAt": "2026-12-03T09:00:12Z",
+          "thumbnail": "https://i.ytimg.com/vi/Zh3jFHxUiAA/mqdefault.jpg",
+          "durationSec": 38,
+          "isShort": true,
+          "views": 1118,
+          "likes": 26,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 158.8,
+          "outlier": 1.69,
+          "engRate": 2.33,
+          "dailyViews": {
+            "2026-12-10": 1118
+          }
+        },
+        {
+          "id": "AHircNK-QpA",
+          "title": "เรื่องมีอยู่ว่า... ข้อความเสียงจากแม่ | แม่ตายไป 7 วัน แต่ตีสามยังส่ง LINE มาว่าอย่าเปิด #shorts",
+          "publishedAt": "2026-12-03T05:00:38Z",
+          "thumbnail": "https://i.ytimg.com/vi/AHircNK-QpA/mqdefault.jpg",
+          "durationSec": 39,
+          "isShort": true,
+          "views": 478,
+          "likes": 19,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 66.3,
+          "outlier": 0.72,
+          "engRate": 3.97,
+          "dailyViews": {
+            "2026-12-10": 478
+          }
+        },
+        {
+          "id": "O3ZzO2S7C_Q",
+          "title": "เรื่องมีอยู่ว่า... ข้อความเสียงจากแม่ | แม่ตายไป 7 วัน แต่ยังส่ง LINE มาว่าอย่าเปิดประตูให้แม่",
+          "publishedAt": "2026-12-03T04:50:12Z",
+          "thumbnail": "https://i.ytimg.com/vi/O3ZzO2S7C_Q/mqdefault.jpg",
+          "durationSec": 620,
+          "isShort": false,
+          "views": 41,
+          "likes": 1,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 5.7,
+          "outlier": 0.06,
+          "engRate": 2.44,
+          "dailyViews": {
+            "2026-12-10": 41
+          }
+        },
+        {
+          "id": "8CNkUN3mACI",
+          "title": "เรื่องมีอยู่ว่า... ร้านตัดผมห้ามมองกระจก | ในกระจกร้านตัดผม มีชายแก่ทาบมือเคาะทุกคืน #shorts",
+          "publishedAt": "2026-12-02T13:00:39Z",
+          "thumbnail": "https://i.ytimg.com/vi/8CNkUN3mACI/mqdefault.jpg",
+          "durationSec": 39,
+          "isShort": true,
+          "views": 933,
+          "likes": 25,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 118.5,
+          "outlier": 1.41,
+          "engRate": 2.68,
+          "dailyViews": {
+            "2026-12-10": 933
+          }
+        },
+        {
+          "id": "hu-Iv2cm1bQ",
+          "title": "เรื่องมีอยู่ว่า... ร้านตัดผมห้ามมองกระจก | เผลอกวาดผมก่อนฟ้าสาง เจ้าของผมที่ตายแล้วมาทวงคืน #shorts",
+          "publishedAt": "2026-12-02T09:00:17Z",
+          "thumbnail": "https://i.ytimg.com/vi/hu-Iv2cm1bQ/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 12,
+          "likes": 1,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 1.5,
+          "outlier": 0.02,
+          "engRate": 8.33,
+          "dailyViews": {
+            "2026-12-10": 12
+          }
+        },
+        {
+          "id": "yVPPCIV_GBs",
+          "title": "เรื่องมีอยู่ว่า... ร้านตัดผมห้ามมองกระจก | ลูกค้าเงยมองกระจกตอนโกนคอ เงาของเขาไม่หันตาม #shorts",
+          "publishedAt": "2026-12-02T05:00:13Z",
+          "thumbnail": "https://i.ytimg.com/vi/yVPPCIV_GBs/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 78,
+          "likes": 1,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 9.5,
+          "outlier": 0.12,
+          "engRate": 1.28,
+          "dailyViews": {
+            "2026-12-10": 78
+          }
+        },
+        {
+          "id": "iDC6OAjbYZ4",
+          "title": "เรื่องมีอยู่ว่า... ร้านตัดผมห้ามมองกระจก | ตอนช่างจ่อมีดโกนที่คอ ห้ามเงยหน้ามองกระจก",
+          "publishedAt": "2026-12-02T04:50:00Z",
+          "thumbnail": "https://i.ytimg.com/vi/iDC6OAjbYZ4/mqdefault.jpg",
+          "durationSec": 769,
+          "isShort": false,
+          "views": 136,
+          "likes": 3,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 16.6,
+          "outlier": 0.21,
+          "engRate": 2.21,
+          "dailyViews": {
+            "2026-12-10": 136
+          }
+        },
+        {
+          "id": "B3J6ut6bYJI",
+          "title": "เรื่องมีอยู่ว่า... กฎเฝ้าไข้ เตียง 4 | หลังม่านที่ห้ามเปิด มีเสียงกระซิบว่า อย่าเชื่อมัน #shorts",
+          "publishedAt": "2026-12-01T13:00:21Z",
+          "thumbnail": "https://i.ytimg.com/vi/B3J6ut6bYJI/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 315,
+          "likes": 6,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 35.5,
+          "outlier": 0.48,
+          "engRate": 1.9,
+          "dailyViews": {
+            "2026-12-10": 315
+          }
+        },
+        {
+          "id": "JRtE7PxMvXY",
+          "title": "เรื่องมีอยู่ว่า... กฎเฝ้าไข้ เตียง 4 | ผู้หญิงเท้าเปล่ายื่นน้ำให้ แก้วนั้นมีแต่ขี้เถ้า #shorts",
+          "publishedAt": "2026-12-01T09:00:20Z",
+          "thumbnail": "https://i.ytimg.com/vi/JRtE7PxMvXY/mqdefault.jpg",
+          "durationSec": 37,
+          "isShort": true,
+          "views": 772,
+          "likes": 32,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 85.4,
+          "outlier": 1.17,
+          "engRate": 4.15,
+          "dailyViews": {
+            "2026-12-10": 772
+          }
+        },
+        {
+          "id": "P2MvZXwAlNE",
+          "title": "เรื่องมีอยู่ว่า... กฎเฝ้าไข้ เตียง 4 | ญาติบอกชื่อจริงคนไข้ตอนตีสอง เช้ามาเตียงว่างเปล่า #shorts",
+          "publishedAt": "2026-12-01T05:00:26Z",
+          "thumbnail": "https://i.ytimg.com/vi/P2MvZXwAlNE/mqdefault.jpg",
+          "durationSec": 38,
+          "isShort": true,
+          "views": 143,
+          "likes": 5,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 15.5,
+          "outlier": 0.22,
+          "engRate": 3.5,
+          "dailyViews": {
+            "2026-12-10": 143
+          }
+        },
+        {
+          "id": "jQXPSv_kp3I",
+          "title": "เรื่องมีอยู่ว่า... กฎเฝ้าไข้ เตียง 4 | ตีสองมีคนเข็นรถมาถามชื่อคนไข้ ห้ามบอกชื่อจริง",
+          "publishedAt": "2026-12-01T04:50:14Z",
+          "thumbnail": "https://i.ytimg.com/vi/jQXPSv_kp3I/mqdefault.jpg",
+          "durationSec": 674,
+          "isShort": false,
+          "views": 61,
+          "likes": 2,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 6.6,
+          "outlier": 0.09,
+          "engRate": 3.28,
+          "dailyViews": {
+            "2026-12-10": 61
+          }
+        },
+        {
+          "id": "xm_zs4Tm6Mo",
+          "title": "เรื่องมีอยู่ว่า... รวมเรื่องผี 4 เรื่องรวด | ฟังยาว 1 ชั่วโมง ลิฟต์ ศาลหอพัก ใบเช็กชื่อ เสียงตามสาย",
+          "publishedAt": "2026-11-30T14:00:23Z",
+          "thumbnail": "https://i.ytimg.com/vi/xm_zs4Tm6Mo/mqdefault.jpg",
+          "durationSec": 3536,
+          "isShort": false,
+          "views": 1158,
+          "likes": 7,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 117.8,
+          "outlier": 1.75,
+          "engRate": 0.6,
+          "dailyViews": {
+            "2026-12-10": 1158
+          }
+        },
+        {
+          "id": "_cKGzLH-2UY",
+          "title": "เรื่องมีอยู่ว่า... ออเดอร์ตีสาม | ในกระจกมองหลัง มีหญิงชราตัวดำยืนชิดหลังไรเดอร์ #shorts",
+          "publishedAt": "2026-11-30T13:00:35Z",
+          "thumbnail": "https://i.ytimg.com/vi/_cKGzLH-2UY/mqdefault.jpg",
+          "durationSec": 37,
+          "isShort": true,
+          "views": 182,
+          "likes": 12,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 18.4,
+          "outlier": 0.28,
+          "engRate": 6.59,
+          "dailyViews": {
+            "2026-12-10": 182
+          }
+        },
+        {
+          "id": "pIi8PGvKWPk",
+          "title": "เรื่องมีอยู่ว่า... ออเดอร์ตีสาม | ได้ยินเสียงเรียก \"ลูก\" ข้างหลัง ห้ามหันไปมองเด็ดขาด #shorts",
+          "publishedAt": "2026-11-30T09:00:30Z",
+          "thumbnail": "https://i.ytimg.com/vi/pIi8PGvKWPk/mqdefault.jpg",
+          "durationSec": 39,
+          "isShort": true,
+          "views": 165,
+          "likes": 5,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 16.4,
+          "outlier": 0.25,
+          "engRate": 3.03,
+          "dailyViews": {
+            "2026-12-10": 165
+          }
+        },
+        {
+          "id": "OClVQ_wgye8",
+          "title": "เรื่องมีอยู่ว่า... ออเดอร์ตีสาม | ไรเดอร์โทรกลับเบอร์ลูกค้า แล้วหายไปทั้งคนทั้งรถ #shorts",
+          "publishedAt": "2026-11-30T05:00:31Z",
+          "thumbnail": "https://i.ytimg.com/vi/OClVQ_wgye8/mqdefault.jpg",
+          "durationSec": 36,
+          "isShort": true,
+          "views": 132,
+          "likes": 5,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 12.9,
+          "outlier": 0.2,
+          "engRate": 3.79,
+          "dailyViews": {
+            "2026-12-10": 132
+          }
+        },
+        {
+          "id": "Sqt8Z2PyHso",
+          "title": "เรื่องมีอยู่ว่า... ออเดอร์ตีสาม | ออเดอร์ข้าวต้มส่งตึกร้างทุกคืน ห้ามโทรกลับเด็ดขาด",
+          "publishedAt": "2026-11-30T04:50:32Z",
+          "thumbnail": "https://i.ytimg.com/vi/Sqt8Z2PyHso/mqdefault.jpg",
+          "durationSec": 880,
+          "isShort": false,
+          "views": 157,
+          "likes": 1,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 15.4,
+          "outlier": 0.24,
+          "engRate": 0.64,
+          "dailyViews": {
+            "2026-12-10": 157
+          }
+        },
+        {
+          "id": "0ZplCKW53sw",
+          "title": "เรื่องมีอยู่ว่า... ลิฟต์หยุดชั้น 13 | ในกระจกลิฟต์มีคนยืนข้างหลัง แต่ในลิฟต์มีเขาคนเดียว #shorts",
+          "publishedAt": "2026-11-29T13:00:18Z",
+          "thumbnail": "https://i.ytimg.com/vi/0ZplCKW53sw/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 399,
+          "likes": 19,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 36.7,
+          "outlier": 0.6,
+          "engRate": 4.76,
+          "dailyViews": {
+            "2026-12-10": 399
+          }
+        },
+        {
+          "id": "b_QfxSDPELc",
+          "title": "เรื่องมีอยู่ว่า... ลิฟต์หยุดชั้น 13 | ลิฟต์หยุดชั้นที่ไม่มีเลข มีเสียงเรียกชื่อจากความมืด #shorts",
+          "publishedAt": "2026-11-29T09:00:00Z",
+          "thumbnail": "https://i.ytimg.com/vi/b_QfxSDPELc/mqdefault.jpg",
+          "durationSec": 39,
+          "isShort": true,
+          "views": 479,
+          "likes": 22,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 43.4,
+          "outlier": 0.72,
+          "engRate": 4.59,
+          "dailyViews": {
+            "2026-12-10": 479
+          }
+        },
+        {
+          "id": "fR3r_9TXRiU",
+          "title": "เรื่องมีอยู่ว่า... ร้านถ่ายรูปติดบัตร | รูปแรกเห็นเงาไกล ๆ รูปที่สี่... เห็นหน้าเธอเต็มตา #shorts",
+          "publishedAt": "2026-11-28T13:00:17Z",
+          "thumbnail": "https://i.ytimg.com/vi/fR3r_9TXRiU/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 326,
+          "likes": 5,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 27.5,
+          "outlier": 0.49,
+          "engRate": 1.53,
+          "dailyViews": {
+            "2026-12-10": 326
+          }
+        },
+        {
+          "id": "zN2OuyamOOg",
+          "title": "เรื่องมีอยู่ว่า... ร้านถ่ายรูปติดบัตร | ห้ามส่งรูปที่มีเงาคน แต่ซองดันสลับกัน #shorts",
+          "publishedAt": "2026-11-28T09:00:16Z",
+          "thumbnail": "https://i.ytimg.com/vi/zN2OuyamOOg/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 571,
+          "likes": 10,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 47.4,
+          "outlier": 0.86,
+          "engRate": 1.75,
+          "dailyViews": {
+            "2026-12-10": 571
+          }
+        },
+        {
+          "id": "Th618Bdjtlg",
+          "title": "เรื่องมีอยู่ว่า... ร้านถ่ายรูปติดบัตร | รูปติดบัตรใบนี้ มีคนเกินมายืนข้างหลังลูกค้า #shorts",
+          "publishedAt": "2026-11-28T05:00:21Z",
+          "thumbnail": "https://i.ytimg.com/vi/Th618Bdjtlg/mqdefault.jpg",
+          "durationSec": 37,
+          "isShort": true,
+          "views": 173,
+          "likes": 4,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 14.2,
+          "outlier": 0.26,
+          "engRate": 2.31,
+          "dailyViews": {
+            "2026-12-10": 173
+          }
+        },
+        {
+          "id": "cQnfeLrT9SI",
+          "title": "เรื่องมีอยู่ว่า... ร้านถ่ายรูปติดบัตร | รูปไหนมีคนเกินมา ห้ามส่งให้ลูกค้า ต้องเผาทิ้ง",
+          "publishedAt": "2026-11-28T04:50:05Z",
+          "thumbnail": "https://i.ytimg.com/vi/cQnfeLrT9SI/mqdefault.jpg",
+          "durationSec": 929,
+          "isShort": false,
+          "views": 82,
+          "likes": 0,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 6.7,
+          "outlier": 0.12,
+          "engRate": 0.0,
+          "dailyViews": {
+            "2026-12-10": 82
+          }
+        },
+        {
+          "id": "68xEgrBB6l8",
+          "title": "เรื่องมีอยู่ว่า... เรือข้ามฟากเที่ยวสุดท้าย | ห้ามมองลงน้ำตอนเรืออยู่กลางแม่น้ำ #shorts",
+          "publishedAt": "2026-11-27T13:00:25Z",
+          "thumbnail": "https://i.ytimg.com/vi/68xEgrBB6l8/mqdefault.jpg",
+          "durationSec": 43,
+          "isShort": true,
+          "views": 761,
+          "likes": 18,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 59.1,
+          "outlier": 1.15,
+          "engRate": 2.37,
+          "dailyViews": {
+            "2026-12-10": 761
+          }
+        },
+        {
+          "id": "jk7nT6AX3kg",
+          "title": "เรื่องมีอยู่ว่า... เรือข้ามฟากเที่ยวสุดท้าย | กฎข้อสอง ห้ามรับเหรียญที่เปียกน้ำ #shorts",
+          "publishedAt": "2026-11-27T09:00:04Z",
+          "thumbnail": "https://i.ytimg.com/vi/jk7nT6AX3kg/mqdefault.jpg",
+          "durationSec": 46,
+          "isShort": true,
+          "views": 304,
+          "likes": 8,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 23.3,
+          "outlier": 0.46,
+          "engRate": 2.63,
+          "dailyViews": {
+            "2026-12-10": 304
+          }
+        },
+        {
+          "id": "ymBGaKiV1aY",
+          "title": "เรื่องมีอยู่ว่า... เรือข้ามฟากเที่ยวสุดท้าย | ขึ้นเรือ 7 คน ลงมา 8 คน #shorts",
+          "publishedAt": "2026-11-27T05:00:32Z",
+          "thumbnail": "https://i.ytimg.com/vi/ymBGaKiV1aY/mqdefault.jpg",
+          "durationSec": 32,
+          "isShort": true,
+          "views": 197,
+          "likes": 3,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 14.9,
+          "outlier": 0.3,
+          "engRate": 1.52,
+          "dailyViews": {
+            "2026-12-10": 197
+          }
+        },
+        {
+          "id": "ylzfUO4RZuQ",
+          "title": "เรื่องมีอยู่ว่า... เรือข้ามฟากเที่ยวสุดท้าย | ขึ้นเรือ 7 คน แต่ลงมา 8 คน ห้ามทักคนที่เกิน",
+          "publishedAt": "2026-11-27T04:50:14Z",
+          "thumbnail": "https://i.ytimg.com/vi/ylzfUO4RZuQ/mqdefault.jpg",
+          "durationSec": 902,
+          "isShort": false,
+          "views": 121,
+          "likes": 2,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 9.2,
+          "outlier": 0.18,
+          "engRate": 1.65,
+          "dailyViews": {
+            "2026-12-10": 121
+          }
+        },
+        {
+          "id": "rYV5xN6FxZA",
+          "title": "เรื่องมีอยู่ว่า... น้ำแดงหน้าศาลหอพัก | เสียงเพื่อนขอให้เปิดประตู แต่ใต้ประตูเป็นเท้าเด็ก #shorts",
+          "publishedAt": "2026-11-26T13:00:12Z",
+          "thumbnail": "https://i.ytimg.com/vi/rYV5xN6FxZA/mqdefault.jpg",
+          "durationSec": 38,
+          "isShort": true,
+          "views": 1091,
+          "likes": 20,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 78.6,
+          "outlier": 1.65,
+          "engRate": 1.83,
+          "dailyViews": {
+            "2026-12-10": 1091
+          }
+        },
+        {
+          "id": "JasFAAqO27w",
+          "title": "เรื่องมีอยู่ว่า... น้ำแดงหน้าศาลหอพัก | ลืมวางน้ำแดงคืนเดียว เช้ามามีแก้วว่างวางหน้าห้อง #shorts",
+          "publishedAt": "2026-11-26T09:00:27Z",
+          "thumbnail": "https://i.ytimg.com/vi/JasFAAqO27w/mqdefault.jpg",
+          "durationSec": 39,
+          "isShort": true,
+          "views": 1019,
+          "likes": 11,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 72.6,
+          "outlier": 1.54,
+          "engRate": 1.08,
+          "dailyViews": {
+            "2026-12-10": 1019
+          }
+        },
+        {
+          "id": "IQexJe9JNwM",
+          "title": "เรื่องมีอยู่ว่า... น้ำแดงหน้าศาลหอพัก | ตีหนึ่ง เสียงเพื่อนเคาะประตู แต่เพื่อนหลับอยู่ข้าง ๆ #shorts",
+          "publishedAt": "2026-11-26T05:00:35Z",
+          "thumbnail": "https://i.ytimg.com/vi/IQexJe9JNwM/mqdefault.jpg",
+          "durationSec": 36,
+          "isShort": true,
+          "views": 1029,
+          "likes": 20,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 72.4,
+          "outlier": 1.56,
+          "engRate": 1.94,
+          "dailyViews": {
+            "2026-12-10": 1029
+          }
+        },
+        {
+          "id": "jCQ4LuoWPDg",
+          "title": "เรื่องมีอยู่ว่า... น้ำแดงหน้าศาลหอพัก | เสียงเพื่อนเคาะประตูตอนตีหนึ่ง แต่เพื่อนหลับอยู่ข้าง ๆ",
+          "publishedAt": "2026-11-26T04:50:10Z",
+          "thumbnail": "https://i.ytimg.com/vi/jCQ4LuoWPDg/mqdefault.jpg",
+          "durationSec": 909,
+          "isShort": false,
+          "views": 307,
+          "likes": 2,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 21.6,
+          "outlier": 0.46,
+          "engRate": 0.98,
+          "dailyViews": {
+            "2026-12-10": 307
+          }
+        },
+        {
+          "id": "wowlJnK6o18",
+          "title": "เรื่องมีอยู่ว่า... ชื่อเกินในใบเช็กชื่อ | เซ็นชื่อแทนเพื่อนที่ขาดเรียน ลายเซ็นกลายเป็นชื่อผี #shorts",
+          "publishedAt": "2026-11-25T13:00:01Z",
+          "thumbnail": "https://i.ytimg.com/vi/wowlJnK6o18/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 1346,
+          "likes": 17,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 90.5,
+          "outlier": 2.04,
+          "engRate": 1.26,
+          "dailyViews": {
+            "2026-12-10": 1346
+          }
+        },
+        {
+          "id": "U-nw9BbnygQ",
+          "title": "เรื่องมีอยู่ว่า... ชื่อเกินในใบเช็กชื่อ | ห้ามขานชื่อที่ไม่รู้จัก แต่เพื่อนแกล้งขานไปแล้ว #shorts",
+          "publishedAt": "2026-11-25T09:00:06Z",
+          "thumbnail": "https://i.ytimg.com/vi/U-nw9BbnygQ/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 1422,
+          "likes": 20,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 94.6,
+          "outlier": 2.15,
+          "engRate": 1.41,
+          "dailyViews": {
+            "2026-12-10": 1422
+          }
+        },
+        {
+          "id": "aVumfXSww1U",
+          "title": "เรื่องมีอยู่ว่า... ชื่อเกินในใบเช็กชื่อ | ขานชื่อตอนสี่ทุ่ม โต๊ะที่ว่างตอบว่า \"มาค่ะ\" #shorts",
+          "publishedAt": "2026-11-25T05:00:08Z",
+          "thumbnail": "https://i.ytimg.com/vi/aVumfXSww1U/mqdefault.jpg",
+          "durationSec": 35,
+          "isShort": true,
+          "views": 1030,
+          "likes": 22,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 67.7,
+          "outlier": 1.56,
+          "engRate": 2.14,
+          "dailyViews": {
+            "2026-12-10": 1030
+          }
+        },
+        {
+          "id": "tx3_hYB8ftw",
+          "title": "เรื่องมีอยู่ว่า... ชื่อเกินในใบเช็กชื่อ | ห้ามขานชื่อที่ไม่รู้จัก ในห้องเรียนพิเศษรอบดึก",
+          "publishedAt": "2026-11-25T04:50:28Z",
+          "thumbnail": "https://i.ytimg.com/vi/tx3_hYB8ftw/mqdefault.jpg",
+          "durationSec": 846,
+          "isShort": false,
+          "views": 102,
+          "likes": 3,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 6.7,
+          "outlier": 0.15,
+          "engRate": 2.94,
+          "dailyViews": {
+            "2026-12-10": 102
+          }
+        },
+        {
+          "id": "4yLWFVaG_Ng",
+          "title": "เรื่องมีอยู่ว่า... กฎสามข้อของบ้านยายพิณ | ได้ยินเสียงเด็กตกบ่อตอนเที่ยงคืน แล้วเขาก็ขานรับ #shorts",
+          "publishedAt": "2026-11-24T13:00:11Z",
+          "thumbnail": "https://i.ytimg.com/vi/4yLWFVaG_Ng/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 1254,
+          "likes": 19,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 79.0,
+          "outlier": 1.9,
+          "engRate": 1.52,
+          "dailyViews": {
+            "2026-12-10": 1254
+          }
+        },
+        {
+          "id": "c8YlxtwTzXQ",
+          "title": "เรื่องมีอยู่ว่า... กฎสามข้อของบ้านยายพิณ | \"เปิดประตูให้ยายหน่อย\" แต่ที่นอนยายว่างเปล่า #shorts",
+          "publishedAt": "2026-11-24T09:00:15Z",
+          "thumbnail": "https://i.ytimg.com/vi/c8YlxtwTzXQ/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 1103,
+          "likes": 15,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 68.8,
+          "outlier": 1.67,
+          "engRate": 1.36,
+          "dailyViews": {
+            "2026-12-10": 1103
+          }
+        },
+        {
+          "id": "bhCGPGA0llo",
+          "title": "เรื่องมีอยู่ว่า... ลิฟต์หยุดชั้น 13 | คอนโดไม่มีปุ่มชั้น 13 แต่หลังตีสอง ลิฟต์หยุดเองทุกคืน #shorts",
+          "publishedAt": "2026-11-24T05:00:42Z",
+          "thumbnail": "https://i.ytimg.com/vi/bhCGPGA0llo/mqdefault.jpg",
+          "durationSec": 27,
+          "isShort": true,
+          "views": 1133,
+          "likes": 16,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 69.9,
+          "outlier": 1.71,
+          "engRate": 1.41,
+          "dailyViews": {
+            "2026-12-10": 1133
+          }
+        },
+        {
+          "id": "DZXcPbCCfzQ",
+          "title": "เรื่องมีอยู่ว่า... ลิฟต์หยุดชั้น 13 | คอนโดไม่มีปุ่มชั้น 13 แต่ลิฟต์หยุดทุกคืน",
+          "publishedAt": "2026-11-24T04:50:02Z",
+          "thumbnail": "https://i.ytimg.com/vi/DZXcPbCCfzQ/mqdefault.jpg",
+          "durationSec": 861,
+          "isShort": false,
+          "views": 180,
+          "likes": 4,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 11.1,
+          "outlier": 0.27,
+          "engRate": 2.78,
+          "dailyViews": {
+            "2026-12-10": 180
+          }
+        },
+        {
+          "id": "jzfDbb4yqf8",
+          "title": "เรื่องมีอยู่ว่า... รวมเรื่องผี 4 เรื่องรวด | ฟังยาว 1 ชั่วโมง ร้านซักผ้า ลานจอดรถ บ้านเช่า แท็กซี่",
+          "publishedAt": "2026-11-23T14:00:30Z",
+          "thumbnail": "https://i.ytimg.com/vi/jzfDbb4yqf8/mqdefault.jpg",
+          "durationSec": 3626,
+          "isShort": false,
+          "views": 4391,
+          "likes": 41,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 260.9,
+          "outlier": 6.64,
+          "engRate": 0.93,
+          "dailyViews": {
+            "2026-12-10": 4391
+          }
+        },
+        {
+          "id": "5lE8eZboLFc",
+          "title": "เรื่องมีอยู่ว่า... ไหปลาร้าใบสุดท้าย | ทหารไม่เชื่อ ป้าเลยเดินเข้ากลางฝูงซอมบี้ให้ดูเอง #shorts",
+          "publishedAt": "2026-11-23T14:00:23Z",
+          "thumbnail": "https://i.ytimg.com/vi/5lE8eZboLFc/mqdefault.jpg",
+          "durationSec": 37,
+          "isShort": true,
+          "views": 1283,
+          "likes": 10,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 76.2,
+          "outlier": 1.94,
+          "engRate": 0.78,
+          "dailyViews": {
+            "2026-12-10": 1283
+          }
+        },
+        {
+          "id": "fpOrZnbkwKc",
+          "title": "เรื่องมีอยู่ว่า... เสียงตามสายหมู่บ้าน | ถูกเรียกชื่อ ต้องขังตัวสามวัน แต่คืนที่สามน้ำป่ามา #shorts",
+          "publishedAt": "2026-11-23T13:00:18Z",
+          "thumbnail": "https://i.ytimg.com/vi/fpOrZnbkwKc/mqdefault.jpg",
+          "durationSec": 35,
+          "isShort": true,
+          "views": 1318,
+          "likes": 12,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 78.1,
+          "outlier": 1.99,
+          "engRate": 0.91,
+          "dailyViews": {
+            "2026-12-10": 1318
+          }
+        },
+        {
+          "id": "XgloIWueZ98",
+          "title": "เรื่องมีอยู่ว่า... ไหปลาร้าใบสุดท้าย | ปลาร้าหมักไม่ถึงปี กลิ่นไม่พอ ซอมบี้ดมแล้วกัดทันที #shorts",
+          "publishedAt": "2026-11-23T10:00:37Z",
+          "thumbnail": "https://i.ytimg.com/vi/XgloIWueZ98/mqdefault.jpg",
+          "durationSec": 37,
+          "isShort": true,
+          "views": 1332,
+          "likes": 12,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 78.4,
+          "outlier": 2.01,
+          "engRate": 0.9,
+          "dailyViews": {
+            "2026-12-10": 1332
+          }
+        },
+        {
+          "id": "46gVjoeAfXI",
+          "title": "เรื่องมีอยู่ว่า... เสียงตามสายหมู่บ้าน | ห้องล็อก ปลั๊กถอด เสียงตามสายยังเรียกชื่อตอนตีสอง #shorts",
+          "publishedAt": "2026-11-23T09:00:01Z",
+          "thumbnail": "https://i.ytimg.com/vi/46gVjoeAfXI/mqdefault.jpg",
+          "durationSec": 36,
+          "isShort": true,
+          "views": 1503,
+          "likes": 29,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 88.2,
+          "outlier": 2.27,
+          "engRate": 1.93,
+          "dailyViews": {
+            "2026-12-10": 1503
+          }
+        },
+        {
+          "id": "FO0Te9nACn8",
+          "title": "เรื่องมีอยู่ว่า... ไหปลาร้าใบสุดท้าย | ซอมบี้บุกโลก แต่ป้าคนนี้รอด เพราะของที่คนไทยกินทุกวัน #shorts",
+          "publishedAt": "2026-11-23T07:00:38Z",
+          "thumbnail": "https://i.ytimg.com/vi/FO0Te9nACn8/mqdefault.jpg",
+          "durationSec": 38,
+          "isShort": true,
+          "views": 414,
+          "likes": 9,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 24.2,
+          "outlier": 0.63,
+          "engRate": 2.17,
+          "dailyViews": {
+            "2026-12-10": 414
+          }
+        },
+        {
+          "id": "GFnaLHGeEsM",
+          "title": "เรื่องมีอยู่ว่า... ไหปลาร้าใบสุดท้าย | ซอมบี้บุกโลก แม่ค้าส้มตำรอดเพราะกลิ่นปลาร้า",
+          "publishedAt": "2026-11-23T06:50:16Z",
+          "thumbnail": "https://i.ytimg.com/vi/GFnaLHGeEsM/mqdefault.jpg",
+          "durationSec": 3423,
+          "isShort": false,
+          "views": 898,
+          "likes": 6,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 52.4,
+          "outlier": 1.36,
+          "engRate": 0.67,
+          "dailyViews": {
+            "2026-12-10": 898
+          }
+        },
+        {
+          "id": "fWFuO2r3ZbY",
+          "title": "เรื่องมีอยู่ว่า... เสียงตามสายหมู่บ้าน | เสียงตามสายตีสอง ใครถูกเรียกชื่อ ภายในสามวันจะตาย #shorts",
+          "publishedAt": "2026-11-23T05:00:33Z",
+          "thumbnail": "https://i.ytimg.com/vi/fWFuO2r3ZbY/mqdefault.jpg",
+          "durationSec": 34,
+          "isShort": true,
+          "views": 1179,
+          "likes": 14,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 68.5,
+          "outlier": 1.78,
+          "engRate": 1.19,
+          "dailyViews": {
+            "2026-12-10": 1179
+          }
+        },
+        {
+          "id": "OwnCLQngvE8",
+          "title": "เรื่องมีอยู่ว่า... เสียงตามสายหมู่บ้าน | ใครถูกเรียกชื่อ ต้องขังตัวในบ้านสามวัน",
+          "publishedAt": "2026-11-23T04:50:00Z",
+          "thumbnail": "https://i.ytimg.com/vi/OwnCLQngvE8/mqdefault.jpg",
+          "durationSec": 921,
+          "isShort": false,
+          "views": 114,
+          "likes": 1,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 6.6,
+          "outlier": 0.17,
+          "engRate": 0.88,
+          "dailyViews": {
+            "2026-12-10": 114
+          }
+        },
+        {
+          "id": "dwjWeY59JlI",
+          "title": "เรื่องมีอยู่ว่า... วิทยุรถแท็กซี่กะดึก | รับผู้หญิงที่ป้ายรถเมล์ร้าง ทุกถนนพากลับมาที่เดิม #shorts",
+          "publishedAt": "2026-11-22T13:00:12Z",
+          "thumbnail": "https://i.ytimg.com/vi/dwjWeY59JlI/mqdefault.jpg",
+          "durationSec": 37,
+          "isShort": true,
+          "views": 1189,
+          "likes": 18,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 66.5,
+          "outlier": 1.8,
+          "engRate": 1.51,
+          "dailyViews": {
+            "2026-12-10": 1189
+          }
+        },
+        {
+          "id": "ArY03xgVmBQ",
+          "title": "เรื่องมีอยู่ว่า... วิทยุรถแท็กซี่กะดึก | คนขับที่ไม่ยอมข้ามสะพานดำมาหกปี",
+          "publishedAt": "2026-11-22T10:01:00Z",
+          "thumbnail": "https://i.ytimg.com/vi/ArY03xgVmBQ/mqdefault.jpg",
+          "durationSec": 801,
+          "isShort": false,
+          "views": 108,
+          "likes": 2,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 6.0,
+          "outlier": 0.16,
+          "engRate": 1.85,
+          "dailyViews": {
+            "2026-12-10": 108
+          }
+        },
+        {
+          "id": "t3XBuwp9Q-I",
+          "title": "เรื่องมีอยู่ว่า... วิทยุรถแท็กซี่กะดึก | \"เธอรออยู่นะ\" แล้วในกระจกมองหลังก็มีผู้หญิงตัวเปียก #shorts",
+          "publishedAt": "2026-11-22T09:00:19Z",
+          "thumbnail": "https://i.ytimg.com/vi/t3XBuwp9Q-I/mqdefault.jpg",
+          "durationSec": 38,
+          "isShort": true,
+          "views": 1061,
+          "likes": 15,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 58.8,
+          "outlier": 1.6,
+          "engRate": 1.41,
+          "dailyViews": {
+            "2026-12-10": 1061
+          }
+        },
+        {
+          "id": "amdMR6ZnIHA",
+          "title": "เรื่องมีอยู่ว่า... วิทยุรถแท็กซี่กะดึก | ตีสองสิบเจ็ด วิทยุดังเอง เรียกงานที่ไม่มีใครกล้ารับ #shorts",
+          "publishedAt": "2026-11-22T05:00:25Z",
+          "thumbnail": "https://i.ytimg.com/vi/amdMR6ZnIHA/mqdefault.jpg",
+          "durationSec": 31,
+          "isShort": true,
+          "views": 1127,
+          "likes": 11,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 61.9,
+          "outlier": 1.7,
+          "engRate": 0.98,
+          "dailyViews": {
+            "2026-12-10": 1127
+          }
+        },
+        {
+          "id": "WGUxAvCvXoI",
+          "title": "เรื่องมีอยู่ว่า... ร้านซักผ้าตี 3 | ไฟดับทั้งร้านตอนตีสอง แล้วมีเสียงเท้าเปล่าเดินตามหลัง #shorts",
+          "publishedAt": "2026-11-21T13:00:26Z",
+          "thumbnail": "https://i.ytimg.com/vi/WGUxAvCvXoI/mqdefault.jpg",
+          "durationSec": 40,
+          "isShort": true,
+          "views": 833,
+          "likes": 12,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 44.1,
+          "outlier": 1.26,
+          "engRate": 1.44,
+          "dailyViews": {
+            "2026-12-10": 833
+          }
+        },
+        {
+          "id": "jZqIEcmrjTY",
+          "title": "เรื่องมีอยู่ว่า... ร้านซักผ้าตี 3 | เครื่องที่ห้ามเปิด ถูกเปิดในคืนที่สาม",
+          "publishedAt": "2026-11-21T11:00:22Z",
+          "thumbnail": "https://i.ytimg.com/vi/jZqIEcmrjTY/mqdefault.jpg",
+          "durationSec": 933,
+          "isShort": false,
+          "views": 81,
+          "likes": 2,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 4.3,
+          "outlier": 0.12,
+          "engRate": 2.47,
+          "dailyViews": {
+            "2026-12-10": 81
+          }
+        },
+        {
+          "id": "R9JoAvq3HgY",
+          "title": "เรื่องมีอยู่ว่า... ร้านซักผ้าตี 3 | ปลั๊กไม่ได้เสียบ เครื่อง 7 หมุน มีเสียงเคาะจากในถัง #shorts",
+          "publishedAt": "2026-11-21T09:00:15Z",
+          "thumbnail": "https://i.ytimg.com/vi/R9JoAvq3HgY/mqdefault.jpg",
+          "durationSec": 51,
+          "isShort": true,
+          "views": 1121,
+          "likes": 20,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 58.9,
+          "outlier": 1.7,
+          "engRate": 1.78,
+          "dailyViews": {
+            "2026-12-10": 1121
+          }
+        },
+        {
+          "id": "IIqqGVRfaWA",
+          "title": "เรื่องมีอยู่ว่า... ร้านซักผ้าตี 3 | ตีสาม เครื่องซักผ้าหมายเลข 7 หมุนเอง ทั้งที่ร้านไม่มีคน #shorts",
+          "publishedAt": "2026-11-21T05:00:06Z",
+          "thumbnail": "https://i.ytimg.com/vi/IIqqGVRfaWA/mqdefault.jpg",
+          "durationSec": 27,
+          "isShort": true,
+          "views": 1212,
+          "likes": 14,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 63.1,
+          "outlier": 1.83,
+          "engRate": 1.16,
+          "dailyViews": {
+            "2026-12-10": 1212
+          }
+        },
+        {
+          "id": "d34LPXE3oWU",
+          "title": "เรื่องมีอยู่ว่า... บ้านเช่าห้ามล็อกห้องเก็บของ | ตีสาม ลูกสาวนั่งคุยกับประตูใต้บันได #shorts",
+          "publishedAt": "2026-11-20T13:00:25Z",
+          "thumbnail": "https://i.ytimg.com/vi/d34LPXE3oWU/mqdefault.jpg",
+          "durationSec": 38,
+          "isShort": true,
+          "views": 1235,
+          "likes": 15,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 62.1,
+          "outlier": 1.87,
+          "engRate": 1.21,
+          "dailyViews": {
+            "2026-12-10": 1235
+          }
+        },
+        {
+          "id": "tSP_CFG_r-E",
+          "title": "เรื่องมีอยู่ว่า... บ้านเช่าห้ามล็อกห้องเก็บของ | ค่าเช่าถูก แต่ห้ามผิดกฎข้อแรก",
+          "publishedAt": "2026-11-20T11:00:10Z",
+          "thumbnail": "https://i.ytimg.com/vi/tSP_CFG_r-E/mqdefault.jpg",
+          "durationSec": 968,
+          "isShort": false,
+          "views": 112,
+          "likes": 3,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 5.6,
+          "outlier": 0.17,
+          "engRate": 3.57,
+          "dailyViews": {
+            "2026-12-10": 112
+          }
+        },
+        {
+          "id": "2qG9VFWrYjg",
+          "title": "เรื่องมีอยู่ว่า... กฎสามข้อของบ้านยายพิณ | Teaser #shorts",
+          "publishedAt": "2026-11-20T09:19:55Z",
+          "thumbnail": "https://i.ytimg.com/vi/2qG9VFWrYjg/mqdefault.jpg",
+          "durationSec": 46,
+          "isShort": true,
+          "views": 1270,
+          "likes": 14,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 63.4,
+          "outlier": 1.92,
+          "engRate": 1.1,
+          "dailyViews": {
+            "2026-12-10": 1270
+          }
+        },
+        {
+          "id": "sli1XcTGoRE",
+          "title": "เรื่องมีอยู่ว่า... กฎยามกะดึก ลานจอดรถชั้น B3 | Teaser #shorts",
+          "publishedAt": "2026-11-20T07:02:08Z",
+          "thumbnail": "https://i.ytimg.com/vi/sli1XcTGoRE/mqdefault.jpg",
+          "durationSec": 27,
+          "isShort": true,
+          "views": 1311,
+          "likes": 14,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 65.2,
+          "outlier": 1.98,
+          "engRate": 1.07,
+          "dailyViews": {
+            "2026-12-10": 1311
+          }
+        },
+        {
+          "id": "HPESJeEcysc",
+          "title": "เรื่องมีอยู่ว่า... กฎยามกะดึก ลานจอดรถชั้น B3 | คืนละ 3,000 แต่กฎ 6 ข้อ มี 1 ข้อโกหก",
+          "publishedAt": "2026-11-19T09:16:40Z",
+          "thumbnail": "https://i.ytimg.com/vi/HPESJeEcysc/mqdefault.jpg",
+          "durationSec": 923,
+          "isShort": false,
+          "views": 86,
+          "likes": 3,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 4.1,
+          "outlier": 0.13,
+          "engRate": 3.49,
+          "dailyViews": {
+            "2026-12-10": 86
+          }
+        },
+        {
+          "id": "jNl_R7BSNYw",
+          "title": "เรื่องมีอยู่ว่า... กฎสามข้อของบ้านยายพิณ | ตกค่ำมีคนเรียกชื่อ ต่อให้เป็นเสียงยายก็ห้ามตอบ",
+          "publishedAt": "2026-11-18T19:12:40Z",
+          "thumbnail": "https://i.ytimg.com/vi/jNl_R7BSNYw/mqdefault.jpg",
+          "durationSec": 890,
+          "isShort": false,
+          "views": 566,
+          "likes": 4,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 26.2,
+          "outlier": 0.86,
+          "engRate": 0.71,
+          "dailyViews": {
+            "2026-12-10": 566
+          }
+        }
+      ]
+    },
+    "koetkhuenjingdi": {
+      "id": "koetkhuenjingdi",
+      "title": "เกิดขึ้นจริงดิ",
+      "avgViews": 7690.4,
+      "totalFetched": 45,
+      "videos": [
+        {
+          "id": "x4fsPwgeRPQ",
+          "title": "เขาเคยปฏิเสธบทกัปตันอเมริกา ก่อนจะถือโล่นานเกือบสิบปี #CaptainAmerica #ChrisEvans #shorts",
+          "publishedAt": "2026-12-10T09:00:06Z",
+          "thumbnail": "https://i.ytimg.com/vi/x4fsPwgeRPQ/mqdefault.jpg",
+          "durationSec": 59,
+          "isShort": true,
+          "views": 16,
+          "likes": 1,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 16.0,
+          "outlier": 0.0,
+          "engRate": 6.25,
+          "dailyViews": {
+            "2026-12-10": 16
+          }
+        },
+        {
+          "id": "acQm2FANn60",
+          "title": "โดนฉลามกัดแขนขาดตอน 13 ขวบ แต่ 26 วันต่อมากลับขึ้นกระดานโต้คลื่น #SoulSurfer #เรื่องจริง #shorts",
+          "publishedAt": "2026-12-10T05:00:19Z",
+          "thumbnail": "https://i.ytimg.com/vi/acQm2FANn60/mqdefault.jpg",
+          "durationSec": 59,
+          "isShort": true,
+          "views": 1407,
+          "likes": 36,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 1407.0,
+          "outlier": 0.18,
+          "engRate": 2.56,
+          "dailyViews": {
+            "2026-12-10": 1407
+          }
+        },
+        {
+          "id": "hT-Goew9wj8",
+          "title": "ถูกทิ้งไว้บนเอเวอเรสต์เพราะคิดว่าตายแล้ว แต่เขาเดินกลับแคมป์เอง #Everest #เรื่องจริง #shorts",
+          "publishedAt": "2026-12-09T12:00:40Z",
+          "thumbnail": "https://i.ytimg.com/vi/hT-Goew9wj8/mqdefault.jpg",
+          "durationSec": 61,
+          "isShort": true,
+          "views": 1258,
+          "likes": 28,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 1258.0,
+          "outlier": 0.16,
+          "engRate": 2.23,
+          "dailyViews": {
+            "2026-12-10": 1258
+          }
+        },
+        {
+          "id": "UQaIucHYYLQ",
+          "title": "ทีเร็กซ์ใน Jurassic Park ไม่ใช่ CGI แต่เป็นหุ่นยนต์จริงหนักกว่า 4 ตัน #JurassicPark #shorts",
+          "publishedAt": "2026-12-09T05:00:34Z",
+          "thumbnail": "https://i.ytimg.com/vi/UQaIucHYYLQ/mqdefault.jpg",
+          "durationSec": 59,
+          "isShort": true,
+          "views": 3194,
+          "likes": 172,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 2649.0,
+          "outlier": 0.42,
+          "engRate": 5.42,
+          "dailyViews": {
+            "2026-12-10": 3194
+          }
+        },
+        {
+          "id": "xVxk0vZKldY",
+          "title": "รอเล่นบทนี้ 10 ปี หนังถูกยกเลิก แต่สุดท้ายได้ไปต่อใน Doomsday #Gambit #ChanningTatum #shorts",
+          "publishedAt": "2026-12-08T12:00:57Z",
+          "thumbnail": "https://i.ytimg.com/vi/xVxk0vZKldY/mqdefault.jpg",
+          "durationSec": 59,
+          "isShort": true,
+          "views": 5161,
+          "likes": 109,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 2696.7,
+          "outlier": 0.67,
+          "engRate": 2.11,
+          "dailyViews": {
+            "2026-12-10": 5161
+          }
+        },
+        {
+          "id": "eRtFmkJECyg",
+          "title": "ส่งอีเมลขอเล่นหนัง Marvel วันนี้เขาคือกัปตันอเมริกา #CaptainAmerica #Marvel #shorts",
+          "publishedAt": "2026-12-08T09:00:14Z",
+          "thumbnail": "https://i.ytimg.com/vi/eRtFmkJECyg/mqdefault.jpg",
+          "durationSec": 63,
+          "isShort": true,
+          "views": 1946,
+          "likes": 85,
+          "comments": 3,
+          "viewsToday": 0,
+          "viewsPerDay": 954.2,
+          "outlier": 0.25,
+          "engRate": 4.52,
+          "dailyViews": {
+            "2026-12-10": 1946
+          }
+        },
+        {
+          "id": "x9Gw7eU6UOU",
+          "title": "ดาราฮอลลีวูดที่ใจดีที่สุด ลุกให้คนแปลกหน้านั่งบนรถไฟใต้ดิน #คีอานูรีฟส์ #shorts",
+          "publishedAt": "2026-12-08T05:00:11Z",
+          "thumbnail": "https://i.ytimg.com/vi/x9Gw7eU6UOU/mqdefault.jpg",
+          "durationSec": 69,
+          "isShort": false,
+          "views": 3528,
+          "likes": 154,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 1599.3,
+          "outlier": 0.46,
+          "engRate": 4.39,
+          "dailyViews": {
+            "2026-12-10": 3528
+          }
+        },
+        {
+          "id": "FHH1kSo6hKw",
+          "title": "อายุรวมกว่า 170 ปี แต่ศาสตราจารย์เอ็กซ์กับแม็กนีโตกลับมาอีกครั้ง #XMen #AvengersDoomsday #shorts",
+          "publishedAt": "2026-12-07T12:00:22Z",
+          "thumbnail": "https://i.ytimg.com/vi/FHH1kSo6hKw/mqdefault.jpg",
+          "durationSec": 59,
+          "isShort": true,
+          "views": 2200,
+          "likes": 99,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 754.9,
+          "outlier": 0.29,
+          "engRate": 4.5,
+          "dailyViews": {
+            "2026-12-10": 2200
+          }
+        },
+        {
+          "id": "mMLAmcIX_Rw",
+          "title": "ถูกไล่ออกจากงานบัญชี ทวีตขอบทจาก Marvel จนได้เป็นฮีโร่ #ShangChi #SimuLiu #shorts",
+          "publishedAt": "2026-12-07T09:00:14Z",
+          "thumbnail": "https://i.ytimg.com/vi/mMLAmcIX_Rw/mqdefault.jpg",
+          "durationSec": 59,
+          "isShort": true,
+          "views": 30800,
+          "likes": 1105,
+          "comments": 13,
+          "viewsToday": 0,
+          "viewsPerDay": 10133.9,
+          "outlier": 4.0,
+          "engRate": 3.63,
+          "dailyViews": {
+            "2026-12-10": 30800
+          }
+        },
+        {
+          "id": "ngxwwM80VpE",
+          "title": "ระเบิดปรมาณูใน Oppenheimer ไม่ใช่ CGI แต่เป็นไฟจริงต่อหน้ากล้อง #Oppenheimer #shorts",
+          "publishedAt": "2026-12-07T05:00:39Z",
+          "thumbnail": "https://i.ytimg.com/vi/ngxwwM80VpE/mqdefault.jpg",
+          "durationSec": 57,
+          "isShort": true,
+          "views": 1665,
+          "likes": 65,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 519.4,
+          "outlier": 0.22,
+          "engRate": 3.96,
+          "dailyViews": {
+            "2026-12-10": 1665
+          }
+        },
+        {
+          "id": "0blYWFwTh-c",
+          "title": "เคยไม่มีเงินซื้อข้าว จนเพื่อนต้องแบ่งให้ วันนี้เขาคือมิสเตอร์แฟนแทสติก #PedroPascal #shorts",
+          "publishedAt": "2026-12-06T12:00:11Z",
+          "thumbnail": "https://i.ytimg.com/vi/0blYWFwTh-c/mqdefault.jpg",
+          "durationSec": 61,
+          "isShort": true,
+          "views": 2179,
+          "likes": 128,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 556.7,
+          "outlier": 0.28,
+          "engRate": 5.87,
+          "dailyViews": {
+            "2026-12-10": 2179
+          }
+        },
+        {
+          "id": "m20Zp9118LA",
+          "title": "เขาไปออดิชันเป็นธอร์ แต่สุดท้ายได้เป็นโลกิ #Loki #AvengersDoomsday #shorts",
+          "publishedAt": "2026-12-06T09:00:46Z",
+          "thumbnail": "https://i.ytimg.com/vi/m20Zp9118LA/mqdefault.jpg",
+          "durationSec": 60,
+          "isShort": true,
+          "views": 12856,
+          "likes": 351,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 3183.0,
+          "outlier": 1.67,
+          "engRate": 2.74,
+          "dailyViews": {
+            "2026-12-10": 12856
+          }
+        },
+        {
+          "id": "DVq3qeu_-Q4",
+          "title": "เสียงร้องของอารากอร์นในฉากนี้ คือเจ็บจริง นิ้วเท้าหัก 2 นิ้ว #LOTR #เบื้องหลังหนัง #shorts",
+          "publishedAt": "2026-12-06T05:00:01Z",
+          "thumbnail": "https://i.ytimg.com/vi/DVq3qeu_-Q4/mqdefault.jpg",
+          "durationSec": 59,
+          "isShort": true,
+          "views": 2204,
+          "likes": 75,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 524.0,
+          "outlier": 0.29,
+          "engRate": 3.4,
+          "dailyViews": {
+            "2026-12-10": 2204
+          }
+        },
+        {
+          "id": "j-ftS6krZX4",
+          "title": "เกือบไม่ได้เป็นธอร์ ทั้งที่น้องชายเข้ารอบลึกกว่า #Thor #AvengersDoomsday #shorts",
+          "publishedAt": "2026-12-05T12:00:40Z",
+          "thumbnail": "https://i.ytimg.com/vi/j-ftS6krZX4/mqdefault.jpg",
+          "durationSec": 61,
+          "isShort": true,
+          "views": 28284,
+          "likes": 952,
+          "comments": 3,
+          "viewsToday": 0,
+          "viewsPerDay": 5755.8,
+          "outlier": 3.68,
+          "engRate": 3.38,
+          "dailyViews": {
+            "2026-12-10": 28284
+          }
+        },
+        {
+          "id": "dxk32KUg5y0",
+          "title": "คาเมโอครั้งสุดท้ายของ สแตน ลี ถูกถ่ายไว้ก่อนเขาจากไป #StanLee #Marvel #shorts",
+          "publishedAt": "2026-12-05T09:00:33Z",
+          "thumbnail": "https://i.ytimg.com/vi/dxk32KUg5y0/mqdefault.jpg",
+          "durationSec": 59,
+          "isShort": true,
+          "views": 5345,
+          "likes": 259,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 1060.7,
+          "outlier": 0.7,
+          "engRate": 4.85,
+          "dailyViews": {
+            "2026-12-10": 5345
+          }
+        },
+        {
+          "id": "hwU6ks-_Pg4",
+          "title": "ติดใต้ดินลึก 700 เมตร 69 วัน แต่รอดขึ้นมาครบทั้ง 33 คน #เหมืองชิลี #เรื่องจริง #shorts",
+          "publishedAt": "2026-12-05T05:00:26Z",
+          "thumbnail": "https://i.ytimg.com/vi/hwU6ks-_Pg4/mqdefault.jpg",
+          "durationSec": 64,
+          "isShort": true,
+          "views": 1355,
+          "likes": 58,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 260.3,
+          "outlier": 0.18,
+          "engRate": 4.28,
+          "dailyViews": {
+            "2026-12-10": 1355
+          }
+        },
+        {
+          "id": "LEhS8Ai3-_k",
+          "title": "ฉากรับถาดใน Spider-Man ไม่ใช่ CGI แต่ต้องถ่ายถึง 156 เทค #SpiderMan #เบื้องหลังหนัง #shorts",
+          "publishedAt": "2026-12-04T12:00:37Z",
+          "thumbnail": "https://i.ytimg.com/vi/LEhS8Ai3-_k/mqdefault.jpg",
+          "durationSec": 60,
+          "isShort": true,
+          "views": 13663,
+          "likes": 368,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 2310.3,
+          "outlier": 1.78,
+          "engRate": 2.69,
+          "dailyViews": {
+            "2026-12-10": 13663
+          }
+        },
+        {
+          "id": "Jp9rmNKyMx8",
+          "title": "เขาเล่นเป็นราชาวาคานด้า ทั้งที่สู้มะเร็งอยู่อย่างเงียบ ๆ #BlackPanther #ChadwickBoseman #shorts",
+          "publishedAt": "2026-12-04T09:00:11Z",
+          "thumbnail": "https://i.ytimg.com/vi/Jp9rmNKyMx8/mqdefault.jpg",
+          "durationSec": 64,
+          "isShort": true,
+          "views": 9152,
+          "likes": 356,
+          "comments": 4,
+          "viewsToday": 0,
+          "viewsPerDay": 1515.4,
+          "outlier": 1.19,
+          "engRate": 3.93,
+          "dailyViews": {
+            "2026-12-10": 9152
+          }
+        },
+        {
+          "id": "kIxY790OF8o",
+          "title": "เด็ก 5 ขวบหลงขึ้นรถไฟ 25 ปีต่อมาหาบ้านเจอด้วย Google Earth #Lion #เรื่องจริง #shorts",
+          "publishedAt": "2026-12-04T05:00:27Z",
+          "thumbnail": "https://i.ytimg.com/vi/kIxY790OF8o/mqdefault.jpg",
+          "durationSec": 65,
+          "isShort": true,
+          "views": 5783,
+          "likes": 225,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 931.9,
+          "outlier": 0.75,
+          "engRate": 3.89,
+          "dailyViews": {
+            "2026-12-10": 5783
+          }
+        },
+        {
+          "id": "6o2Xa7RtE3M",
+          "title": "เคยบอกว่าเกษียณแล้ว แต่ สตีฟ โรเจอร์ส กลับมาใน Doomsday #CaptainAmerica #Marvel #shorts",
+          "publishedAt": "2026-12-03T12:00:13Z",
+          "thumbnail": "https://i.ytimg.com/vi/6o2Xa7RtE3M/mqdefault.jpg",
+          "durationSec": 60,
+          "isShort": true,
+          "views": 8779,
+          "likes": 358,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 1269.7,
+          "outlier": 1.14,
+          "engRate": 4.08,
+          "dailyViews": {
+            "2026-12-10": 8779
+          }
+        },
+        {
+          "id": "n5O43ycVVSU",
+          "title": "พูดแค่ประโยคเดียว แต่ต้องอัดถึง 15 ภาษา #Groot #VinDiesel #shorts",
+          "publishedAt": "2026-12-03T09:00:13Z",
+          "thumbnail": "https://i.ytimg.com/vi/n5O43ycVVSU/mqdefault.jpg",
+          "durationSec": 59,
+          "isShort": true,
+          "views": 32416,
+          "likes": 1308,
+          "comments": 9,
+          "viewsToday": 0,
+          "viewsPerDay": 4605.0,
+          "outlier": 4.22,
+          "engRate": 4.06,
+          "dailyViews": {
+            "2026-12-10": 32416
+          }
+        },
+        {
+          "id": "7si-8w1zJXQ",
+          "title": "โดนหมีขย้ำ ถูกทิ้งไว้กลางป่า แต่คลานกลับมาได้ไกลกว่า 300 กม. #TheRevenant #เรื่องจริง #shorts",
+          "publishedAt": "2026-12-03T05:00:31Z",
+          "thumbnail": "https://i.ytimg.com/vi/7si-8w1zJXQ/mqdefault.jpg",
+          "durationSec": 71,
+          "isShort": false,
+          "views": 1703,
+          "likes": 49,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 236.3,
+          "outlier": 0.22,
+          "engRate": 2.88,
+          "dailyViews": {
+            "2026-12-10": 1703
+          }
+        },
+        {
+          "id": "bhj-fgQkTjM",
+          "title": "ประโยค \"I am Iron Man\" ไม่มีอยู่ในบท RDJ พูดขึ้นมาเอง #IronMan #Marvel #shorts",
+          "publishedAt": "2026-12-02T12:00:20Z",
+          "thumbnail": "https://i.ytimg.com/vi/bhj-fgQkTjM/mqdefault.jpg",
+          "durationSec": 58,
+          "isShort": true,
+          "views": 5094,
+          "likes": 150,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 643.6,
+          "outlier": 0.66,
+          "engRate": 2.96,
+          "dailyViews": {
+            "2026-12-10": 5094
+          }
+        },
+        {
+          "id": "6gsJ6ZCnRvU",
+          "title": "เผลอไลฟ์หนัง Marvel จากในกระเป๋า ในงานรอบปฐมทัศน์ #MarkRuffalo #Hulk #shorts",
+          "publishedAt": "2026-12-02T09:00:23Z",
+          "thumbnail": "https://i.ytimg.com/vi/6gsJ6ZCnRvU/mqdefault.jpg",
+          "durationSec": 59,
+          "isShort": true,
+          "views": 6286,
+          "likes": 184,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 781.9,
+          "outlier": 0.82,
+          "engRate": 2.93,
+          "dailyViews": {
+            "2026-12-10": 6286
+          }
+        },
+        {
+          "id": "wdIPcR7sWBg",
+          "title": "ถังออกซิเจนระเบิดกลางอวกาศ 3 นักบินต้องหาทางกลับโลกให้ได้ #Apollo13 #เรื่องจริง #shorts",
+          "publishedAt": "2026-12-02T05:00:02Z",
+          "thumbnail": "https://i.ytimg.com/vi/wdIPcR7sWBg/mqdefault.jpg",
+          "durationSec": 74,
+          "isShort": false,
+          "views": 1619,
+          "likes": 48,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 197.3,
+          "outlier": 0.21,
+          "engRate": 2.96,
+          "dailyViews": {
+            "2026-12-10": 1619
+          }
+        },
+        {
+          "id": "EethUy0gmIM",
+          "title": "Marvel ประกาศนักแสดงด้วยเก้าอี้ ไลฟ์นาน 5 ชั่วโมงกว่า #AvengersDoomsday #Marvel #shorts",
+          "publishedAt": "2026-12-01T12:00:04Z",
+          "thumbnail": "https://i.ytimg.com/vi/EethUy0gmIM/mqdefault.jpg",
+          "durationSec": 62,
+          "isShort": true,
+          "views": 2240,
+          "likes": 75,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 251.3,
+          "outlier": 0.29,
+          "engRate": 3.39,
+          "dailyViews": {
+            "2026-12-10": 2240
+          }
+        },
+        {
+          "id": "8vKnl8WUPiY",
+          "title": "ธานอสตัวจริงในกองถ่าย คือชายในชุดจับการเคลื่อนไหว #Thanos #Marvel #shorts",
+          "publishedAt": "2026-12-01T09:00:23Z",
+          "thumbnail": "https://i.ytimg.com/vi/8vKnl8WUPiY/mqdefault.jpg",
+          "durationSec": 63,
+          "isShort": true,
+          "views": 20849,
+          "likes": 648,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 2306.5,
+          "outlier": 2.71,
+          "engRate": 3.11,
+          "dailyViews": {
+            "2026-12-10": 20849
+          }
+        },
+        {
+          "id": "kyUBF2Tu-qY",
+          "title": "ติดซอกหิน 5 วัน จนต้องตัดแขนตัวเองเพื่อรอด #127Hours #เรื่องจริง #shorts",
+          "publishedAt": "2026-12-01T05:00:16Z",
+          "thumbnail": "https://i.ytimg.com/vi/kyUBF2Tu-qY/mqdefault.jpg",
+          "durationSec": 63,
+          "isShort": true,
+          "views": 1615,
+          "likes": 50,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 175.4,
+          "outlier": 0.21,
+          "engRate": 3.1,
+          "dailyViews": {
+            "2026-12-10": 1615
+          }
+        },
+        {
+          "id": "lD5nB1g5t6s",
+          "title": "จากนักโทษติดยา สู่ไอรอนแมน แล้วกลับมาเป็นดูม #RDJ #มาร์เวล #shorts",
+          "publishedAt": "2026-11-30T12:00:24Z",
+          "thumbnail": "https://i.ytimg.com/vi/lD5nB1g5t6s/mqdefault.jpg",
+          "durationSec": 70,
+          "isShort": false,
+          "views": 7463,
+          "likes": 231,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 752.8,
+          "outlier": 0.97,
+          "engRate": 3.1,
+          "dailyViews": {
+            "2026-12-10": 7463
+          }
+        },
+        {
+          "id": "3glFzf2420c",
+          "title": "หมาตัวนี้รอเจ้านายที่สถานีทุกวันเกือบ 10 ปี ทั้งที่เขาไม่มีวันกลับมา #ฮาจิโกะ #เรื่องจริง #shorts",
+          "publishedAt": "2026-11-30T05:00:04Z",
+          "thumbnail": "https://i.ytimg.com/vi/3glFzf2420c/mqdefault.jpg",
+          "durationSec": 69,
+          "isShort": false,
+          "views": 1654,
+          "likes": 154,
+          "comments": 2,
+          "viewsToday": 0,
+          "viewsPerDay": 162.1,
+          "outlier": 0.22,
+          "engRate": 9.43,
+          "dailyViews": {
+            "2026-12-10": 1654
+          }
+        },
+        {
+          "id": "BVMbXMMHUhg",
+          "title": "ทั้งโลกกรีดร้องพร้อมกัน ตอนแคปยกค้อนธอร์ #Endgame #มาร์เวล #shorts",
+          "publishedAt": "2026-11-29T12:00:27Z",
+          "thumbnail": "https://i.ytimg.com/vi/BVMbXMMHUhg/mqdefault.jpg",
+          "durationSec": 62,
+          "isShort": true,
+          "views": 12157,
+          "likes": 375,
+          "comments": 3,
+          "viewsToday": 0,
+          "viewsPerDay": 1113.9,
+          "outlier": 1.58,
+          "engRate": 3.11,
+          "dailyViews": {
+            "2026-12-10": 12157
+          }
+        },
+        {
+          "id": "qxRLF7duJqU",
+          "title": "ผู้กำกับไททานิค ดำลงไปหาซากเรือจริง ลึกเกือบ 4 กม. ถึง 33 ครั้ง #Titanic #shorts",
+          "publishedAt": "2026-11-29T05:00:23Z",
+          "thumbnail": "https://i.ytimg.com/vi/qxRLF7duJqU/mqdefault.jpg",
+          "durationSec": 59,
+          "isShort": true,
+          "views": 54648,
+          "likes": 1078,
+          "comments": 4,
+          "viewsToday": 0,
+          "viewsPerDay": 4876.7,
+          "outlier": 7.11,
+          "engRate": 1.98,
+          "dailyViews": {
+            "2026-12-10": 54648
+          }
+        },
+        {
+          "id": "KWOtN-OvkQc",
+          "title": "ปล่อยสิงโตกลับป่าไปแล้ว 1 ปี มันยังวิ่งมากอดเจ้าของ! #สิงโตคริสเตียน #เรื่องจริง #shorts",
+          "publishedAt": "2026-11-28T12:00:19Z",
+          "thumbnail": "https://i.ytimg.com/vi/KWOtN-OvkQc/mqdefault.jpg",
+          "durationSec": 61,
+          "isShort": true,
+          "views": 2353,
+          "likes": 57,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 197.5,
+          "outlier": 0.31,
+          "engRate": 2.42,
+          "dailyViews": {
+            "2026-12-10": 2353
+          }
+        },
+        {
+          "id": "rLhW7MOLhBc",
+          "title": "เครื่องบินตกกลางหิมะแอนดีส แต่มีคนรอดได้ 72 วัน #SocietyOfTheSnow #เรื่องจริง #shorts",
+          "publishedAt": "2026-11-28T05:00:19Z",
+          "thumbnail": "https://i.ytimg.com/vi/rLhW7MOLhBc/mqdefault.jpg",
+          "durationSec": 69,
+          "isShort": false,
+          "views": 1632,
+          "likes": 43,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 133.7,
+          "outlier": 0.21,
+          "engRate": 2.7,
+          "dailyViews": {
+            "2026-12-10": 1632
+          }
+        },
+        {
+          "id": "BynXCAXdb_g",
+          "title": "นักแสดงขึ้นเครื่องบินรบจริง แรงจีเกือบ 8 เท่า ไม่ใช่ CGI #TopGun #เบื้องหลังหนัง #shorts",
+          "publishedAt": "2026-11-27T12:00:21Z",
+          "thumbnail": "https://i.ytimg.com/vi/BynXCAXdb_g/mqdefault.jpg",
+          "durationSec": 60,
+          "isShort": true,
+          "views": 1964,
+          "likes": 55,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 152.1,
+          "outlier": 0.26,
+          "engRate": 2.8,
+          "dailyViews": {
+            "2026-12-10": 1964
+          }
+        },
+        {
+          "id": "MP9cGi_mlDI",
+          "title": "สึนามิเขาหลักซัดครอบครัวนี้แยกกัน แต่รอดครบทั้ง 5 คน #TheImpossible #เรื่องจริง #shorts",
+          "publishedAt": "2026-11-27T05:00:35Z",
+          "thumbnail": "https://i.ytimg.com/vi/MP9cGi_mlDI/mqdefault.jpg",
+          "durationSec": 67,
+          "isShort": false,
+          "views": 1717,
+          "likes": 59,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 130.0,
+          "outlier": 0.22,
+          "engRate": 3.44,
+          "dailyViews": {
+            "2026-12-10": 1717
+          }
+        },
+        {
+          "id": "6ERfKL-M2GU",
+          "title": "ทอม ฮอลแลนด์ สปอยล์จนมาร์เวลต้องส่งคนมาคุม #สไปเดอร์แมน #มาร์เวล #shorts",
+          "publishedAt": "2026-11-26T12:00:11Z",
+          "thumbnail": "https://i.ytimg.com/vi/6ERfKL-M2GU/mqdefault.jpg",
+          "durationSec": 64,
+          "isShort": true,
+          "views": 32358,
+          "likes": 632,
+          "comments": 6,
+          "viewsToday": 0,
+          "viewsPerDay": 2325.5,
+          "outlier": 4.21,
+          "engRate": 1.97,
+          "dailyViews": {
+            "2026-12-10": 32358
+          }
+        },
+        {
+          "id": "lnZkWk3QOuA",
+          "title": "สไนเปอร์ยิง 3 นัด โจรสลัด 3 ศพ ช่วยกัปตันตัวจริง #CaptainPhillips #shorts",
+          "publishedAt": "2026-11-26T05:00:18Z",
+          "thumbnail": "https://i.ytimg.com/vi/lnZkWk3QOuA/mqdefault.jpg",
+          "durationSec": 64,
+          "isShort": true,
+          "views": 1409,
+          "likes": 53,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 99.2,
+          "outlier": 0.18,
+          "engRate": 3.76,
+          "dailyViews": {
+            "2026-12-10": 1409
+          }
+        },
+        {
+          "id": "YjUSs2ZruLs",
+          "title": "คลิปทดสอบหลุดแค่คลิปเดียว ทำให้เดดพูลได้เกิด #เดดพูล #มาร์เวล #shorts",
+          "publishedAt": "2026-11-25T12:00:26Z",
+          "thumbnail": "https://i.ytimg.com/vi/YjUSs2ZruLs/mqdefault.jpg",
+          "durationSec": 62,
+          "isShort": true,
+          "views": 3937,
+          "likes": 124,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 264.0,
+          "outlier": 0.51,
+          "engRate": 3.15,
+          "dailyViews": {
+            "2026-12-10": 3937
+          }
+        },
+        {
+          "id": "HK1iJqEBSgE",
+          "title": "เฉินหลงไถลลงตึก 24 ชั้นด้วยตัวเอง ไม่มีตัวแสดงแทน #เฉินหลง #WhoAmI #shorts",
+          "publishedAt": "2026-11-25T07:27:57Z",
+          "thumbnail": "https://i.ytimg.com/vi/HK1iJqEBSgE/mqdefault.jpg",
+          "durationSec": 57,
+          "isShort": true,
+          "views": 3547,
+          "likes": 170,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 234.8,
+          "outlier": 0.46,
+          "engRate": 4.79,
+          "dailyViews": {
+            "2026-12-10": 3547
+          }
+        },
+        {
+          "id": "LZ0sfNygx38",
+          "title": "ปีนหน้าผา 900 เมตร ไม่มีเชือกสักเส้น ถ้าพลาดก้าวเดียวคือตาย #FreeSolo #shorts",
+          "publishedAt": "2026-11-25T05:00:39Z",
+          "thumbnail": "https://i.ytimg.com/vi/LZ0sfNygx38/mqdefault.jpg",
+          "durationSec": 59,
+          "isShort": true,
+          "views": 1450,
+          "likes": 51,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 95.4,
+          "outlier": 0.19,
+          "engRate": 3.52,
+          "dailyViews": {
+            "2026-12-10": 1450
+          }
+        },
+        {
+          "id": "t55JBE0fuh4",
+          "title": "เครื่องบินร่อนลงกลางแม่น้ำ 155 ชีวิตรอดทุกคน #ปาฏิหาริย์แม่น้ำฮัดสัน #shorts",
+          "publishedAt": "2026-11-24T12:00:19Z",
+          "thumbnail": "https://i.ytimg.com/vi/t55JBE0fuh4/mqdefault.jpg",
+          "durationSec": 58,
+          "isShort": true,
+          "views": 26,
+          "likes": 2,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 1.6,
+          "outlier": 0.0,
+          "engRate": 7.69,
+          "dailyViews": {
+            "2026-12-10": 26
+          }
+        },
+        {
+          "id": "CckgeI8ZB1c",
+          "title": "13 ชีวิตติดถ้ำมืด 18 วัน แต่รอดออกมาครบทุกคน #ถ้ำหลวง #เรื่องจริง #shorts",
+          "publishedAt": "2026-11-24T05:00:40Z",
+          "thumbnail": "https://i.ytimg.com/vi/CckgeI8ZB1c/mqdefault.jpg",
+          "durationSec": 75,
+          "isShort": false,
+          "views": 1318,
+          "likes": 50,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 81.3,
+          "outlier": 0.17,
+          "engRate": 3.79,
+          "dailyViews": {
+            "2026-12-10": 1318
+          }
+        },
+        {
+          "id": "JzlhxCJXxq0",
+          "title": "ทอม ครูซ บิดมอไซค์โดดหน้าผาจริง ไม่ใช่สตันต์แมน ไม่ใช่ CGI #เบื้องหลังหนัง #shorts",
+          "publishedAt": "2026-11-23T10:00:03Z",
+          "thumbnail": "https://i.ytimg.com/vi/JzlhxCJXxq0/mqdefault.jpg",
+          "durationSec": 69,
+          "isShort": false,
+          "views": 3769,
+          "likes": 104,
+          "comments": 3,
+          "viewsToday": 0,
+          "viewsPerDay": 221.7,
+          "outlier": 0.49,
+          "engRate": 2.84,
+          "dailyViews": {
+            "2026-12-10": 3769
+          }
+        },
+        {
+          "id": "emE9piedbzI",
+          "title": "เสือจากัวร์ว่ายมาขอให้คนช่วย หลังกระสุนฝังกว่า 30 เม็ด #เรื่องจริง #shorts",
+          "publishedAt": "2026-11-23T05:00:06Z",
+          "thumbnail": "https://i.ytimg.com/vi/emE9piedbzI/mqdefault.jpg",
+          "durationSec": 77,
+          "isShort": false,
+          "views": 2069,
+          "likes": 79,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 120.2,
+          "outlier": 0.27,
+          "engRate": 3.87,
+          "dailyViews": {
+            "2026-12-10": 2069
+          }
+        }
+      ]
+    },
+    "kwajamapen": {
+      "id": "kwajamapen",
+      "title": "กว่าจะมาเป็น",
+      "avgViews": 1693.0,
+      "totalFetched": 22,
+      "videos": [
+        {
+          "id": "3C-cJI2HoO4",
+          "title": "สตีฟ โรเจอร์ส กลับมาได้ยังไง? #AvengersDoomsday #กัปตันอเมริกา #Shorts",
+          "publishedAt": "2026-12-10T04:50:13Z",
+          "thumbnail": "https://i.ytimg.com/vi/3C-cJI2HoO4/mqdefault.jpg",
+          "durationSec": 57,
+          "isShort": true,
+          "views": 443,
+          "likes": 15,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 443.0,
+          "outlier": 0.26,
+          "engRate": 3.39,
+          "dailyViews": {
+            "2026-12-10": 443
+          }
+        },
+        {
+          "id": "te48bldiZS4",
+          "title": "กว่าจะมาเป็น สตีฟ โรเจอร์ส ที่กลับมาอีกครั้ง | เส้นทางสู่ Avengers: Doomsday EP.1",
+          "publishedAt": "2026-12-10T04:30:20Z",
+          "thumbnail": "https://i.ytimg.com/vi/te48bldiZS4/mqdefault.jpg",
+          "durationSec": 530,
+          "isShort": false,
+          "views": 9,
+          "likes": 1,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 9.0,
+          "outlier": 0.01,
+          "engRate": 22.22,
+          "dailyViews": {
+            "2026-12-10": 9
+          }
+        },
+        {
+          "id": "j05mQEsJJjU",
+          "title": "กว่าจะมาเป็น Avengers: Doomsday | ทุกเส้นทางก่อนเข้าโรง ดูจบรู้เรื่องในคลิปเดียว #มาร์เวล",
+          "publishedAt": "2026-12-09T14:31:37Z",
+          "thumbnail": "https://i.ytimg.com/vi/j05mQEsJJjU/mqdefault.jpg",
+          "durationSec": 3485,
+          "isShort": false,
+          "views": 2471,
+          "likes": 32,
+          "comments": 4,
+          "viewsToday": 0,
+          "viewsPerDay": 2471.0,
+          "outlier": 1.46,
+          "engRate": 1.46,
+          "dailyViews": {
+            "2026-12-10": 2471
+          }
+        },
+        {
+          "id": "Wnj4p6RmIeI",
+          "title": "โลกิกับมัลติเวิร์ส ทำไมดูมถึงมาตอนนี้ | เส้นทางสู่ อเวนเจอร์ส ดูมส์เดย์ #มาร์เวล",
+          "publishedAt": "2026-12-09T06:30:48Z",
+          "thumbnail": "https://i.ytimg.com/vi/Wnj4p6RmIeI/mqdefault.jpg",
+          "durationSec": 563,
+          "isShort": false,
+          "views": 424,
+          "likes": 8,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 370.9,
+          "outlier": 0.25,
+          "engRate": 2.12,
+          "dailyViews": {
+            "2026-12-10": 424
+          }
+        },
+        {
+          "id": "JUdZRO-e2qc",
+          "title": "ทำไมศัตรูใหญ่ของ MCU ต้องเป็นด็อกเตอร์ดูม | คำตอบอยู่ที่โลกิ #มาร์เวล",
+          "publishedAt": "2026-12-09T06:25:08Z",
+          "thumbnail": "https://i.ytimg.com/vi/JUdZRO-e2qc/mqdefault.jpg",
+          "durationSec": 58,
+          "isShort": true,
+          "views": 1463,
+          "likes": 31,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 1275.5,
+          "outlier": 0.86,
+          "engRate": 2.12,
+          "dailyViews": {
+            "2026-12-10": 1463
+          }
+        },
+        {
+          "id": "AoRZ2R_8XQM",
+          "title": "กว่าจะมาเป็นแฟนแทสติกโฟร์ | คอมิก vs หนังทุกภาค ก่อน อเวนเจอร์ส ดูมส์เดย์ #มาร์เวล",
+          "publishedAt": "2026-12-07T07:06:17Z",
+          "thumbnail": "https://i.ytimg.com/vi/AoRZ2R_8XQM/mqdefault.jpg",
+          "durationSec": 586,
+          "isShort": false,
+          "views": 395,
+          "likes": 2,
+          "comments": 2,
+          "viewsToday": 0,
+          "viewsPerDay": 126.7,
+          "outlier": 0.23,
+          "engRate": 1.01,
+          "dailyViews": {
+            "2026-12-10": 395
+          }
+        },
+        {
+          "id": "EI704ukJbe8",
+          "title": "กว่าจะมาเป็นแฟนแทสติกโฟร์ | ทีมฮีโร่ที่เกิดจากความผิดพลาด #มาร์เวล",
+          "publishedAt": "2026-12-07T07:02:04Z",
+          "thumbnail": "https://i.ytimg.com/vi/EI704ukJbe8/mqdefault.jpg",
+          "durationSec": 60,
+          "isShort": true,
+          "views": 1733,
+          "likes": 46,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 555.2,
+          "outlier": 1.02,
+          "engRate": 2.65,
+          "dailyViews": {
+            "2026-12-10": 1733
+          }
+        },
+        {
+          "id": "A6CY98--r0c",
+          "title": "กว่าจะมาเป็นสการ์เล็ตวิทช์ | แม่ที่เสกลูกขึ้นมาเอง แล้วเสียทุกอย่าง #มาร์เวล",
+          "publishedAt": "2026-12-06T09:05:18Z",
+          "thumbnail": "https://i.ytimg.com/vi/A6CY98--r0c/mqdefault.jpg",
+          "durationSec": 68,
+          "isShort": false,
+          "views": 1163,
+          "likes": 24,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 288.2,
+          "outlier": 0.69,
+          "engRate": 2.06,
+          "dailyViews": {
+            "2026-12-10": 1163
+          }
+        },
+        {
+          "id": "X25Bd2nTy0g",
+          "title": "กว่าจะมาเป็นสการ์เล็ตวิตช์ | ฉบับคอมิก vs ฉบับหนัง ต่างกันแค่ไหน #มาร์เวล",
+          "publishedAt": "2026-12-06T05:00:31Z",
+          "thumbnail": "https://i.ytimg.com/vi/X25Bd2nTy0g/mqdefault.jpg",
+          "durationSec": 715,
+          "isShort": false,
+          "views": 7244,
+          "likes": 98,
+          "comments": 3,
+          "viewsToday": 0,
+          "viewsPerDay": 1722.4,
+          "outlier": 4.28,
+          "engRate": 1.39,
+          "dailyViews": {
+            "2026-12-10": 7244
+          }
+        },
+        {
+          "id": "-wekh-grnGU",
+          "title": "กว่าจะมาเป็นจินเบ | ทิ้งตำแหน่งเจ็ดเทพโจรสลัด เพื่อช่วยเอส #วันพีช",
+          "publishedAt": "2026-12-06T05:00:21Z",
+          "thumbnail": "https://i.ytimg.com/vi/-wekh-grnGU/mqdefault.jpg",
+          "durationSec": 58,
+          "isShort": true,
+          "views": 1568,
+          "likes": 31,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 372.8,
+          "outlier": 0.93,
+          "engRate": 1.98,
+          "dailyViews": {
+            "2026-12-10": 1568
+          }
+        },
+        {
+          "id": "hUgTa9P5C1U",
+          "title": "กว่าจะมาเป็นบรูค | อยู่คนเดียวกลางทะเล 50 ปี เพื่อคำสัญญากับวาฬหนึ่งตัว #วันพีช",
+          "publishedAt": "2026-12-05T10:00:04Z",
+          "thumbnail": "https://i.ytimg.com/vi/hUgTa9P5C1U/mqdefault.jpg",
+          "durationSec": 62,
+          "isShort": true,
+          "views": 1756,
+          "likes": 42,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 351.4,
+          "outlier": 1.04,
+          "engRate": 2.39,
+          "dailyViews": {
+            "2026-12-10": 1756
+          }
+        },
+        {
+          "id": "0HJjAlOIfCc",
+          "title": "กว่าจะมาเป็นแฟรงกี้ | ให้รถไฟชนทั้งตัว แต่ไม่ยอมตาย #วันพีช",
+          "publishedAt": "2026-12-05T08:00:25Z",
+          "thumbnail": "https://i.ytimg.com/vi/0HJjAlOIfCc/mqdefault.jpg",
+          "durationSec": 65,
+          "isShort": true,
+          "views": 1375,
+          "likes": 29,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 270.6,
+          "outlier": 0.81,
+          "engRate": 2.11,
+          "dailyViews": {
+            "2026-12-10": 1375
+          }
+        },
+        {
+          "id": "9xgYdsXP2xw",
+          "title": "กว่าจะมาเป็นด็อกเตอร์ดูม | ฉบับคอมิก vs ฉบับหนัง ต่างกันแค่ไหน #มาร์เวล",
+          "publishedAt": "2026-12-05T07:53:17Z",
+          "thumbnail": "https://i.ytimg.com/vi/9xgYdsXP2xw/mqdefault.jpg",
+          "durationSec": 541,
+          "isShort": false,
+          "views": 1844,
+          "likes": 18,
+          "comments": 2,
+          "viewsToday": 0,
+          "viewsPerDay": 362.6,
+          "outlier": 1.09,
+          "engRate": 1.08,
+          "dailyViews": {
+            "2026-12-10": 1844
+          }
+        },
+        {
+          "id": "VjsDWBrOS7M",
+          "title": "กว่าจะมาเป็นด็อกเตอร์ดูม | สวมหน้ากากเหล็กตอนยังร้อนจากเตา #มาร์เวล",
+          "publishedAt": "2026-12-05T07:45:16Z",
+          "thumbnail": "https://i.ytimg.com/vi/VjsDWBrOS7M/mqdefault.jpg",
+          "durationSec": 65,
+          "isShort": true,
+          "views": 4729,
+          "likes": 0,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 928.8,
+          "outlier": 2.79,
+          "engRate": 0.0,
+          "dailyViews": {
+            "2026-12-10": 4729
+          }
+        },
+        {
+          "id": "JT4qTuxkrSU",
+          "title": "กว่าจะมาเป็นอุซป | โกหกทุกวันเพื่อแม่ที่ป่วย จนได้เป็นนักรบแห่งท้องทะเล #วันพีช",
+          "publishedAt": "2026-12-05T05:00:34Z",
+          "thumbnail": "https://i.ytimg.com/vi/JT4qTuxkrSU/mqdefault.jpg",
+          "durationSec": 66,
+          "isShort": false,
+          "views": 1253,
+          "likes": 26,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 240.7,
+          "outlier": 0.74,
+          "engRate": 2.15,
+          "dailyViews": {
+            "2026-12-10": 1253
+          }
+        },
+        {
+          "id": "5mXXo63PEB8",
+          "title": "กว่าจะมาเป็นลูฟี่ | เด็กที่ทำให้แชงคูสเสียแขน จนค่าหัว 3 พันล้าน #วันพีช",
+          "publishedAt": "2026-12-04T10:00:04Z",
+          "thumbnail": "https://i.ytimg.com/vi/5mXXo63PEB8/mqdefault.jpg",
+          "durationSec": 64,
+          "isShort": true,
+          "views": 2290,
+          "likes": 45,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 381.8,
+          "outlier": 1.35,
+          "engRate": 1.97,
+          "dailyViews": {
+            "2026-12-10": 2290
+          }
+        },
+        {
+          "id": "fLIVaBfwf6w",
+          "title": "กว่าจะมาเป็นช็อปเปอร์ | กวางที่ถูกเรียกว่าปีศาจ จนได้เป็นหมอ #วันพีช",
+          "publishedAt": "2026-12-04T08:00:00Z",
+          "thumbnail": "https://i.ytimg.com/vi/fLIVaBfwf6w/mqdefault.jpg",
+          "durationSec": 69,
+          "isShort": false,
+          "views": 2029,
+          "likes": 44,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 333.7,
+          "outlier": 1.2,
+          "engRate": 2.17,
+          "dailyViews": {
+            "2026-12-10": 2029
+          }
+        },
+        {
+          "id": "xwn12HHy6Cg",
+          "title": "กว่าจะมาเป็นโรบิน | เด็ก 8 ขวบค่าหัว 79 ล้าน ที่ทั้งโลกตามล่า #วันพีช",
+          "publishedAt": "2026-12-03T23:00:27Z",
+          "thumbnail": "https://i.ytimg.com/vi/xwn12HHy6Cg/mqdefault.jpg",
+          "durationSec": 63,
+          "isShort": true,
+          "views": 905,
+          "likes": 28,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 140.2,
+          "outlier": 0.53,
+          "engRate": 3.09,
+          "dailyViews": {
+            "2026-12-10": 905
+          }
+        },
+        {
+          "id": "t9L5V7oSlSA",
+          "title": "กว่าจะมาเป็นนามิ | ขโมยมา 8 ปี เพื่อซื้อหมู่บ้านคืน #วันพีช",
+          "publishedAt": "2026-12-03T11:30:36Z",
+          "thumbnail": "https://i.ytimg.com/vi/t9L5V7oSlSA/mqdefault.jpg",
+          "durationSec": 62,
+          "isShort": true,
+          "views": 326,
+          "likes": 5,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 47.0,
+          "outlier": 0.19,
+          "engRate": 1.84,
+          "dailyViews": {
+            "2026-12-10": 326
+          }
+        },
+        {
+          "id": "oIghIv7hlE4",
+          "title": "กว่าจะมาเป็นซันจิ | อดตาย 85 วันบนเกาะหิน ก่อนจะเป็นกุ๊กหมวกฟาง #วันพีช",
+          "publishedAt": "2026-12-03T10:00:17Z",
+          "thumbnail": "https://i.ytimg.com/vi/oIghIv7hlE4/mqdefault.jpg",
+          "durationSec": 63,
+          "isShort": true,
+          "views": 2262,
+          "likes": 31,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 323.3,
+          "outlier": 1.34,
+          "engRate": 1.37,
+          "dailyViews": {
+            "2026-12-10": 2262
+          }
+        },
+        {
+          "id": "Om-8rp1FoJ0",
+          "title": "กว่าจะมาเป็นโซโร | แพ้ 2,000 กว่าครั้ง ก่อนจะเป็นตำนาน #วันพีช #โซโร #onepiece",
+          "publishedAt": "2026-12-03T07:24:59Z",
+          "thumbnail": "https://i.ytimg.com/vi/Om-8rp1FoJ0/mqdefault.jpg",
+          "durationSec": 62,
+          "isShort": true,
+          "views": 1564,
+          "likes": 20,
+          "comments": 1,
+          "viewsToday": 0,
+          "viewsPerDay": 220.1,
+          "outlier": 0.92,
+          "engRate": 1.34,
+          "dailyViews": {
+            "2026-12-10": 1564
+          }
+        },
+        {
+          "id": "LIByqLiSg84",
+          "title": "ไลฟ์สดของ OhhMyGap - Movies",
+          "publishedAt": "2026-10-24T06:38:17Z",
+          "thumbnail": "https://i.ytimg.com/vi/LIByqLiSg84/mqdefault.jpg",
+          "durationSec": 0,
+          "isShort": false,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "viewsToday": 0,
+          "viewsPerDay": 0.0,
+          "outlier": 0.0,
+          "engRate": 0.0,
+          "dailyViews": {
+            "2026-12-10": 0
+          }
+        }
+      ]
+    }
+  }
+}
