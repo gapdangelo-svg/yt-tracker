@@ -1,0 +1,414 @@
+(() => {
+  const THAI_MONTHS = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];
+
+  const state = {
+    raw: null,
+    channelKey: null,
+    range: '7',       // '7' | '30' | '90' | 'all'
+    metric: 'views',  // 'views' | 'subscribers'
+    mode: 'daily',    // 'daily' | 'total'
+    chart: null,
+    deferredPrompt: null
+  };
+
+  const $ = (id) => document.getElementById(id);
+
+  function fmtCompact(n) {
+    if (n === null || n === undefined || Number.isNaN(n)) return '—';
+    const abs = Math.abs(n);
+    if (abs >= 1_000_000) return (n / 1_000_000).toFixed(2).replace(/\.00$/, '') + 'M';
+    if (abs >= 10_000) return (n / 1_000).toFixed(1).replace(/\.0$/, '') + 'K';
+    return Math.round(n).toLocaleString('th-TH');
+  }
+
+  function fmtFull(n) {
+    if (n === null || n === undefined || Number.isNaN(n)) return '—';
+    return Math.round(n).toLocaleString('th-TH');
+  }
+
+  function fmtSigned(n, compact = false) {
+    if (n === null || n === undefined || Number.isNaN(n)) return '—';
+    const sign = n > 0 ? '+' : '';
+    return sign + (compact ? fmtCompact(n) : fmtFull(n));
+  }
+
+  function fmtThaiDate(isoDate) {
+    const [y, m, d] = isoDate.split('-').map(Number);
+    return `${d} ${THAI_MONTHS[m - 1]}`;
+  }
+
+  function fmtUpdatedAt(isoStr) {
+    if (!isoStr) return 'อัปเดตล่าสุด: —';
+    const dt = new Date(isoStr);
+    if (Number.isNaN(dt.getTime())) return `อัปเดตล่าสุด: ${isoStr}`;
+    const d = dt.getDate();
+    const m = THAI_MONTHS[dt.getMonth()];
+    const hh = String(dt.getHours()).padStart(2, '0');
+    const mm = String(dt.getMinutes()).padStart(2, '0');
+    return `อัปเดตล่าสุด: ${d} ${m} ${hh}:${mm} น.`;
+  }
+
+  function enrichDaily(daily) {
+    const sorted = [...daily].sort((a, b) => a.date.localeCompare(b.date));
+    return sorted.map((row, idx) => {
+      const prev = idx > 0 ? sorted[idx - 1] : null;
+      return {
+        ...row,
+        viewsDelta: prev ? row.views - prev.views : 0,
+        subsDelta: prev ? row.subscribers - prev.subscribers : 0,
+        hasPrev: Boolean(prev)
+      };
+    });
+  }
+
+  function sliceByRange(rows, range) {
+    if (range === 'all') return rows;
+    const days = Number(range);
+    if (!days || rows.length <= days) return rows;
+    return rows.slice(-days);
+  }
+
+  function renderChannelSelector() {
+    const select = $('channelSelect');
+    const channels = state.raw?.channels || {};
+    const keys = Object.keys(channels);
+
+    if (keys.length <= 1) {
+      select.classList.add('hidden');
+      return;
+    }
+
+    select.innerHTML = '';
+    keys.forEach((k) => {
+      const ch = channels[k];
+      const opt = document.createElement('option');
+      opt.value = k;
+      opt.textContent = ch.label || ch.title || k;
+      if (k === state.channelKey) opt.selected = true;
+      select.appendChild(opt);
+    });
+    select.classList.remove('hidden');
+  }
+
+  function setDeltaPill(el, value, suffix = 'วันนี้') {
+    el.classList.remove('up', 'down', 'neutral');
+    if (value > 0) {
+      el.classList.add('up');
+      el.textContent = `${fmtSigned(value, true)} ${suffix}`;
+    } else if (value < 0) {
+      el.classList.add('down');
+      el.textContent = `${fmtSigned(value, true)} ${suffix}`;
+    } else {
+      el.classList.add('neutral');
+      el.textContent = `0 ${suffix}`;
+    }
+  }
+
+  function renderChart(rows) {
+    const canvas = $('growthChart');
+    if (!canvas || typeof Chart === 'undefined') return;
+
+    const isViews = state.metric === 'views';
+    const hasMultipleDays = rows.some((r) => r.hasPrev);
+    const isDaily = state.mode === 'daily' && hasMultipleDays;
+    const color = isViews ? '#ff3b5c' : '#38bdf8';
+    const colorSoft = isViews ? 'rgba(255, 59, 92, 0.25)' : 'rgba(56, 189, 248, 0.25)';
+    const colorFade = isViews ? 'rgba(255, 59, 92, 0.0)' : 'rgba(56, 189, 248, 0.0)';
+
+    const plotRows = isDaily ? rows.filter((r) => r.hasPrev) : rows;
+    const labels = plotRows.map((r) => fmtThaiDate(r.date));
+    const values = plotRows.map((r) => {
+      if (isViews) return isDaily ? r.viewsDelta : r.views;
+      return isDaily ? r.subsDelta : r.subscribers;
+    });
+
+    // Update chart summary line
+    const rangeText = state.range === 'all' ? 'ทั้งหมด' : `${state.range} วันล่าสุด`;
+    const metricText = isViews ? 'ยอดวิว' : 'ผู้ติดตาม';
+    if (isDaily) {
+      const sum = values.reduce((a, b) => a + b, 0);
+      $('chartSummaryLabel').textContent = `${metricText}เพิ่มรวม (${rangeText})`;
+      $('chartSummaryValue').textContent = fmtSigned(sum);
+    } else {
+      const latest = values.length ? values[values.length - 1] : 0;
+      $('chartSummaryLabel').textContent = `${metricText}สะสมล่าสุด`;
+      $('chartSummaryValue').textContent = fmtFull(latest);
+    }
+
+    if (state.chart) {
+      state.chart.destroy();
+    }
+
+    const ctx = canvas.getContext('2d');
+    const gradient = ctx.createLinearGradient(0, 0, 0, 210);
+    gradient.addColorStop(0, colorSoft);
+    gradient.addColorStop(1, colorFade);
+
+    state.chart = new Chart(ctx, {
+      type: isDaily ? 'bar' : 'line',
+      data: {
+        labels,
+        datasets: [
+          {
+            label: isDaily ? `${metricText}เพิ่ม/วัน` : `${metricText}รวม`,
+            data: values,
+            backgroundColor: isDaily ? color : gradient,
+            borderColor: color,
+            borderWidth: isDaily ? 0 : 2.5,
+            borderRadius: isDaily ? 6 : 0,
+            maxBarThickness: 28,
+            fill: !isDaily,
+            tension: 0.32,
+            pointRadius: plotRows.length > 20 ? 0 : 3.5,
+            pointHoverRadius: 5,
+            pointBackgroundColor: color
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: {
+          mode: 'index',
+          intersect: false
+        },
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            backgroundColor: '#191f2e',
+            titleColor: '#f3f6fc',
+            bodyColor: '#f3f6fc',
+            borderColor: 'rgba(255,255,255,0.12)',
+            borderWidth: 1,
+            padding: 10,
+            displayColors: false,
+            callbacks: {
+              label: (item) => {
+                const val = item.parsed.y;
+                return isDaily
+                  ? `${metricText}: ${fmtSigned(val)}`
+                  : `${metricText}: ${fmtFull(val)}`;
+              }
+            }
+          }
+        },
+        scales: {
+          x: {
+            grid: { display: false },
+            ticks: {
+              color: '#8b95a8',
+              font: { size: 11 },
+              maxTicksLimit: 6
+            }
+          },
+          y: {
+            beginAtZero: isDaily,
+            grid: { color: 'rgba(255,255,255,0.06)' },
+            border: { display: false },
+            ticks: {
+              color: '#8b95a8',
+              font: { size: 11 },
+              maxTicksLimit: 5,
+              callback: (v) => fmtCompact(v)
+            }
+          }
+        }
+      }
+    });
+  }
+
+  function renderDailyList(rows) {
+    const container = $('dailyList');
+    $('historyCount').textContent = `${rows.length} วัน`;
+
+    if (!rows.length) {
+      container.innerHTML = '<div class="empty-state">ยังไม่มีข้อมูลรายวัน</div>';
+      return;
+    }
+
+    const reversed = [...rows].reverse();
+    const header = `
+      <div class="daily-header">
+        <span>วันที่</span>
+        <span>ยอดวิว (+/วัน)</span>
+        <span>ผู้ติดตาม (+/วัน)</span>
+      </div>
+    `;
+
+    const itemsHtml = reversed.map((r) => {
+      const vCls = !r.hasPrev || r.viewsDelta === 0 ? 'flat' : r.viewsDelta > 0 ? 'up' : 'down';
+      const sCls = !r.hasPrev || r.subsDelta === 0 ? 'flat' : r.subsDelta > 0 ? 'up' : 'down';
+      const vDeltaStr = r.hasPrev ? fmtSigned(r.viewsDelta) : 'วันแรก';
+      const sDeltaStr = r.hasPrev ? fmtSigned(r.subsDelta) : 'วันแรก';
+
+      return `
+        <div class="daily-row">
+          <div class="daily-date">${fmtThaiDate(r.date)}</div>
+          <div class="daily-col">
+            <span class="daily-main">${fmtCompact(r.views)}</span>
+            <span class="daily-delta ${vCls}">${vDeltaStr}</span>
+          </div>
+          <div class="daily-col">
+            <span class="daily-main">${fmtCompact(r.subscribers)}</span>
+            <span class="daily-delta ${sCls}">${sDeltaStr}</span>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    container.innerHTML = header + itemsHtml;
+  }
+
+  function render() {
+    if (!state.raw || !state.channelKey) return;
+    const ch = state.raw.channels[state.channelKey];
+    if (!ch) return;
+
+    // Header
+    $('channelTitle').textContent = ch.title || ch.label || ch.id;
+    $('channelHandle').textContent = ch.handle || ch.channelId || '';
+    $('channelAvatar').src = ch.avatar || './icons/icon.svg';
+    $('updatedAt').textContent = fmtUpdatedAt(state.raw.updatedAt);
+    $('demoBadge').classList.toggle('hidden', !state.raw.isDemo);
+
+    const enriched = enrichDaily(ch.daily || []);
+    const ranged = sliceByRange(enriched, state.range);
+    const latest = enriched[enriched.length - 1];
+
+    if (latest) {
+      $('kpiSubs').textContent = fmtCompact(latest.subscribers);
+      $('kpiViews').textContent = fmtCompact(latest.views);
+      setDeltaPill($('kpiSubsToday'), latest.hasPrev ? latest.subsDelta : 0);
+      setDeltaPill($('kpiViewsToday'), latest.hasPrev ? latest.viewsDelta : 0);
+      $('statVideos').textContent = fmtFull(latest.videos);
+    }
+
+    // Period averages & percentage change
+    const withPrev = ranged.filter((r) => r.hasPrev);
+    if (withPrev.length > 0) {
+      const sumViews = withPrev.reduce((a, r) => a + r.viewsDelta, 0);
+      const sumSubs = withPrev.reduce((a, r) => a + r.subsDelta, 0);
+      $('statAvgViews').textContent = fmtSigned(sumViews / withPrev.length, true);
+      $('statAvgSubs').textContent = fmtSigned(sumSubs / withPrev.length, true);
+
+      const first = ranged[0];
+      const last = ranged[ranged.length - 1];
+      const subsPct = first.subscribers > 0 ? ((last.subscribers - first.subscribers) / first.subscribers) * 100 : 0;
+      const viewsPct = first.views > 0 ? ((last.views - first.views) / first.views) * 100 : 0;
+      const periodTag = state.range === 'all' ? 'ทั้งหมด' : `${state.range} วัน`;
+      $('kpiSubsPct').textContent = `${subsPct >= 0 ? '+' : ''}${subsPct.toFixed(1)}% (${periodTag})`;
+      $('kpiViewsPct').textContent = `${viewsPct >= 0 ? '+' : ''}${viewsPct.toFixed(1)}% (${periodTag})`;
+    } else {
+      $('statAvgViews').textContent = '—';
+      $('statAvgSubs').textContent = '—';
+      $('kpiSubsPct').textContent = '';
+      $('kpiViewsPct').textContent = '';
+    }
+
+    renderChart(ranged);
+    renderDailyList(ranged);
+  }
+
+  async function loadData(bustCache = false) {
+    const btn = $('refreshBtn');
+    btn.classList.add('spinning');
+    try {
+      const url = bustCache ? `./data/history.json?t=${Date.now()}` : './data/history.json';
+      const res = await fetch(url, { cache: 'no-store' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      state.raw = await res.json();
+
+      const keys = Object.keys(state.raw.channels || {});
+      if (!state.channelKey || !state.raw.channels[state.channelKey]) {
+        state.channelKey = keys[0] || null;
+      }
+
+      renderChannelSelector();
+      render();
+    } catch (err) {
+      $('dailyList').innerHTML = `<div class="empty-state">โหลดข้อมูลไม่สำเร็จ (${err.message})</div>`;
+    } finally {
+      setTimeout(() => btn.classList.remove('spinning'), 300);
+    }
+  }
+
+  function setupEvents() {
+    $('refreshBtn').addEventListener('click', () => loadData(true));
+
+    $('channelSelect').addEventListener('change', (e) => {
+      state.channelKey = e.target.value;
+      render();
+    });
+
+    document.querySelectorAll('.range-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.range-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        state.range = btn.dataset.range;
+        render();
+      });
+    });
+
+    document.querySelectorAll('[data-metric]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-metric]').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        state.metric = btn.dataset.metric;
+        render();
+      });
+    });
+
+    document.querySelectorAll('[data-mode]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-mode]').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        state.mode = btn.dataset.mode;
+        render();
+      });
+    });
+  }
+
+  function setupPWA() {
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+
+    const isStandalone =
+      window.matchMedia('(display-mode: standalone)').matches ||
+      window.navigator.standalone === true;
+    if (isStandalone) return;
+
+    const banner = $('installBanner');
+    const installBtn = $('installBtn');
+    const installDesc = $('installDesc');
+
+    // Android / Chrome install prompt
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      state.deferredPrompt = e;
+      banner.classList.remove('hidden');
+    });
+
+    installBtn.addEventListener('click', async () => {
+      if (!state.deferredPrompt) return;
+      state.deferredPrompt.prompt();
+      await state.deferredPrompt.userChoice;
+      state.deferredPrompt = null;
+      banner.classList.add('hidden');
+    });
+
+    // iOS Safari hint
+    const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+    if (isIOS) {
+      installDesc.textContent = 'แตะปุ่มแชร์ (ด้านล่าง) แล้วเลือก "เพิ่มไปยังหน้าจอโฮม"';
+      installBtn.classList.add('hidden');
+      banner.classList.remove('hidden');
+    }
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    setupEvents();
+    setupPWA();
+    loadData(false);
+  });
+})();
