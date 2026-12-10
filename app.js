@@ -70,11 +70,15 @@
 
   function renderChannelSelector() {
     const select = $('channelSelect');
+    const overviewSection = $('overviewSection');
+    const overviewList = $('overviewList');
+    const overviewTotals = $('overviewTotals');
     const channels = state.raw?.channels || {};
     const keys = Object.keys(channels);
 
     if (keys.length <= 1) {
       select.classList.add('hidden');
+      overviewSection.classList.add('hidden');
       return;
     }
 
@@ -83,11 +87,68 @@
       const ch = channels[k];
       const opt = document.createElement('option');
       opt.value = k;
-      opt.textContent = ch.label || ch.title || k;
+      opt.textContent = ch.title || ch.label || k;
       if (k === state.channelKey) opt.selected = true;
       select.appendChild(opt);
     });
     select.classList.remove('hidden');
+
+    // Render multi-channel overview cards
+    let totalSubs = 0;
+    let totalViews = 0;
+    const rowsHtml = keys.map((k) => {
+      const ch = channels[k];
+      const enriched = enrichDaily(ch.daily || []);
+      const latest = enriched[enriched.length - 1];
+      const subs = latest ? latest.subscribers : 0;
+      const views = latest ? latest.views : 0;
+      const videos = latest ? latest.videos : 0;
+      const subsDelta = latest && latest.hasPrev ? latest.subsDelta : 0;
+      const viewsDelta = latest && latest.hasPrev ? latest.viewsDelta : 0;
+      totalSubs += subs;
+      totalViews += views;
+
+      const sCls = subsDelta > 0 ? 'up' : subsDelta < 0 ? 'down' : '';
+      const vCls = viewsDelta > 0 ? 'up' : viewsDelta < 0 ? 'down' : '';
+      const sSub = latest && latest.hasPrev ? `${fmtSigned(subsDelta, true)} ซับ` : 'ซับ';
+      const vSub = latest && latest.hasPrev ? `${fmtSigned(viewsDelta, true)} วิว` : 'วิว';
+      const activeCls = k === state.channelKey ? 'active' : '';
+      const avatar = ch.avatar || './icons/icon.svg';
+      const name = ch.title || ch.label || k;
+
+      return `
+        <button class="overview-item ${activeCls}" data-ch="${k}" type="button">
+          <div class="overview-left">
+            <img class="overview-avatar" src="${avatar}" alt="" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='./icons/icon.svg';" />
+            <div style="min-width:0">
+              <div class="overview-name">${name}</div>
+              <div class="overview-videos">${fmtFull(videos)} คลิป</div>
+            </div>
+          </div>
+          <div class="overview-stats">
+            <div class="overview-stat">
+              <strong>${fmtCompact(subs)}</strong>
+              <span class="${sCls}">${sSub}</span>
+            </div>
+            <div class="overview-stat">
+              <strong>${fmtCompact(views)}</strong>
+              <span class="${vCls}">${vSub}</span>
+            </div>
+          </div>
+        </button>
+      `;
+    }).join('');
+
+    overviewTotals.textContent = `รวม ${fmtCompact(totalSubs)} ซับ · ${fmtCompact(totalViews)} วิว`;
+    overviewList.innerHTML = rowsHtml;
+    overviewList.querySelectorAll('.overview-item').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.channelKey = btn.dataset.ch;
+        renderChannelSelector();
+        render();
+      });
+    });
+    overviewSection.classList.remove('hidden');
   }
 
   function setDeltaPill(el, value, suffix = 'วันนี้') {
@@ -337,6 +398,7 @@
 
     $('channelSelect').addEventListener('change', (e) => {
       state.channelKey = e.target.value;
+      renderChannelSelector();
       render();
     });
 
