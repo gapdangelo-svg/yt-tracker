@@ -1,0 +1,39 @@
+name: Daily YouTube Stats Fetch
+
+on:
+  schedule:
+    # รันอัตโนมัติทุกวันเวลา 08:00 น. เวลาไทย (01:00 UTC)
+    - cron: '0 1 * * *'
+  workflow_dispatch: # กดสั่งรันเองได้ทุกเมื่อจากหน้า GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch YouTube stats
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python scripts/fetch_youtube.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/history.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: update daily YouTube stats"
+            git push
+          fi
