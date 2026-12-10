@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-10T08:50:56+07:00",
+  "updatedAt": "2026-12-10T09:54:12+07:00",
   "channels": {
     "ruengmeeyoowa": {
       "id": "ruengmeeyoowa",
@@ -15,6 +15,38 @@
           "subscribers": 175,
           "views": 53065,
           "videos": 81
+        }
+      ]
+    },
+    "koetkhuenjingdi": {
+      "id": "koetkhuenjingdi",
+      "label": "เกิดขึ้นจริงดิ",
+      "channelId": "UCFR2eNQzrHugo0Vtpss19yQ",
+      "title": "เกิดขึ้นจริงดิ",
+      "handle": "@เกดขนจรงด",
+      "avatar": "https://yt3.ggpht.com/TvCfTGts74kAPz1PJQ_A0Ia_ucmMznbEVYGHcXSn5tJJfW3sH3eX3AgVDisRWSl-0_JWDBa8Hw=s240-c-k-c0x00ffffff-no-rj",
+      "daily": [
+        {
+          "date": "2026-12-10",
+          "subscribers": 483,
+          "views": 328811,
+          "videos": 43
+        }
+      ]
+    },
+    "kwajamapen": {
+      "id": "kwajamapen",
+      "label": "กว่าจะมาเป็น",
+      "channelId": "UCwt20FQAG3klZMX_yQ_V1tA",
+      "title": "กว่าจะมาเป็น",
+      "handle": "@kwajamapen",
+      "avatar": "https://yt3.ggpht.com/-ug5579TiYBuaXdEXyUiQtHcOKyMOA490ixRsrMDuH1nFdrZJbtQgYHG8FLEifYXrq-SZPy6oQ=s240-c-k-c0x00ffffff-no-rj",
+      "daily": [
+        {
+          "date": "2026-12-10",
+          "subscribers": 73,
+          "views": 30521,
+          "videos": 19
         }
       ]
     }
