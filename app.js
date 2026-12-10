@@ -3,10 +3,14 @@
 
   const state = {
     raw: null,
+    videosRaw: null,
     channelKey: null,
-    range: '7',       // '7' | '30' | '90' | 'all'
-    metric: 'views',  // 'views' | 'subscribers'
-    mode: 'daily',    // 'daily' | 'total'
+    activeTab: 'overview', // 'overview' | 'videos'
+    range: '7',            // '7' | '30' | '90' | 'all'
+    metric: 'views',       // 'views' | 'subscribers'
+    mode: 'daily',         // 'daily' | 'total'
+    vFilter: 'all',        // 'all' | 'shorts' | 'long'
+    vSort: 'outlier',      // 'outlier' | 'velocity' | 'views' | 'newest' | 'eng'
     chart: null,
     deferredPrompt: null
   };
@@ -33,8 +37,28 @@
   }
 
   function fmtThaiDate(isoDate) {
-    const [y, m, d] = isoDate.split('-').map(Number);
+    const [, m, d] = isoDate.split('-').map(Number);
     return `${d} ${THAI_MONTHS[m - 1]}`;
+  }
+
+  function fmtPublished(isoStr) {
+    if (!isoStr) return '';
+    const dt = new Date(isoStr);
+    if (Number.isNaN(dt.getTime())) return '';
+    const diffDays = Math.floor((Date.now() - dt.getTime()) / 86_400_000);
+    if (diffDays <= 0) return 'วันนี้';
+    if (diffDays === 1) return 'เมื่อวาน';
+    if (diffDays < 30) return `${diffDays} วันที่แล้ว`;
+    return `${dt.getDate()} ${THAI_MONTHS[dt.getMonth()]}`;
+  }
+
+  function fmtDuration(sec) {
+    if (!sec || sec <= 0) return '';
+    const h = Math.floor(sec / 3600);
+    const m = Math.floor((sec % 3600) / 60);
+    const s = sec % 60;
+    if (h > 0) return `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    return `${m}:${String(s).padStart(2, '0')}`;
   }
 
   function fmtUpdatedAt(isoStr) {
@@ -46,6 +70,14 @@
     const hh = String(dt.getHours()).padStart(2, '0');
     const mm = String(dt.getMinutes()).padStart(2, '0');
     return `อัปเดตล่าสุด: ${d} ${m} ${hh}:${mm} น.`;
+  }
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
   }
 
   function enrichDaily(daily) {
@@ -93,7 +125,6 @@
     });
     select.classList.remove('hidden');
 
-    // Render multi-channel overview cards
     let totalSubs = 0;
     let totalViews = 0;
     const rowsHtml = keys.map((k) => {
@@ -114,7 +145,7 @@
       const vSub = latest && latest.hasPrev ? `${fmtSigned(viewsDelta, true)} วิว` : 'วิว';
       const activeCls = k === state.channelKey ? 'active' : '';
       const avatar = ch.avatar || './icons/icon.svg';
-      const name = ch.title || ch.label || k;
+      const name = escapeHtml(ch.title || ch.label || k);
 
       return `
         <button class="overview-item ${activeCls}" data-ch="${k}" type="button">
@@ -183,7 +214,6 @@
       return isDaily ? r.subsDelta : r.subscribers;
     });
 
-    // Update chart summary line
     const rangeText = state.range === 'all' ? 'ทั้งหมด' : `${state.range} วันล่าสุด`;
     const metricText = isViews ? 'ยอดวิว' : 'ผู้ติดตาม';
     if (isDaily) {
@@ -229,10 +259,7 @@
       options: {
         responsive: true,
         maintainAspectRatio: false,
-        interaction: {
-          mode: 'index',
-          intersect: false
-        },
+        interaction: { mode: 'index', intersect: false },
         plugins: {
           legend: { display: false },
           tooltip: {
@@ -256,11 +283,7 @@
         scales: {
           x: {
             grid: { display: false },
-            ticks: {
-              color: '#8b95a8',
-              font: { size: 11 },
-              maxTicksLimit: 6
-            }
+            ticks: { color: '#8b95a8', font: { size: 11 }, maxTicksLimit: 6 }
           },
           y: {
             beginAtZero: isDaily,
@@ -320,12 +343,111 @@
     container.innerHTML = header + itemsHtml;
   }
 
+  function renderVideosTab(ch, latest) {
+    const vData = state.videosRaw?.channels?.[state.channelKey];
+    const listEl = $('videoList');
+
+    if (!vData || !Array.isArray(vData.videos) || vData.videos.length === 0) {
+      $('insAvgPerVideo').textContent = '—';
+      $('insOutlierCount').textContent = '—';
+      $('insSubPerK').textContent = '—';
+      $('insFormatSplit').textContent = '—';
+      $('videoCount').textContent = '0 คลิป';
+      listEl.innerHTML = '<div class="empty-state">ยังไม่มีข้อมูลวิเคราะห์คลิป (รอระบบดึงข้อมูลรอบถัดไป)</div>';
+      return;
+    }
+
+    const allVids = vData.videos;
+    const avgViews = vData.avgViews || 0;
+    const outliers = allVids.filter((v) => (v.outlier || 0) >= 2.0);
+    const subPerK = latest && latest.views > 0 ? (latest.subscribers / latest.views) * 1000 : 0;
+
+    const shorts = allVids.filter((v) => v.isShort);
+    const longs = allVids.filter((v) => !v.isShort);
+    const avgShorts = shorts.length ? shorts.reduce((a, v) => a + v.views, 0) / shorts.length : 0;
+    const avgLongs = longs.length ? longs.reduce((a, v) => a + v.views, 0) / longs.length : 0;
+
+    $('insAvgPerVideo').textContent = fmtCompact(avgViews);
+    $('insOutlierCount').textContent = `${outliers.length} คลิป`;
+    $('insSubPerK').textContent = `${subPerK.toFixed(1)} ซับ`;
+    if (shorts.length && longs.length) {
+      $('insFormatSplit').textContent = `${fmtCompact(avgShorts)} / ${fmtCompact(avgLongs)}`;
+    } else if (shorts.length) {
+      $('insFormatSplit').textContent = `Shorts ${shorts.length}`;
+    } else {
+      $('insFormatSplit').textContent = `ยาว ${longs.length}`;
+    }
+
+    // Filter
+    let filtered = allVids;
+    if (state.vFilter === 'shorts') filtered = allVids.filter((v) => v.isShort);
+    else if (state.vFilter === 'long') filtered = allVids.filter((v) => !v.isShort);
+
+    // Sort
+    const sorted = [...filtered].sort((a, b) => {
+      switch (state.vSort) {
+        case 'velocity':
+          return (b.viewsToday || b.viewsPerDay || 0) - (a.viewsToday || a.viewsPerDay || 0);
+        case 'views':
+          return (b.views || 0) - (a.views || 0);
+        case 'newest':
+          return (b.publishedAt || '').localeCompare(a.publishedAt || '');
+        case 'eng':
+          return (b.engRate || 0) - (a.engRate || 0);
+        case 'outlier':
+        default:
+          return (b.outlier || 0) - (a.outlier || 0);
+      }
+    });
+
+    $('videoListTitle').textContent = `คลิปของ ${ch.title || ch.label || ch.id}`;
+    $('videoCount').textContent = `${sorted.length} คลิป`;
+
+    if (!sorted.length) {
+      listEl.innerHTML = '<div class="empty-state">ไม่มีคลิปในหมวดที่เลือก</div>';
+      return;
+    }
+
+    listEl.innerHTML = sorted.map((v) => {
+      const isHot = (v.outlier || 0) >= 2.0;
+      const isGood = !isHot && (v.outlier || 0) >= 1.4;
+      const url = v.isShort
+        ? `https://www.youtube.com/shorts/${v.id}`
+        : `https://www.youtube.com/watch?v=${v.id}`;
+      const badges = [];
+      if (isHot) badges.push(`<span class="v-badge hot">🔥 ${v.outlier.toFixed(1)}x ค่าเฉลี่ย</span>`);
+      else if (isGood) badges.push(`<span class="v-badge good">✨ ${v.outlier.toFixed(1)}x</span>`);
+      if (v.viewsToday > 0) badges.push(`<span class="v-badge vel">+${fmtCompact(v.viewsToday)} วันนี้</span>`);
+      else if (v.viewsPerDay >= 50) badges.push(`<span class="v-badge vel">⚡ ${fmtCompact(v.viewsPerDay)}/วัน</span>`);
+
+      return `
+        <a class="video-item ${isHot ? 'is-outlier' : ''}" href="${url}" target="_blank" rel="noopener noreferrer">
+          <div class="video-thumb-wrap">
+            <img src="${v.thumbnail || './icons/icon.svg'}" alt="" loading="lazy" referrerpolicy="no-referrer" />
+            ${v.isShort ? '<span class="video-short-tag">Shorts</span>' : ''}
+            ${v.durationSec ? `<span class="video-dur">${fmtDuration(v.durationSec)}</span>` : ''}
+          </div>
+          <div class="video-body">
+            <div class="video-title">${escapeHtml(v.title)}</div>
+            ${badges.length ? `<div class="video-badges">${badges.join('')}</div>` : ''}
+            <div class="video-meta">
+              <span><strong>${fmtCompact(v.views)}</strong> วิว</span>
+              <span>👍 ${fmtCompact(v.likes)}</span>
+              <span>💬 ${fmtCompact(v.comments)}</span>
+              <span>Eng ${Number(v.engRate || 0).toFixed(1)}%</span>
+              <span>${fmtPublished(v.publishedAt)}</span>
+            </div>
+          </div>
+        </a>
+      `;
+    }).join('');
+  }
+
   function render() {
     if (!state.raw || !state.channelKey) return;
     const ch = state.raw.channels[state.channelKey];
     if (!ch) return;
 
-    // Header
     $('channelTitle').textContent = ch.title || ch.label || ch.id;
     $('channelHandle').textContent = ch.handle || ch.channelId || '';
     $('channelAvatar').src = ch.avatar || './icons/icon.svg';
@@ -344,7 +466,6 @@
       $('statVideos').textContent = fmtFull(latest.videos);
     }
 
-    // Period averages & percentage change
     const withPrev = ranged.filter((r) => r.hasPrev);
     if (withPrev.length > 0) {
       const sumViews = withPrev.reduce((a, r) => a + r.viewsDelta, 0);
@@ -366,18 +487,31 @@
       $('kpiViewsPct').textContent = '';
     }
 
-    renderChart(ranged);
-    renderDailyList(ranged);
+    $('tabOverview').classList.toggle('hidden', state.activeTab !== 'overview');
+    $('tabVideos').classList.toggle('hidden', state.activeTab !== 'videos');
+
+    if (state.activeTab === 'overview') {
+      renderChart(ranged);
+      renderDailyList(ranged);
+    } else {
+      renderVideosTab(ch, latest);
+    }
   }
 
   async function loadData(bustCache = false) {
     const btn = $('refreshBtn');
     btn.classList.add('spinning');
     try {
-      const url = bustCache ? `./data/history.json?t=${Date.now()}` : './data/history.json';
-      const res = await fetch(url, { cache: 'no-store' });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      state.raw = await res.json();
+      const q = bustCache ? `?t=${Date.now()}` : '';
+      const [histRes, vidRes] = await Promise.all([
+        fetch(`./data/history.json${q}`, { cache: 'no-store' }),
+        fetch(`./data/videos.json${q}`, { cache: 'no-store' }).catch(() => null)
+      ]);
+      if (!histRes.ok) throw new Error(`HTTP ${histRes.status}`);
+      state.raw = await histRes.json();
+      if (vidRes && vidRes.ok) {
+        state.videosRaw = await vidRes.json();
+      }
 
       const keys = Object.keys(state.raw.channels || {});
       if (!state.channelKey || !state.raw.channels[state.channelKey]) {
@@ -400,6 +534,15 @@
       state.channelKey = e.target.value;
       renderChannelSelector();
       render();
+    });
+
+    document.querySelectorAll('.main-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.main-tab').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        state.activeTab = btn.dataset.tab;
+        render();
+      });
     });
 
     document.querySelectorAll('.range-btn').forEach((btn) => {
@@ -428,6 +571,20 @@
         render();
       });
     });
+
+    document.querySelectorAll('[data-vfilter]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-vfilter]').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        state.vFilter = btn.dataset.vfilter;
+        render();
+      });
+    });
+
+    $('videoSort').addEventListener('change', (e) => {
+      state.vSort = e.target.value;
+      render();
+    });
   }
 
   function setupPWA() {
@@ -444,7 +601,6 @@
     const installBtn = $('installBtn');
     const installDesc = $('installDesc');
 
-    // Android / Chrome install prompt
     window.addEventListener('beforeinstallprompt', (e) => {
       e.preventDefault();
       state.deferredPrompt = e;
@@ -459,7 +615,6 @@
       banner.classList.add('hidden');
     });
 
-    // iOS Safari hint
     const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
     if (isIOS) {
       installDesc.textContent = 'แตะปุ่มแชร์ (ด้านล่าง) แล้วเลือก "เพิ่มไปยังหน้าจอโฮม"';

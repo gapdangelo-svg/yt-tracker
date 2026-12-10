@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="YT Tracker" />
-  <title>YT Tracker — ติดตามยอดวิว &amp; ผู้ติดตาม</title>
+  <title>YT Tracker — ติดตามยอดวิว &amp; วิเคราะห์คลิปมาแรง</title>
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
   <link rel="apple-touch-icon" href="./icons/icon.svg" />
@@ -58,90 +58,149 @@
       <div id="overviewList" class="overview-list"></div>
     </section>
 
-    <!-- Main KPI Cards -->
-    <section class="kpi-grid" aria-label="สรุปยอดหลัก">
-      <article class="card kpi-card kpi-subs">
-        <div class="kpi-label">
-          <span class="dot dot-blue"></span>
-          ผู้ติดตาม
-        </div>
-        <div id="kpiSubs" class="kpi-value">—</div>
-        <div class="kpi-delta-row">
-          <span id="kpiSubsToday" class="delta-pill neutral">— วันนี้</span>
-          <span id="kpiSubsPct" class="delta-sub">—</span>
-        </div>
-      </article>
-
-      <article class="card kpi-card kpi-views">
-        <div class="kpi-label">
-          <span class="dot dot-red"></span>
-          ยอดวิวรวม
-        </div>
-        <div id="kpiViews" class="kpi-value">—</div>
-        <div class="kpi-delta-row">
-          <span id="kpiViewsToday" class="delta-pill neutral">— วันนี้</span>
-          <span id="kpiViewsPct" class="delta-sub">—</span>
-        </div>
-      </article>
-    </section>
-
-    <!-- Summary Strip -->
-    <section class="mini-grid" aria-label="ค่าเฉลี่ยในช่วงที่เลือก">
-      <div class="mini-card">
-        <span class="mini-label">คลิปทั้งหมด</span>
-        <strong id="statVideos">—</strong>
-      </div>
-      <div class="mini-card">
-        <span class="mini-label">เฉลี่ยวิว/วัน</span>
-        <strong id="statAvgViews">—</strong>
-      </div>
-      <div class="mini-card">
-        <span class="mini-label">เฉลี่ยซับ/วัน</span>
-        <strong id="statAvgSubs">—</strong>
-      </div>
-    </section>
-
-    <!-- Time Range Selector -->
-    <nav class="range-bar" aria-label="ช่วงเวลา">
-      <button class="range-btn active" data-range="7">7 วัน</button>
-      <button class="range-btn" data-range="30">30 วัน</button>
-      <button class="range-btn" data-range="90">90 วัน</button>
-      <button class="range-btn" data-range="all">ทั้งหมด</button>
+    <!-- Main View Switcher -->
+    <nav class="main-tabs" role="tablist" aria-label="เมนูหลัก">
+      <button class="main-tab active" data-tab="overview" role="tab">📊 ภาพรวม &amp; กราฟ</button>
+      <button class="main-tab" data-tab="videos" role="tab">🔥 คลิปมาแรง &amp; Outlier</button>
     </nav>
 
-    <!-- Interactive Chart Card -->
-    <section class="card chart-card">
-      <div class="chart-header">
-        <div class="segmented" role="tablist" aria-label="เลือกตัวชี้วัด">
-          <button class="seg-btn active" data-metric="views">ยอดวิว</button>
-          <button class="seg-btn" data-metric="subscribers">ผู้ติดตาม</button>
+    <!-- TAB 1: Overview & Charts -->
+    <div id="tabOverview" class="tab-panel">
+      <!-- Main KPI Cards -->
+      <section class="kpi-grid" aria-label="สรุปยอดหลัก">
+        <article class="card kpi-card kpi-subs">
+          <div class="kpi-label">
+            <span class="dot dot-blue"></span>
+            ผู้ติดตาม
+          </div>
+          <div id="kpiSubs" class="kpi-value">—</div>
+          <div class="kpi-delta-row">
+            <span id="kpiSubsToday" class="delta-pill neutral">— วันนี้</span>
+            <span id="kpiSubsPct" class="delta-sub">—</span>
+          </div>
+        </article>
+
+        <article class="card kpi-card kpi-views">
+          <div class="kpi-label">
+            <span class="dot dot-red"></span>
+            ยอดวิวรวม
+          </div>
+          <div id="kpiViews" class="kpi-value">—</div>
+          <div class="kpi-delta-row">
+            <span id="kpiViewsToday" class="delta-pill neutral">— วันนี้</span>
+            <span id="kpiViewsPct" class="delta-sub">—</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Summary Strip -->
+      <section class="mini-grid" aria-label="ค่าเฉลี่ยในช่วงที่เลือก">
+        <div class="mini-card">
+          <span class="mini-label">คลิปทั้งหมด</span>
+          <strong id="statVideos">—</strong>
         </div>
-        <div class="segmented" role="tablist" aria-label="เลือกรูปแบบกราฟ">
-          <button class="seg-btn active" data-mode="daily">เพิ่ม/วัน</button>
-          <button class="seg-btn" data-mode="total">ยอดรวม</button>
+        <div class="mini-card">
+          <span class="mini-label">เฉลี่ยวิว/วัน</span>
+          <strong id="statAvgViews">—</strong>
         </div>
-      </div>
+        <div class="mini-card">
+          <span class="mini-label">เฉลี่ยซับ/วัน</span>
+          <strong id="statAvgSubs">—</strong>
+        </div>
+      </section>
 
-      <div class="chart-summary">
-        <span id="chartSummaryLabel">ยอดวิวเพิ่มในช่วง 7 วัน</span>
-        <strong id="chartSummaryValue">—</strong>
-      </div>
+      <!-- Time Range Selector -->
+      <nav class="range-bar" aria-label="ช่วงเวลา">
+        <button class="range-btn active" data-range="7">7 วัน</button>
+        <button class="range-btn" data-range="30">30 วัน</button>
+        <button class="range-btn" data-range="90">90 วัน</button>
+        <button class="range-btn" data-range="all">ทั้งหมด</button>
+      </nav>
 
-      <div class="chart-box">
-        <canvas id="growthChart"></canvas>
-      </div>
-    </section>
+      <!-- Interactive Chart Card -->
+      <section class="card chart-card">
+        <div class="chart-header">
+          <div class="segmented" role="tablist" aria-label="เลือกตัวชี้วัด">
+            <button class="seg-btn active" data-metric="views">ยอดวิว</button>
+            <button class="seg-btn" data-metric="subscribers">ผู้ติดตาม</button>
+          </div>
+          <div class="segmented" role="tablist" aria-label="เลือกรูปแบบกราฟ">
+            <button class="seg-btn active" data-mode="daily">เพิ่ม/วัน</button>
+            <button class="seg-btn" data-mode="total">ยอดรวม</button>
+          </div>
+        </div>
 
-    <!-- Daily Breakdown List -->
-    <section class="card history-card">
-      <div class="section-head">
-        <h2>บันทึกย้อนหลังรายวัน</h2>
-        <span id="historyCount" class="muted">0 วัน</span>
-      </div>
-      <div id="dailyList" class="daily-list">
-        <div class="empty-state">กำลังโหลดข้อมูล...</div>
-      </div>
-    </section>
+        <div class="chart-summary">
+          <span id="chartSummaryLabel">ยอดวิวเพิ่มในช่วง 7 วัน</span>
+          <strong id="chartSummaryValue">—</strong>
+        </div>
+
+        <div class="chart-box">
+          <canvas id="growthChart"></canvas>
+        </div>
+      </section>
+
+      <!-- Daily Breakdown List -->
+      <section class="card history-card">
+        <div class="section-head">
+          <h2>บันทึกย้อนหลังรายวัน</h2>
+          <span id="historyCount" class="muted">0 วัน</span>
+        </div>
+        <div id="dailyList" class="daily-list">
+          <div class="empty-state">กำลังโหลดข้อมูล...</div>
+        </div>
+      </section>
+    </div>
+
+    <!-- TAB 2: Viral Videos & Outliers -->
+    <div id="tabVideos" class="tab-panel hidden">
+      <!-- Channel Video Insights -->
+      <section class="insight-grid" aria-label="สถิติเชิงลึกของคลิป">
+        <div class="insight-card">
+          <span class="mini-label">วิวเฉลี่ย/คลิป</span>
+          <strong id="insAvgPerVideo">—</strong>
+        </div>
+        <div class="insight-card">
+          <span class="mini-label">คลิป Outlier (≥2x)</span>
+          <strong id="insOutlierCount" class="text-amber">—</strong>
+        </div>
+        <div class="insight-card">
+          <span class="mini-label">ซับ / 1,000 วิว</span>
+          <strong id="insSubPerK">—</strong>
+        </div>
+        <div class="insight-card">
+          <span class="mini-label">Shorts vs คลิปยาว</span>
+          <strong id="insFormatSplit">—</strong>
+        </div>
+      </section>
+
+      <!-- Filters & Sort -->
+      <section class="video-controls">
+        <div class="filter-pills" role="tablist" aria-label="ประเภทคลิป">
+          <button class="pill-btn active" data-vfilter="all">ทั้งหมด</button>
+          <button class="pill-btn" data-vfilter="shorts">Shorts</button>
+          <button class="pill-btn" data-vfilter="long">คลิปยาว</button>
+        </div>
+        <select id="videoSort" class="sort-select" aria-label="เรียงตาม">
+          <option value="outlier">🔥 ปังสุด (Outlier)</option>
+          <option value="velocity">⚡ ไหลแรง (วิว/วัน)</option>
+          <option value="views">👑 วิวสูงสุด</option>
+          <option value="newest">🕒 ลงล่าสุด</option>
+          <option value="eng">💬 Eng สูงสุด</option>
+        </select>
+      </section>
+
+      <!-- Video List -->
+      <section class="card videos-card">
+        <div class="section-head">
+          <h2 id="videoListTitle">คลิปทั้งหมด</h2>
+          <span id="videoCount" class="muted">0 คลิป</span>
+        </div>
+        <div id="videoList" class="video-list">
+          <div class="empty-state">กำลังโหลดรายการคลิป...</div>
+        </div>
+      </section>
+    </div>
 
     <!-- PWA Install Banner -->
     <section id="installBanner" class="install-banner hidden">
@@ -153,7 +212,7 @@
     </section>
 
     <footer class="footer">
-      อัปเดตอัตโนมัติทุกวันผ่าน YouTube Data API v3
+      อัปเดตอัตโนมัติทุก 3 ชม. ผ่าน YouTube Data API v3
     </footer>
   </div>
 </body>

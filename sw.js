@@ -1,4 +1,4 @@
-const CACHE_NAME = 'yt-tracker-v3';
+const CACHE_NAME = 'yt-tracker-v4';
 const ASSETS = [
   './',
   './index.html',
