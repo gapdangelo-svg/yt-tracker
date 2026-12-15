@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-14T16:13:18+07:00",
+  "updatedAt": "2026-12-15T15:59:22+07:00",
   "channels": {
     "ruengmeeyoowa": {
       "id": "ruengmeeyoowa",
@@ -39,6 +39,12 @@
           "subscribers": 197,
           "views": 62617,
           "videos": 97
+        },
+        {
+          "date": "2026-12-15",
+          "subscribers": 198,
+          "views": 63552,
+          "videos": 101
         }
       ]
     },
@@ -79,6 +85,12 @@
           "subscribers": 554,
           "views": 409219,
           "videos": 57
+        },
+        {
+          "date": "2026-12-15",
+          "subscribers": 597,
+          "views": 426430,
+          "videos": 59
         }
       ]
     },
@@ -119,6 +131,12 @@
           "subscribers": 183,
           "views": 84500,
           "videos": 33
+        },
+        {
+          "date": "2026-12-15",
+          "subscribers": 192,
+          "views": 96408,
+          "videos": 35
         }
       ]
     }
