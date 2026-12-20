@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T06:37:12+07:00",
+  "updatedAt": "2026-12-20T09:29:54+07:00",
   "channels": {
     "ruengmeeyoowa": {
       "id": "ruengmeeyoowa",
       "title": "เรื่อง...มีอยู่ว่า",
-      "avgViews": 564.9,
+      "avgViews": 565.0,
       "totalFetched": 100,
       "videos": [
         {
@@ -14,16 +14,16 @@
           "thumbnail": "https://i.ytimg.com/vi/1Je631E4ZiA/mqdefault.jpg",
           "durationSec": 3659,
           "isShort": false,
-          "views": 14,
+          "views": 17,
           "likes": 0,
           "comments": 0,
-          "viewsToday": 14,
-          "viewsPerDay": 14.0,
-          "outlier": 0.02,
+          "viewsToday": 17,
+          "viewsPerDay": 17.0,
+          "outlier": 0.03,
           "engRate": 0.0,
           "dailyViews": {
             "2026-12-19": 0,
-            "2026-12-20": 14
+            "2026-12-20": 17
           }
         },
         {
@@ -52,16 +52,16 @@
           "thumbnail": "https://i.ytimg.com/vi/tQHcaO99reY/mqdefault.jpg",
           "durationSec": 865,
           "isShort": false,
-          "views": 10,
+          "views": 12,
           "likes": 1,
           "comments": 0,
-          "viewsToday": 5,
-          "viewsPerDay": 10.0,
+          "viewsToday": 7,
+          "viewsPerDay": 12.0,
           "outlier": 0.02,
-          "engRate": 10.0,
+          "engRate": 8.33,
           "dailyViews": {
             "2026-12-19": 5,
-            "2026-12-20": 10
+            "2026-12-20": 12
           }
         },
         {
@@ -75,7 +75,7 @@
           "likes": 0,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 144.9,
+          "viewsPerDay": 134.1,
           "outlier": 0.38,
           "engRate": 0.0,
           "dailyViews": {
@@ -95,7 +95,7 @@
           "likes": 0,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 12.5,
+          "viewsPerDay": 11.5,
           "outlier": 0.03,
           "engRate": 0.0,
           "dailyViews": {
@@ -111,17 +111,17 @@
           "thumbnail": "https://i.ytimg.com/vi/rCkhURl9c78/mqdefault.jpg",
           "durationSec": 2910,
           "isShort": false,
-          "views": 29,
+          "views": 30,
           "likes": 0,
           "comments": 0,
-          "viewsToday": 0,
-          "viewsPerDay": 11.9,
+          "viewsToday": 1,
+          "viewsPerDay": 11.7,
           "outlier": 0.05,
           "engRate": 0.0,
           "dailyViews": {
             "2026-12-18": 28,
             "2026-12-19": 29,
-            "2026-12-20": 29
+            "2026-12-20": 30
           }
         },
         {
@@ -135,7 +135,7 @@
           "likes": 18,
           "comments": 0,
           "viewsToday": 2,
-          "viewsPerDay": 408.6,
+          "viewsPerDay": 389.8,
           "outlier": 1.8,
           "engRate": 1.77,
           "dailyViews": {
@@ -155,7 +155,7 @@
           "likes": 0,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 8.3,
+          "viewsPerDay": 7.9,
           "outlier": 0.04,
           "engRate": 0.0,
           "dailyViews": {
@@ -176,7 +176,7 @@
           "likes": 12,
           "comments": 0,
           "viewsToday": 2,
-          "viewsPerDay": 124.3,
+          "viewsPerDay": 120.1,
           "outlier": 0.77,
           "engRate": 2.77,
           "dailyViews": {
@@ -198,7 +198,7 @@
           "likes": 0,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 3.4,
+          "viewsPerDay": 3.3,
           "outlier": 0.02,
           "engRate": 0.0,
           "dailyViews": {
@@ -220,7 +220,7 @@
           "likes": 3,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 31.3,
+          "viewsPerDay": 30.5,
           "outlier": 0.25,
           "engRate": 2.16,
           "dailyViews": {
@@ -242,7 +242,7 @@
           "likes": 11,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 244.0,
+          "viewsPerDay": 237.6,
           "outlier": 1.94,
           "engRate": 1.01,
           "dailyViews": {
@@ -264,7 +264,7 @@
           "likes": 1,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 4.6,
+          "viewsPerDay": 4.5,
           "outlier": 0.04,
           "engRate": 4.76,
           "dailyViews": {
@@ -286,7 +286,7 @@
           "likes": 3,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 45.0,
+          "viewsPerDay": 44.0,
           "outlier": 0.43,
           "engRate": 1.23,
           "dailyViews": {
@@ -309,7 +309,7 @@
           "likes": 0,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 4.2,
+          "viewsPerDay": 4.1,
           "outlier": 0.04,
           "engRate": 0.0,
           "dailyViews": {
@@ -332,7 +332,7 @@
           "likes": 0,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 33.6,
+          "viewsPerDay": 32.8,
           "outlier": 0.33,
           "engRate": 0.0,
           "dailyViews": {
@@ -355,7 +355,7 @@
           "likes": 0,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 5.6,
+          "viewsPerDay": 5.5,
           "outlier": 0.05,
           "engRate": 0.0,
           "dailyViews": {
@@ -378,7 +378,7 @@
           "likes": 7,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 159.2,
+          "viewsPerDay": 156.3,
           "outlier": 1.8,
           "engRate": 0.69,
           "dailyViews": {
@@ -398,13 +398,13 @@
           "thumbnail": "https://i.ytimg.com/vi/8gmqR02y5uA/mqdefault.jpg",
           "durationSec": 917,
           "isShort": false,
-          "views": 33,
+          "views": 35,
           "likes": 1,
           "comments": 0,
-          "viewsToday": 1,
-          "viewsPerDay": 5.1,
+          "viewsToday": 3,
+          "viewsPerDay": 5.3,
           "outlier": 0.06,
-          "engRate": 3.03,
+          "engRate": 2.86,
           "dailyViews": {
             "2026-12-14": 25,
             "2026-12-15": 28,
@@ -412,7 +412,7 @@
             "2026-12-17": 29,
             "2026-12-18": 29,
             "2026-12-19": 32,
-            "2026-12-20": 33
+            "2026-12-20": 35
           }
         },
         {
@@ -426,8 +426,8 @@
           "likes": 12,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 159.0,
-          "outlier": 1.83,
+          "viewsPerDay": 156.1,
+          "outlier": 1.82,
           "engRate": 1.16,
           "dailyViews": {
             "2026-12-14": 977,
@@ -474,7 +474,7 @@
           "likes": 16,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 127.8,
+          "viewsPerDay": 125.8,
           "outlier": 1.7,
           "engRate": 1.66,
           "dailyViews": {
@@ -500,7 +500,7 @@
           "likes": 0,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 7.0,
+          "viewsPerDay": 6.9,
           "outlier": 0.09,
           "engRate": 0.0,
           "dailyViews": {
@@ -526,7 +526,7 @@
           "likes": 12,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 117.0,
+          "viewsPerDay": 115.3,
           "outlier": 1.61,
           "engRate": 1.32,
           "dailyViews": {
@@ -578,7 +578,7 @@
           "likes": 20,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 98.3,
+          "viewsPerDay": 96.9,
           "outlier": 1.48,
           "engRate": 2.39,
           "dailyViews": {
@@ -630,7 +630,7 @@
           "likes": 32,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 113.8,
+          "viewsPerDay": 112.3,
           "outlier": 1.77,
           "engRate": 3.2,
           "dailyViews": {
@@ -656,7 +656,7 @@
           "likes": 0,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 3.8,
+          "viewsPerDay": 3.7,
           "outlier": 0.06,
           "engRate": 0.0,
           "dailyViews": {
@@ -683,8 +683,8 @@
           "likes": 16,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 108.2,
-          "outlier": 1.83,
+          "viewsPerDay": 106.9,
+          "outlier": 1.82,
           "engRate": 1.55,
           "dailyViews": {
             "2026-12-11": 979,
@@ -710,7 +710,7 @@
           "likes": 1,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 6.6,
+          "viewsPerDay": 6.5,
           "outlier": 0.11,
           "engRate": 1.59,
           "dailyViews": {
@@ -737,7 +737,7 @@
           "likes": 15,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 94.0,
+          "viewsPerDay": 92.9,
           "outlier": 1.63,
           "engRate": 1.63,
           "dailyViews": {
@@ -765,7 +765,7 @@
           "likes": 1,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 3.7,
+          "viewsPerDay": 3.6,
           "outlier": 0.06,
           "engRate": 2.78,
           "dailyViews": {
@@ -793,7 +793,7 @@
           "likes": 18,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 88.8,
+          "viewsPerDay": 87.8,
           "outlier": 1.68,
           "engRate": 1.9,
           "dailyViews": {
@@ -821,7 +821,7 @@
           "likes": 1,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 6.9,
+          "viewsPerDay": 6.8,
           "outlier": 0.13,
           "engRate": 1.35,
           "dailyViews": {
@@ -849,7 +849,7 @@
           "likes": 25,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 85.8,
+          "viewsPerDay": 84.9,
           "outlier": 1.79,
           "engRate": 2.48,
           "dailyViews": {
@@ -877,7 +877,7 @@
           "likes": 0,
           "comments": 0,
           "viewsToday": 2,
-          "viewsPerDay": 7.8,
+          "viewsPerDay": 7.7,
           "outlier": 0.16,
           "engRate": 0.0,
           "dailyViews": {
@@ -905,7 +905,7 @@
           "likes": 24,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 74.9,
+          "viewsPerDay": 74.2,
           "outlier": 1.68,
           "engRate": 2.53,
           "dailyViews": {
@@ -933,7 +933,7 @@
           "likes": 21,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 42.5,
+          "viewsPerDay": 42.1,
           "outlier": 0.96,
           "engRate": 3.87,
           "dailyViews": {
@@ -989,7 +989,7 @@
           "likes": 0,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 23.8,
+          "viewsPerDay": 23.6,
           "outlier": 0.57,
           "engRate": 0.0,
           "dailyViews": {
@@ -1017,7 +1017,7 @@
           "likes": 11,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 71.4,
+          "viewsPerDay": 70.8,
           "outlier": 1.71,
           "engRate": 1.14,
           "dailyViews": {
@@ -1045,7 +1045,7 @@
           "likes": 0,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 12.6,
+          "viewsPerDay": 12.5,
           "outlier": 0.3,
           "engRate": 0.0,
           "dailyViews": {
@@ -1101,7 +1101,7 @@
           "likes": 32,
           "comments": 1,
           "viewsToday": 0,
-          "viewsPerDay": 99.8,
+          "viewsPerDay": 98.9,
           "outlier": 2.56,
           "engRate": 2.28,
           "dailyViews": {
@@ -1129,7 +1129,7 @@
           "likes": 1,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 6.4,
+          "viewsPerDay": 6.3,
           "outlier": 0.16,
           "engRate": 1.08,
           "dailyViews": {
@@ -1157,7 +1157,7 @@
           "likes": 3,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 5.5,
+          "viewsPerDay": 5.4,
           "outlier": 0.14,
           "engRate": 3.7,
           "dailyViews": {
@@ -1185,7 +1185,7 @@
           "likes": 4,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 38.2,
+          "viewsPerDay": 37.9,
           "outlier": 1.04,
           "engRate": 0.68,
           "dailyViews": {
@@ -1213,7 +1213,7 @@
           "likes": 13,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 66.2,
+          "viewsPerDay": 65.7,
           "outlier": 1.82,
           "engRate": 1.27,
           "dailyViews": {
@@ -1293,11 +1293,11 @@
           "thumbnail": "https://i.ytimg.com/vi/PxUBRfUH7rE/mqdefault.jpg",
           "durationSec": 3211,
           "isShort": false,
-          "views": 1118,
+          "views": 1119,
           "likes": 12,
           "comments": 0,
-          "viewsToday": 0,
-          "viewsPerDay": 68.2,
+          "viewsToday": 1,
+          "viewsPerDay": 67.7,
           "outlier": 1.98,
           "engRate": 1.07,
           "dailyViews": {
@@ -1311,7 +1311,7 @@
             "2026-12-17": 1115,
             "2026-12-18": 1117,
             "2026-12-19": 1118,
-            "2026-12-20": 1118
+            "2026-12-20": 1119
           }
         },
         {
@@ -1325,7 +1325,7 @@
           "likes": 34,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 69.2,
+          "viewsPerDay": 68.7,
           "outlier": 2.01,
           "engRate": 2.99,
           "dailyViews": {
@@ -1353,7 +1353,7 @@
           "likes": 26,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 67.5,
+          "viewsPerDay": 67.0,
           "outlier": 1.98,
           "engRate": 2.32,
           "dailyViews": {
@@ -1381,7 +1381,7 @@
           "likes": 19,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 28.9,
+          "viewsPerDay": 28.6,
           "outlier": 0.86,
           "engRate": 3.93,
           "dailyViews": {
@@ -1437,7 +1437,7 @@
           "likes": 25,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 53.7,
+          "viewsPerDay": 53.3,
           "outlier": 1.66,
           "engRate": 2.67,
           "dailyViews": {
@@ -1521,7 +1521,7 @@
           "likes": 3,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 8.1,
+          "viewsPerDay": 8.0,
           "outlier": 0.25,
           "engRate": 2.08,
           "dailyViews": {
@@ -1549,7 +1549,7 @@
           "likes": 6,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 17.3,
+          "viewsPerDay": 17.2,
           "outlier": 0.56,
           "engRate": 1.88,
           "dailyViews": {
@@ -1577,7 +1577,7 @@
           "likes": 31,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 41.8,
+          "viewsPerDay": 41.5,
           "outlier": 1.38,
           "engRate": 3.98,
           "dailyViews": {
@@ -1605,7 +1605,7 @@
           "likes": 5,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 7.7,
+          "viewsPerDay": 7.6,
           "outlier": 0.25,
           "engRate": 3.47,
           "dailyViews": {
@@ -1661,7 +1661,7 @@
           "likes": 8,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 64.1,
+          "viewsPerDay": 63.7,
           "outlier": 2.2,
           "engRate": 0.64,
           "dailyViews": {
@@ -1745,7 +1745,7 @@
           "likes": 5,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 6.7,
+          "viewsPerDay": 6.6,
           "outlier": 0.23,
           "engRate": 3.79,
           "dailyViews": {
@@ -1801,7 +1801,7 @@
           "likes": 19,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 19.5,
+          "viewsPerDay": 19.4,
           "outlier": 0.71,
           "engRate": 4.76,
           "dailyViews": {
@@ -1829,7 +1829,7 @@
           "likes": 22,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 23.2,
+          "viewsPerDay": 23.1,
           "outlier": 0.85,
           "engRate": 4.59,
           "dailyViews": {
@@ -1857,7 +1857,7 @@
           "likes": 5,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 15.2,
+          "viewsPerDay": 15.1,
           "outlier": 0.58,
           "engRate": 1.53,
           "dailyViews": {
@@ -1885,7 +1885,7 @@
           "likes": 10,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 26.4,
+          "viewsPerDay": 26.3,
           "outlier": 1.01,
           "engRate": 1.75,
           "dailyViews": {
@@ -1913,7 +1913,7 @@
           "likes": 4,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 8.0,
+          "viewsPerDay": 7.9,
           "outlier": 0.31,
           "engRate": 2.3,
           "dailyViews": {
@@ -1969,7 +1969,7 @@
           "likes": 18,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 33.9,
+          "viewsPerDay": 33.7,
           "outlier": 1.35,
           "engRate": 2.37,
           "dailyViews": {
@@ -2025,7 +2025,7 @@
           "likes": 3,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 8.7,
+          "viewsPerDay": 8.6,
           "outlier": 0.35,
           "engRate": 1.52,
           "dailyViews": {
@@ -2053,7 +2053,7 @@
           "likes": 2,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 6.6,
+          "viewsPerDay": 6.5,
           "outlier": 0.27,
           "engRate": 1.33,
           "dailyViews": {
@@ -2081,7 +2081,7 @@
           "likes": 19,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 46.8,
+          "viewsPerDay": 46.6,
           "outlier": 1.94,
           "engRate": 1.73,
           "dailyViews": {
@@ -2109,7 +2109,7 @@
           "likes": 10,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 43.2,
+          "viewsPerDay": 42.9,
           "outlier": 1.8,
           "engRate": 0.98,
           "dailyViews": {
@@ -2137,7 +2137,7 @@
           "likes": 19,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 43.3,
+          "viewsPerDay": 43.1,
           "outlier": 1.82,
           "engRate": 1.85,
           "dailyViews": {
@@ -2165,7 +2165,7 @@
           "likes": 2,
           "comments": 1,
           "viewsToday": 0,
-          "viewsPerDay": 13.1,
+          "viewsPerDay": 13.0,
           "outlier": 0.55,
           "engRate": 0.96,
           "dailyViews": {
@@ -2193,7 +2193,7 @@
           "likes": 17,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 55.1,
+          "viewsPerDay": 54.8,
           "outlier": 2.38,
           "engRate": 1.26,
           "dailyViews": {
@@ -2221,7 +2221,7 @@
           "likes": 20,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 58.0,
+          "viewsPerDay": 57.7,
           "outlier": 2.53,
           "engRate": 1.4,
           "dailyViews": {
@@ -2249,7 +2249,7 @@
           "likes": 22,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 41.6,
+          "viewsPerDay": 41.4,
           "outlier": 1.82,
           "engRate": 2.14,
           "dailyViews": {
@@ -2277,7 +2277,7 @@
           "likes": 3,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 4.2,
+          "viewsPerDay": 4.1,
           "outlier": 0.18,
           "engRate": 2.91,
           "dailyViews": {
@@ -2305,7 +2305,7 @@
           "likes": 19,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 49.3,
+          "viewsPerDay": 49.1,
           "outlier": 2.22,
           "engRate": 1.52,
           "dailyViews": {
@@ -2333,7 +2333,7 @@
           "likes": 15,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 43.1,
+          "viewsPerDay": 42.9,
           "outlier": 1.95,
           "engRate": 1.36,
           "dailyViews": {
@@ -2361,7 +2361,7 @@
           "likes": 16,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 44.0,
+          "viewsPerDay": 43.8,
           "outlier": 2.01,
           "engRate": 1.41,
           "dailyViews": {
@@ -2389,7 +2389,7 @@
           "likes": 4,
           "comments": 1,
           "viewsToday": 0,
-          "viewsPerDay": 7.0,
+          "viewsPerDay": 6.9,
           "outlier": 0.32,
           "engRate": 2.78,
           "dailyViews": {
@@ -2413,12 +2413,12 @@
           "thumbnail": "https://i.ytimg.com/vi/jzfDbb4yqf8/mqdefault.jpg",
           "durationSec": 3626,
           "isShort": false,
-          "views": 4652,
+          "views": 4653,
           "likes": 42,
           "comments": 0,
-          "viewsToday": 5,
-          "viewsPerDay": 176.2,
-          "outlier": 8.23,
+          "viewsToday": 6,
+          "viewsPerDay": 175.4,
+          "outlier": 8.24,
           "engRate": 0.9,
           "dailyViews": {
             "2026-12-10": 4391,
@@ -2431,7 +2431,7 @@
             "2026-12-17": 4637,
             "2026-12-18": 4642,
             "2026-12-19": 4647,
-            "2026-12-20": 4652
+            "2026-12-20": 4653
           }
         },
         {
@@ -2445,7 +2445,7 @@
           "likes": 10,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 48.6,
+          "viewsPerDay": 48.4,
           "outlier": 2.27,
           "engRate": 0.78,
           "dailyViews": {
@@ -2473,7 +2473,7 @@
           "likes": 11,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 49.8,
+          "viewsPerDay": 49.6,
           "outlier": 2.33,
           "engRate": 0.83,
           "dailyViews": {
@@ -2501,7 +2501,7 @@
           "likes": 12,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 50.1,
+          "viewsPerDay": 49.9,
           "outlier": 2.36,
           "engRate": 0.9,
           "dailyViews": {
@@ -2529,7 +2529,7 @@
           "likes": 29,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 56.5,
+          "viewsPerDay": 56.3,
           "outlier": 2.66,
           "engRate": 1.93,
           "dailyViews": {
@@ -2585,7 +2585,7 @@
           "likes": 6,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 36.4,
+          "viewsPerDay": 36.2,
           "outlier": 1.72,
           "engRate": 0.62,
           "dailyViews": {
@@ -2613,7 +2613,7 @@
           "likes": 14,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 44.0,
+          "viewsPerDay": 43.8,
           "outlier": 2.09,
           "engRate": 1.19,
           "dailyViews": {
@@ -2663,7 +2663,7 @@
     "koetkhuenjingdi": {
       "id": "koetkhuenjingdi",
       "title": "เกิดขึ้นจริงดิ",
-      "avgViews": 10771.9,
+      "avgViews": 10816.3,
       "totalFetched": 73,
       "videos": [
         {
@@ -2673,16 +2673,16 @@
           "thumbnail": "https://i.ytimg.com/vi/rUy7PvVXvRw/mqdefault.jpg",
           "durationSec": 54,
           "isShort": true,
-          "views": 7,
+          "views": 8,
           "likes": 1,
           "comments": 0,
-          "viewsToday": 3,
-          "viewsPerDay": 7.0,
+          "viewsToday": 4,
+          "viewsPerDay": 8.0,
           "outlier": 0.0,
-          "engRate": 14.29,
+          "engRate": 12.5,
           "dailyViews": {
             "2026-12-19": 4,
-            "2026-12-20": 7
+            "2026-12-20": 8
           }
         },
         {
@@ -2692,16 +2692,16 @@
           "thumbnail": "https://i.ytimg.com/vi/Dz5QzGizpEA/mqdefault.jpg",
           "durationSec": 55,
           "isShort": true,
-          "views": 2651,
-          "likes": 114,
+          "views": 3211,
+          "likes": 184,
           "comments": 1,
-          "viewsToday": 2387,
-          "viewsPerDay": 2651.0,
-          "outlier": 0.25,
-          "engRate": 4.34,
+          "viewsToday": 2947,
+          "viewsPerDay": 3211.0,
+          "outlier": 0.3,
+          "engRate": 5.76,
           "dailyViews": {
             "2026-12-19": 264,
-            "2026-12-20": 2651
+            "2026-12-20": 3211
           }
         },
         {
@@ -2711,16 +2711,16 @@
           "thumbnail": "https://i.ytimg.com/vi/zfReoK4lvWU/mqdefault.jpg",
           "durationSec": 59,
           "isShort": true,
-          "views": 5890,
-          "likes": 416,
+          "views": 6635,
+          "likes": 565,
           "comments": 0,
-          "viewsToday": 3496,
-          "viewsPerDay": 5890.0,
-          "outlier": 0.55,
-          "engRate": 7.06,
+          "viewsToday": 4241,
+          "viewsPerDay": 6635.0,
+          "outlier": 0.61,
+          "engRate": 8.52,
           "dailyViews": {
             "2026-12-19": 2394,
-            "2026-12-20": 5890
+            "2026-12-20": 6635
           }
         },
         {
@@ -2730,17 +2730,17 @@
           "thumbnail": "https://i.ytimg.com/vi/npNOV2F6xS0/mqdefault.jpg",
           "durationSec": 61,
           "isShort": true,
-          "views": 4871,
-          "likes": 226,
-          "comments": 0,
-          "viewsToday": 945,
-          "viewsPerDay": 3282.5,
+          "views": 4909,
+          "likes": 234,
+          "comments": 1,
+          "viewsToday": 983,
+          "viewsPerDay": 3060.7,
           "outlier": 0.45,
-          "engRate": 4.64,
+          "engRate": 4.79,
           "dailyViews": {
             "2026-12-18": 1141,
             "2026-12-19": 3926,
-            "2026-12-20": 4871
+            "2026-12-20": 4909
           }
         },
         {
@@ -2750,17 +2750,17 @@
           "thumbnail": "https://i.ytimg.com/vi/61yYu4zkUGQ/mqdefault.jpg",
           "durationSec": 59,
           "isShort": true,
-          "views": 3866,
-          "likes": 137,
+          "views": 4059,
+          "likes": 146,
           "comments": 1,
-          "viewsToday": 963,
-          "viewsPerDay": 2403.0,
-          "outlier": 0.36,
-          "engRate": 3.57,
+          "viewsToday": 1156,
+          "viewsPerDay": 2347.9,
+          "outlier": 0.38,
+          "engRate": 3.62,
           "dailyViews": {
             "2026-12-18": 1288,
             "2026-12-19": 2903,
-            "2026-12-20": 3866
+            "2026-12-20": 4059
           }
         },
         {
@@ -2770,17 +2770,17 @@
           "thumbnail": "https://i.ytimg.com/vi/kHzKimgjprc/mqdefault.jpg",
           "durationSec": 60,
           "isShort": true,
-          "views": 2742,
-          "likes": 93,
+          "views": 2812,
+          "likes": 96,
           "comments": 0,
-          "viewsToday": 514,
-          "viewsPerDay": 1544.3,
-          "outlier": 0.25,
-          "engRate": 3.39,
+          "viewsToday": 584,
+          "viewsPerDay": 1483.5,
+          "outlier": 0.26,
+          "engRate": 3.41,
           "dailyViews": {
             "2026-12-18": 933,
             "2026-12-19": 2228,
-            "2026-12-20": 2742
+            "2026-12-20": 2812
           }
         },
         {
@@ -2790,17 +2790,17 @@
           "thumbnail": "https://i.ytimg.com/vi/eOte3DW3eU4/mqdefault.jpg",
           "durationSec": 61,
           "isShort": true,
-          "views": 1755,
-          "likes": 83,
+          "views": 1758,
+          "likes": 82,
           "comments": 0,
-          "viewsToday": 25,
-          "viewsPerDay": 706.5,
+          "viewsToday": 28,
+          "viewsPerDay": 675.1,
           "outlier": 0.16,
-          "engRate": 4.73,
+          "engRate": 4.66,
           "dailyViews": {
             "2026-12-18": 1521,
             "2026-12-19": 1730,
-            "2026-12-20": 1755
+            "2026-12-20": 1758
           }
         },
         {
@@ -2810,18 +2810,18 @@
           "thumbnail": "https://i.ytimg.com/vi/V58RSqpBO7E/mqdefault.jpg",
           "durationSec": 58,
           "isShort": true,
-          "views": 45266,
-          "likes": 1840,
+          "views": 46810,
+          "likes": 1943,
           "comments": 7,
-          "viewsToday": 9415,
-          "viewsPerDay": 17349.3,
-          "outlier": 4.2,
-          "engRate": 4.08,
+          "viewsToday": 10959,
+          "viewsPerDay": 17152.6,
+          "outlier": 4.33,
+          "engRate": 4.17,
           "dailyViews": {
             "2026-12-17": 857,
             "2026-12-18": 12493,
             "2026-12-19": 35851,
-            "2026-12-20": 45266
+            "2026-12-20": 46810
           }
         },
         {
@@ -2831,18 +2831,18 @@
           "thumbnail": "https://i.ytimg.com/vi/JQbZ8-ynppw/mqdefault.jpg",
           "durationSec": 61,
           "isShort": true,
-          "views": 1805,
+          "views": 1808,
           "likes": 77,
           "comments": 0,
-          "viewsToday": 16,
-          "viewsPerDay": 650.3,
+          "viewsToday": 19,
+          "viewsPerDay": 624.4,
           "outlier": 0.17,
-          "engRate": 4.27,
+          "engRate": 4.26,
           "dailyViews": {
             "2026-12-17": 1087,
             "2026-12-18": 1643,
             "2026-12-19": 1789,
-            "2026-12-20": 1805
+            "2026-12-20": 1808
           }
         },
         {
@@ -2852,19 +2852,19 @@
           "thumbnail": "https://i.ytimg.com/vi/8k7vWcuB0IU/mqdefault.jpg",
           "durationSec": 59,
           "isShort": true,
-          "views": 2143,
-          "likes": 81,
+          "views": 2148,
+          "likes": 82,
           "comments": 0,
-          "viewsToday": 34,
-          "viewsPerDay": 615.1,
+          "viewsToday": 39,
+          "viewsPerDay": 596.0,
           "outlier": 0.2,
-          "engRate": 3.78,
+          "engRate": 3.82,
           "dailyViews": {
             "2026-12-16": 1090,
             "2026-12-17": 1601,
             "2026-12-18": 2050,
             "2026-12-19": 2109,
-            "2026-12-20": 2143
+            "2026-12-20": 2148
           }
         },
         {
@@ -2874,11 +2874,11 @@
           "thumbnail": "https://i.ytimg.com/vi/VTksZGxOh5s/mqdefault.jpg",
           "durationSec": 62,
           "isShort": true,
-          "views": 5681,
+          "views": 5685,
           "likes": 230,
           "comments": 0,
-          "viewsToday": 69,
-          "viewsPerDay": 1574.2,
+          "viewsToday": 73,
+          "viewsPerDay": 1524.6,
           "outlier": 0.53,
           "engRate": 4.05,
           "dailyViews": {
@@ -2886,7 +2886,7 @@
             "2026-12-17": 3461,
             "2026-12-18": 5089,
             "2026-12-19": 5612,
-            "2026-12-20": 5681
+            "2026-12-20": 5685
           }
         },
         {
@@ -2896,19 +2896,19 @@
           "thumbnail": "https://i.ytimg.com/vi/QqEaJJiOnNE/mqdefault.jpg",
           "durationSec": 62,
           "isShort": true,
-          "views": 4428,
-          "likes": 151,
+          "views": 4435,
+          "likes": 152,
           "comments": 0,
-          "viewsToday": 48,
-          "viewsPerDay": 1172.8,
+          "viewsToday": 55,
+          "viewsPerDay": 1138.5,
           "outlier": 0.41,
-          "engRate": 3.41,
+          "engRate": 3.43,
           "dailyViews": {
             "2026-12-16": 2639,
             "2026-12-17": 3718,
             "2026-12-18": 4161,
             "2026-12-19": 4380,
-            "2026-12-20": 4428
+            "2026-12-20": 4435
           }
         },
         {
@@ -2922,7 +2922,7 @@
           "likes": 83,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 472.4,
+          "viewsPerDay": 460.0,
           "outlier": 0.2,
           "engRate": 3.92,
           "dailyViews": {
@@ -2944,7 +2944,7 @@
           "likes": 141,
           "comments": 0,
           "viewsToday": 2,
-          "viewsPerDay": 577.1,
+          "viewsPerDay": 562.5,
           "outlier": 0.25,
           "engRate": 5.3,
           "dailyViews": {
@@ -2966,7 +2966,7 @@
           "likes": 93,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 328.8,
+          "viewsPerDay": 320.7,
           "outlier": 0.15,
           "engRate": 5.92,
           "dailyViews": {
@@ -2985,20 +2985,20 @@
           "thumbnail": "https://i.ytimg.com/vi/DkgR2C1WKko/mqdefault.jpg",
           "durationSec": 58,
           "isShort": true,
-          "views": 4508,
+          "views": 4511,
           "likes": 149,
           "comments": 0,
-          "viewsToday": 17,
-          "viewsPerDay": 822.0,
+          "viewsToday": 20,
+          "viewsPerDay": 805.0,
           "outlier": 0.42,
-          "engRate": 3.31,
+          "engRate": 3.3,
           "dailyViews": {
             "2026-12-15": 1315,
             "2026-12-16": 3122,
             "2026-12-17": 3794,
             "2026-12-18": 4398,
             "2026-12-19": 4491,
-            "2026-12-20": 4508
+            "2026-12-20": 4511
           }
         },
         {
@@ -3008,12 +3008,12 @@
           "thumbnail": "https://i.ytimg.com/vi/XF2Nj-umjWw/mqdefault.jpg",
           "durationSec": 62,
           "isShort": true,
-          "views": 8477,
+          "views": 8480,
           "likes": 341,
           "comments": 0,
-          "viewsToday": 17,
-          "viewsPerDay": 1511.3,
-          "outlier": 0.79,
+          "viewsToday": 20,
+          "viewsPerDay": 1480.2,
+          "outlier": 0.78,
           "engRate": 4.02,
           "dailyViews": {
             "2026-12-14": 8,
@@ -3022,7 +3022,7 @@
             "2026-12-17": 7428,
             "2026-12-18": 8338,
             "2026-12-19": 8460,
-            "2026-12-20": 8477
+            "2026-12-20": 8480
           }
         },
         {
@@ -3032,11 +3032,11 @@
           "thumbnail": "https://i.ytimg.com/vi/rHJeiPccaao/mqdefault.jpg",
           "durationSec": 62,
           "isShort": true,
-          "views": 4986,
+          "views": 4988,
           "likes": 216,
           "comments": 2,
-          "viewsToday": 37,
-          "viewsPerDay": 863.3,
+          "viewsToday": 39,
+          "viewsPerDay": 846.0,
           "outlier": 0.46,
           "engRate": 4.37,
           "dailyViews": {
@@ -3046,7 +3046,7 @@
             "2026-12-17": 4819,
             "2026-12-18": 4898,
             "2026-12-19": 4949,
-            "2026-12-20": 4986
+            "2026-12-20": 4988
           }
         },
         {
@@ -3060,7 +3060,7 @@
           "likes": 134,
           "comments": 0,
           "viewsToday": 3,
-          "viewsPerDay": 397.1,
+          "viewsPerDay": 389.9,
           "outlier": 0.24,
           "engRate": 5.2,
           "dailyViews": {
@@ -3084,7 +3084,7 @@
           "likes": 254,
           "comments": 0,
           "viewsToday": 16,
-          "viewsPerDay": 1001.2,
+          "viewsPerDay": 983.3,
           "outlier": 0.61,
           "engRate": 3.84,
           "dailyViews": {
@@ -3104,12 +3104,12 @@
           "thumbnail": "https://i.ytimg.com/vi/3p48XXL4EPo/mqdefault.jpg",
           "durationSec": 61,
           "isShort": true,
-          "views": 259714,
-          "likes": 9707,
+          "views": 259755,
+          "likes": 9708,
           "comments": 35,
-          "viewsToday": 753,
-          "viewsPerDay": 38330.1,
-          "outlier": 24.11,
+          "viewsToday": 794,
+          "viewsPerDay": 37669.4,
+          "outlier": 24.02,
           "engRate": 3.75,
           "dailyViews": {
             "2026-12-13": 500,
@@ -3119,7 +3119,7 @@
             "2026-12-17": 248865,
             "2026-12-18": 257325,
             "2026-12-19": 258961,
-            "2026-12-20": 259714
+            "2026-12-20": 259755
           }
         },
         {
@@ -3133,7 +3133,7 @@
           "likes": 47,
           "comments": 0,
           "viewsToday": 2,
-          "viewsPerDay": 233.6,
+          "viewsPerDay": 229.9,
           "outlier": 0.16,
           "engRate": 2.69,
           "dailyViews": {
@@ -3155,12 +3155,12 @@
           "thumbnail": "https://i.ytimg.com/vi/WQIe7RFBfuc/mqdefault.jpg",
           "durationSec": 60,
           "isShort": true,
-          "views": 17027,
+          "views": 17034,
           "likes": 617,
           "comments": 1,
-          "viewsToday": 20,
-          "viewsPerDay": 2237.8,
-          "outlier": 1.58,
+          "viewsToday": 27,
+          "viewsPerDay": 2204.0,
+          "outlier": 1.57,
           "engRate": 3.63,
           "dailyViews": {
             "2026-12-12": 1166,
@@ -3171,7 +3171,7 @@
             "2026-12-17": 16871,
             "2026-12-18": 16917,
             "2026-12-19": 17007,
-            "2026-12-20": 17027
+            "2026-12-20": 17034
           }
         },
         {
@@ -3185,7 +3185,7 @@
           "likes": 56,
           "comments": 0,
           "viewsToday": 4,
-          "viewsPerDay": 183.5,
+          "viewsPerDay": 180.7,
           "outlier": 0.13,
           "engRate": 3.92,
           "dailyViews": {
@@ -3211,7 +3211,7 @@
           "likes": 70,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 316.6,
+          "viewsPerDay": 312.2,
           "outlier": 0.25,
           "engRate": 2.61,
           "dailyViews": {
@@ -3237,7 +3237,7 @@
           "likes": 145,
           "comments": 1,
           "viewsToday": 2,
-          "viewsPerDay": 504.6,
+          "viewsPerDay": 497.7,
           "outlier": 0.4,
           "engRate": 3.36,
           "dailyViews": {
@@ -3263,7 +3263,7 @@
           "likes": 33,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 135.9,
+          "viewsPerDay": 134.1,
           "outlier": 0.11,
           "engRate": 2.77,
           "dailyViews": {
@@ -3289,7 +3289,7 @@
           "likes": 94,
           "comments": 0,
           "viewsToday": 2,
-          "viewsPerDay": 319.0,
+          "viewsPerDay": 315.0,
           "outlier": 0.28,
           "engRate": 3.11,
           "dailyViews": {
@@ -3316,7 +3316,7 @@
           "likes": 70,
           "comments": 0,
           "viewsToday": 2,
-          "viewsPerDay": 243.4,
+          "viewsPerDay": 240.4,
           "outlier": 0.22,
           "engRate": 2.99,
           "dailyViews": {
@@ -3344,7 +3344,7 @@
           "likes": 55,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 184.3,
+          "viewsPerDay": 182.1,
           "outlier": 0.17,
           "engRate": 3.05,
           "dailyViews": {
@@ -3368,11 +3368,11 @@
           "thumbnail": "https://i.ytimg.com/vi/hT-Goew9wj8/mqdefault.jpg",
           "durationSec": 61,
           "isShort": true,
-          "views": 1473,
+          "views": 1475,
           "likes": 37,
           "comments": 0,
-          "viewsToday": 4,
-          "viewsPerDay": 140.5,
+          "viewsToday": 6,
+          "viewsPerDay": 139.1,
           "outlier": 0.14,
           "engRate": 2.51,
           "dailyViews": {
@@ -3386,7 +3386,7 @@
             "2026-12-17": 1461,
             "2026-12-18": 1462,
             "2026-12-19": 1469,
-            "2026-12-20": 1473
+            "2026-12-20": 1475
           }
         },
         {
@@ -3400,8 +3400,8 @@
           "likes": 275,
           "comments": 1,
           "viewsToday": 5,
-          "viewsPerDay": 735.2,
-          "outlier": 0.74,
+          "viewsPerDay": 727.1,
+          "outlier": 0.73,
           "engRate": 3.48,
           "dailyViews": {
             "2026-12-10": 3194,
@@ -3428,8 +3428,8 @@
           "likes": 121,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 494.2,
-          "outlier": 0.53,
+          "viewsPerDay": 489.1,
+          "outlier": 0.52,
           "engRate": 2.13,
           "dailyViews": {
             "2026-12-10": 5161,
@@ -3456,7 +3456,7 @@
           "likes": 93,
           "comments": 3,
           "viewsToday": 0,
-          "viewsPerDay": 176.8,
+          "viewsPerDay": 175.0,
           "outlier": 0.19,
           "engRate": 4.68,
           "dailyViews": {
@@ -3484,7 +3484,7 @@
           "likes": 175,
           "comments": 1,
           "viewsToday": 0,
-          "viewsPerDay": 347.7,
+          "viewsPerDay": 344.2,
           "outlier": 0.38,
           "engRate": 4.3,
           "dailyViews": {
@@ -3512,7 +3512,7 @@
           "likes": 102,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 183.0,
+          "viewsPerDay": 181.3,
           "outlier": 0.21,
           "engRate": 4.46,
           "dailyViews": {
@@ -3536,12 +3536,12 @@
           "thumbnail": "https://i.ytimg.com/vi/mMLAmcIX_Rw/mqdefault.jpg",
           "durationSec": 59,
           "isShort": true,
-          "views": 53970,
+          "views": 53975,
           "likes": 1632,
           "comments": 22,
-          "viewsToday": 82,
-          "viewsPerDay": 4280.3,
-          "outlier": 5.01,
+          "viewsToday": 87,
+          "viewsPerDay": 4240.3,
+          "outlier": 4.99,
           "engRate": 3.06,
           "dailyViews": {
             "2026-12-10": 30800,
@@ -3554,7 +3554,7 @@
             "2026-12-17": 53660,
             "2026-12-18": 53744,
             "2026-12-19": 53888,
-            "2026-12-20": 53970
+            "2026-12-20": 53975
           }
         },
         {
@@ -3568,7 +3568,7 @@
           "likes": 68,
           "comments": 1,
           "viewsToday": 6,
-          "viewsPerDay": 134.9,
+          "viewsPerDay": 133.7,
           "outlier": 0.16,
           "engRate": 4.0,
           "dailyViews": {
@@ -3596,7 +3596,7 @@
           "likes": 129,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 163.5,
+          "viewsPerDay": 162.1,
           "outlier": 0.2,
           "engRate": 5.85,
           "dailyViews": {
@@ -3624,8 +3624,8 @@
           "likes": 354,
           "comments": 1,
           "viewsToday": 2,
-          "viewsPerDay": 963.8,
-          "outlier": 1.22,
+          "viewsPerDay": 955.4,
+          "outlier": 1.21,
           "engRate": 2.71,
           "dailyViews": {
             "2026-12-10": 12856,
@@ -3652,7 +3652,7 @@
           "likes": 75,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 162.6,
+          "viewsPerDay": 161.2,
           "outlier": 0.21,
           "engRate": 3.35,
           "dailyViews": {
@@ -3676,12 +3676,12 @@
           "thumbnail": "https://i.ytimg.com/vi/j-ftS6krZX4/mqdefault.jpg",
           "durationSec": 61,
           "isShort": true,
-          "views": 28654,
+          "views": 28657,
           "likes": 956,
           "comments": 3,
-          "viewsToday": 11,
-          "viewsPerDay": 1978.4,
-          "outlier": 2.66,
+          "viewsToday": 14,
+          "viewsPerDay": 1962.3,
+          "outlier": 2.65,
           "engRate": 3.35,
           "dailyViews": {
             "2026-12-10": 28284,
@@ -3694,7 +3694,7 @@
             "2026-12-17": 28565,
             "2026-12-18": 28617,
             "2026-12-19": 28643,
-            "2026-12-20": 28654
+            "2026-12-20": 28657
           }
         },
         {
@@ -3708,7 +3708,7 @@
           "likes": 261,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 372.0,
+          "viewsPerDay": 369.0,
           "outlier": 0.5,
           "engRate": 4.8,
           "dailyViews": {
@@ -3736,7 +3736,7 @@
           "likes": 58,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 92.4,
+          "viewsPerDay": 91.6,
           "outlier": 0.13,
           "engRate": 4.25,
           "dailyViews": {
@@ -3764,8 +3764,8 @@
           "likes": 375,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 894.6,
-          "outlier": 1.29,
+          "viewsPerDay": 887.7,
+          "outlier": 1.28,
           "engRate": 2.71,
           "dailyViews": {
             "2026-12-10": 13663,
@@ -3792,7 +3792,7 @@
           "likes": 360,
           "comments": 4,
           "viewsToday": 0,
-          "viewsPerDay": 595.7,
+          "viewsPerDay": 591.1,
           "outlier": 0.86,
           "engRate": 3.91,
           "dailyViews": {
@@ -3820,7 +3820,7 @@
           "likes": 226,
           "comments": 0,
           "viewsToday": 2,
-          "viewsPerDay": 369.9,
+          "viewsPerDay": 367.1,
           "outlier": 0.54,
           "engRate": 3.87,
           "dailyViews": {
@@ -3848,7 +3848,7 @@
           "likes": 358,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 536.6,
+          "viewsPerDay": 532.7,
           "outlier": 0.82,
           "engRate": 4.05,
           "dailyViews": {
@@ -3876,8 +3876,8 @@
           "likes": 1312,
           "comments": 9,
           "viewsToday": 0,
-          "viewsPerDay": 1958.5,
-          "outlier": 3.02,
+          "viewsPerDay": 1944.4,
+          "outlier": 3.01,
           "engRate": 4.06,
           "dailyViews": {
             "2026-12-10": 32416,
@@ -3904,7 +3904,7 @@
           "likes": 50,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 102.7,
+          "viewsPerDay": 102.0,
           "outlier": 0.16,
           "engRate": 2.9,
           "dailyViews": {
@@ -3932,7 +3932,7 @@
           "likes": 151,
           "comments": 1,
           "viewsToday": 1,
-          "viewsPerDay": 293.9,
+          "viewsPerDay": 291.9,
           "outlier": 0.48,
           "engRate": 2.96,
           "dailyViews": {
@@ -3960,8 +3960,8 @@
           "likes": 185,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 358.2,
-          "outlier": 0.59,
+          "viewsPerDay": 355.8,
+          "outlier": 0.58,
           "engRate": 2.93,
           "dailyViews": {
             "2026-12-10": 6286,
@@ -3988,7 +3988,7 @@
           "likes": 48,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 91.9,
+          "viewsPerDay": 91.3,
           "outlier": 0.15,
           "engRate": 2.94,
           "dailyViews": {
@@ -4016,7 +4016,7 @@
           "likes": 75,
           "comments": 1,
           "viewsToday": 0,
-          "viewsPerDay": 122.6,
+          "viewsPerDay": 121.9,
           "outlier": 0.21,
           "engRate": 3.35,
           "dailyViews": {
@@ -4040,12 +4040,12 @@
           "thumbnail": "https://i.ytimg.com/vi/8vKnl8WUPiY/mqdefault.jpg",
           "durationSec": 63,
           "isShort": true,
-          "views": 21064,
+          "views": 21065,
           "likes": 653,
           "comments": 1,
-          "viewsToday": 3,
-          "viewsPerDay": 1131.9,
-          "outlier": 1.96,
+          "viewsToday": 4,
+          "viewsPerDay": 1124.7,
+          "outlier": 1.95,
           "engRate": 3.1,
           "dailyViews": {
             "2026-12-10": 20849,
@@ -4058,7 +4058,7 @@
             "2026-12-17": 21038,
             "2026-12-18": 21052,
             "2026-12-19": 21061,
-            "2026-12-20": 21064
+            "2026-12-20": 21065
           }
         },
         {
@@ -4072,7 +4072,7 @@
           "likes": 50,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 88.0,
+          "viewsPerDay": 87.4,
           "outlier": 0.15,
           "engRate": 3.03,
           "dailyViews": {
@@ -4100,8 +4100,8 @@
           "likes": 232,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 384.4,
-          "outlier": 0.7,
+          "viewsPerDay": 382.0,
+          "outlier": 0.69,
           "engRate": 3.1,
           "dailyViews": {
             "2026-12-10": 7463,
@@ -4128,7 +4128,7 @@
           "likes": 153,
           "comments": 2,
           "viewsToday": 0,
-          "viewsPerDay": 84.3,
+          "viewsPerDay": 83.8,
           "outlier": 0.15,
           "engRate": 9.3,
           "dailyViews": {
@@ -4152,11 +4152,11 @@
           "thumbnail": "https://i.ytimg.com/vi/BVMbXMMHUhg/mqdefault.jpg",
           "durationSec": 62,
           "isShort": true,
-          "views": 12177,
+          "views": 12178,
           "likes": 374,
           "comments": 3,
-          "viewsToday": 3,
-          "viewsPerDay": 594.5,
+          "viewsToday": 4,
+          "viewsPerDay": 591.1,
           "outlier": 1.13,
           "engRate": 3.1,
           "dailyViews": {
@@ -4170,7 +4170,7 @@
             "2026-12-17": 12171,
             "2026-12-18": 12172,
             "2026-12-19": 12174,
-            "2026-12-20": 12177
+            "2026-12-20": 12178
           }
         },
         {
@@ -4180,12 +4180,12 @@
           "thumbnail": "https://i.ytimg.com/vi/qxRLF7duJqU/mqdefault.jpg",
           "durationSec": 59,
           "isShort": true,
-          "views": 55028,
+          "views": 55030,
           "likes": 1079,
           "comments": 4,
-          "viewsToday": 12,
-          "viewsPerDay": 2648.7,
-          "outlier": 5.11,
+          "viewsToday": 14,
+          "viewsPerDay": 2633.6,
+          "outlier": 5.09,
           "engRate": 1.97,
           "dailyViews": {
             "2026-12-10": 54648,
@@ -4198,7 +4198,7 @@
             "2026-12-17": 54947,
             "2026-12-18": 54978,
             "2026-12-19": 55016,
-            "2026-12-20": 55028
+            "2026-12-20": 55030
           }
         },
         {
@@ -4212,7 +4212,7 @@
           "likes": 58,
           "comments": 1,
           "viewsToday": 0,
-          "viewsPerDay": 110.1,
+          "viewsPerDay": 109.5,
           "outlier": 0.22,
           "engRate": 2.49,
           "dailyViews": {
@@ -4240,7 +4240,7 @@
           "likes": 43,
           "comments": 1,
           "viewsToday": 0,
-          "viewsPerDay": 75.6,
+          "viewsPerDay": 75.2,
           "outlier": 0.15,
           "engRate": 2.67,
           "dailyViews": {
@@ -4268,7 +4268,7 @@
           "likes": 55,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 87.8,
+          "viewsPerDay": 87.3,
           "outlier": 0.18,
           "engRate": 2.79,
           "dailyViews": {
@@ -4296,7 +4296,7 @@
           "likes": 59,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 75.7,
+          "viewsPerDay": 75.3,
           "outlier": 0.16,
           "engRate": 3.42,
           "dailyViews": {
@@ -4324,8 +4324,8 @@
           "likes": 632,
           "comments": 6,
           "viewsToday": 0,
-          "viewsPerDay": 1378.6,
-          "outlier": 3.01,
+          "viewsPerDay": 1371.6,
+          "outlier": 2.99,
           "engRate": 1.97,
           "dailyViews": {
             "2026-12-10": 32358,
@@ -4352,7 +4352,7 @@
           "likes": 53,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 59.6,
+          "viewsPerDay": 59.3,
           "outlier": 0.13,
           "engRate": 3.74,
           "dailyViews": {
@@ -4380,7 +4380,7 @@
           "likes": 124,
           "comments": 0,
           "viewsToday": 2,
-          "viewsPerDay": 161.2,
+          "viewsPerDay": 160.5,
           "outlier": 0.37,
           "engRate": 3.14,
           "dailyViews": {
@@ -4408,7 +4408,7 @@
           "likes": 170,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 144.2,
+          "viewsPerDay": 143.5,
           "outlier": 0.33,
           "engRate": 4.78,
           "dailyViews": {
@@ -4436,7 +4436,7 @@
           "likes": 52,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 60.1,
+          "viewsPerDay": 59.8,
           "outlier": 0.14,
           "engRate": 3.49,
           "dailyViews": {
@@ -4492,7 +4492,7 @@
           "likes": 50,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 51.4,
+          "viewsPerDay": 51.1,
           "outlier": 0.12,
           "engRate": 3.78,
           "dailyViews": {
@@ -4520,7 +4520,7 @@
           "likes": 104,
           "comments": 3,
           "viewsToday": 0,
-          "viewsPerDay": 142.6,
+          "viewsPerDay": 142.0,
           "outlier": 0.35,
           "engRate": 2.82,
           "dailyViews": {
@@ -4548,7 +4548,7 @@
           "likes": 79,
           "comments": 1,
           "viewsToday": 0,
-          "viewsPerDay": 77.4,
+          "viewsPerDay": 77.1,
           "outlier": 0.19,
           "engRate": 3.86,
           "dailyViews": {
@@ -4570,7 +4570,7 @@
     "kwajamapen": {
       "id": "kwajamapen",
       "title": "กว่าจะมาเป็น",
-      "avgViews": 3007.8,
+      "avgViews": 3017.7,
       "totalFetched": 46,
       "videos": [
         {
@@ -4580,16 +4580,16 @@
           "thumbnail": "https://i.ytimg.com/vi/9kPDCB0e31Y/mqdefault.jpg",
           "durationSec": 50,
           "isShort": true,
-          "views": 1014,
-          "likes": 15,
+          "views": 1052,
+          "likes": 16,
           "comments": 0,
-          "viewsToday": 887,
-          "viewsPerDay": 1014.0,
-          "outlier": 0.34,
-          "engRate": 1.48,
+          "viewsToday": 925,
+          "viewsPerDay": 1052.0,
+          "outlier": 0.35,
+          "engRate": 1.52,
           "dailyViews": {
             "2026-12-19": 127,
-            "2026-12-20": 1014
+            "2026-12-20": 1052
           }
         },
         {
@@ -4618,17 +4618,17 @@
           "thumbnail": "https://i.ytimg.com/vi/ctzw4NHg6GQ/mqdefault.jpg",
           "durationSec": 70,
           "isShort": false,
-          "views": 1223,
+          "views": 1228,
           "likes": 20,
           "comments": 1,
-          "viewsToday": 32,
-          "viewsPerDay": 812.8,
+          "viewsToday": 37,
+          "viewsPerDay": 755.8,
           "outlier": 0.41,
-          "engRate": 1.72,
+          "engRate": 1.71,
           "dailyViews": {
             "2026-12-18": 667,
             "2026-12-19": 1191,
-            "2026-12-20": 1223
+            "2026-12-20": 1228
           }
         },
         {
@@ -4642,7 +4642,7 @@
           "likes": 2,
           "comments": 1,
           "viewsToday": 12,
-          "viewsPerDay": 77.3,
+          "viewsPerDay": 71.7,
           "outlier": 0.04,
           "engRate": 2.54,
           "dailyViews": {
@@ -4658,18 +4658,18 @@
           "thumbnail": "https://i.ytimg.com/vi/luh_pqWp-fM/mqdefault.jpg",
           "durationSec": 54,
           "isShort": true,
-          "views": 2901,
-          "likes": 60,
+          "views": 2908,
+          "likes": 61,
           "comments": 2,
-          "viewsToday": 84,
-          "viewsPerDay": 1158.2,
+          "viewsToday": 91,
+          "viewsPerDay": 1107.9,
           "outlier": 0.96,
-          "engRate": 2.14,
+          "engRate": 2.17,
           "dailyViews": {
             "2026-12-17": 184,
             "2026-12-18": 2422,
             "2026-12-19": 2817,
-            "2026-12-20": 2901
+            "2026-12-20": 2908
           }
         },
         {
@@ -4683,7 +4683,7 @@
           "likes": 2,
           "comments": 0,
           "viewsToday": 29,
-          "viewsPerDay": 179.4,
+          "viewsPerDay": 171.2,
           "outlier": 0.15,
           "engRate": 0.44,
           "dailyViews": {
@@ -4700,19 +4700,19 @@
           "thumbnail": "https://i.ytimg.com/vi/HTnaCg5jbYs/mqdefault.jpg",
           "durationSec": 52,
           "isShort": true,
-          "views": 1937,
-          "likes": 35,
+          "views": 1948,
+          "likes": 36,
           "comments": 0,
-          "viewsToday": 17,
-          "viewsPerDay": 552.6,
-          "outlier": 0.64,
-          "engRate": 1.81,
+          "viewsToday": 28,
+          "viewsPerDay": 537.4,
+          "outlier": 0.65,
+          "engRate": 1.85,
           "dailyViews": {
             "2026-12-16": 1034,
             "2026-12-17": 1363,
             "2026-12-18": 1822,
             "2026-12-19": 1920,
-            "2026-12-20": 1937
+            "2026-12-20": 1948
           }
         },
         {
@@ -4722,11 +4722,11 @@
           "thumbnail": "https://i.ytimg.com/vi/A3rGCFmBTIw/mqdefault.jpg",
           "durationSec": 444,
           "isShort": false,
-          "views": 663,
+          "views": 672,
           "likes": 1,
           "comments": 0,
-          "viewsToday": 86,
-          "viewsPerDay": 188.1,
+          "viewsToday": 95,
+          "viewsPerDay": 184.3,
           "outlier": 0.22,
           "engRate": 0.15,
           "dailyViews": {
@@ -4734,7 +4734,7 @@
             "2026-12-17": 68,
             "2026-12-18": 204,
             "2026-12-19": 577,
-            "2026-12-20": 663
+            "2026-12-20": 672
           }
         },
         {
@@ -4748,7 +4748,7 @@
           "likes": 23,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 245.3,
+          "viewsPerDay": 238.9,
           "outlier": 0.37,
           "engRate": 2.08,
           "dailyViews": {
@@ -4766,11 +4766,11 @@
           "thumbnail": "https://i.ytimg.com/vi/SYlE20icLYI/mqdefault.jpg",
           "durationSec": 417,
           "isShort": false,
-          "views": 661,
+          "views": 662,
           "likes": 3,
           "comments": 0,
-          "viewsToday": 0,
-          "viewsPerDay": 146.1,
+          "viewsToday": 1,
+          "viewsPerDay": 142.5,
           "outlier": 0.22,
           "engRate": 0.45,
           "dailyViews": {
@@ -4778,7 +4778,7 @@
             "2026-12-17": 484,
             "2026-12-18": 594,
             "2026-12-19": 661,
-            "2026-12-20": 661
+            "2026-12-20": 662
           }
         },
         {
@@ -4792,8 +4792,8 @@
           "likes": 24,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 238.0,
-          "outlier": 0.44,
+          "viewsPerDay": 232.9,
+          "outlier": 0.43,
           "engRate": 1.83,
           "dailyViews": {
             "2026-12-15": 1160,
@@ -4811,11 +4811,11 @@
           "thumbnail": "https://i.ytimg.com/vi/zQAxTXeDXK0/mqdefault.jpg",
           "durationSec": 624,
           "isShort": false,
-          "views": 639,
+          "views": 640,
           "likes": 2,
           "comments": 1,
-          "viewsToday": 5,
-          "viewsPerDay": 115.6,
+          "viewsToday": 6,
+          "viewsPerDay": 113.4,
           "outlier": 0.21,
           "engRate": 0.47,
           "dailyViews": {
@@ -4824,7 +4824,7 @@
             "2026-12-17": 570,
             "2026-12-18": 627,
             "2026-12-19": 634,
-            "2026-12-20": 639
+            "2026-12-20": 640
           }
         },
         {
@@ -4838,7 +4838,7 @@
           "likes": 23,
           "comments": 1,
           "viewsToday": 0,
-          "viewsPerDay": 163.3,
+          "viewsPerDay": 160.3,
           "outlier": 0.34,
           "engRate": 2.32,
           "dailyViews": {
@@ -4862,7 +4862,7 @@
           "likes": 1,
           "comments": 0,
           "viewsToday": 8,
-          "viewsPerDay": 60.4,
+          "viewsPerDay": 59.2,
           "outlier": 0.13,
           "engRate": 0.26,
           "dailyViews": {
@@ -4886,7 +4886,7 @@
           "likes": 13,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 161.8,
+          "viewsPerDay": 159.0,
           "outlier": 0.36,
           "engRate": 1.19,
           "dailyViews": {
@@ -4907,12 +4907,12 @@
           "thumbnail": "https://i.ytimg.com/vi/O_HmoRieTM8/mqdefault.jpg",
           "durationSec": 2963,
           "isShort": false,
-          "views": 6512,
+          "views": 6527,
           "likes": 53,
           "comments": 3,
-          "viewsToday": 43,
-          "viewsPerDay": 960.1,
-          "outlier": 2.17,
+          "viewsToday": 58,
+          "viewsPerDay": 945.6,
+          "outlier": 2.16,
           "engRate": 0.86,
           "dailyViews": {
             "2026-12-13": 0,
@@ -4922,7 +4922,7 @@
             "2026-12-17": 5947,
             "2026-12-18": 6304,
             "2026-12-19": 6469,
-            "2026-12-20": 6512
+            "2026-12-20": 6527
           }
         },
         {
@@ -4936,7 +4936,7 @@
           "likes": 46,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 227.3,
+          "viewsPerDay": 223.7,
           "outlier": 0.57,
           "engRate": 2.7,
           "dailyViews": {
@@ -4958,11 +4958,11 @@
           "thumbnail": "https://i.ytimg.com/vi/UziIXtHIZ_E/mqdefault.jpg",
           "durationSec": 449,
           "isShort": false,
-          "views": 1584,
+          "views": 1588,
           "likes": 7,
           "comments": 0,
-          "viewsToday": 3,
-          "viewsPerDay": 210.5,
+          "viewsToday": 7,
+          "viewsPerDay": 207.7,
           "outlier": 0.53,
           "engRate": 0.44,
           "dailyViews": {
@@ -4974,7 +4974,7 @@
             "2026-12-17": 1573,
             "2026-12-18": 1576,
             "2026-12-19": 1581,
-            "2026-12-20": 1584
+            "2026-12-20": 1588
           }
         },
         {
@@ -4984,13 +4984,13 @@
           "thumbnail": "https://i.ytimg.com/vi/QqucSQE2Q2E/mqdefault.jpg",
           "durationSec": 57,
           "isShort": true,
-          "views": 1674,
+          "views": 1677,
           "likes": 49,
           "comments": 0,
-          "viewsToday": 5,
-          "viewsPerDay": 196.8,
+          "viewsToday": 8,
+          "viewsPerDay": 194.4,
           "outlier": 0.56,
-          "engRate": 2.93,
+          "engRate": 2.92,
           "dailyViews": {
             "2026-12-12": 1397,
             "2026-12-13": 1554,
@@ -5000,7 +5000,7 @@
             "2026-12-17": 1634,
             "2026-12-18": 1663,
             "2026-12-19": 1669,
-            "2026-12-20": 1674
+            "2026-12-20": 1677
           }
         },
         {
@@ -5014,7 +5014,7 @@
           "likes": 4,
           "comments": 0,
           "viewsToday": 8,
-          "viewsPerDay": 99.1,
+          "viewsPerDay": 97.7,
           "outlier": 0.28,
           "engRate": 0.47,
           "dailyViews": {
@@ -5040,7 +5040,7 @@
           "likes": 41,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 199.4,
+          "viewsPerDay": 196.7,
           "outlier": 0.58,
           "engRate": 2.34,
           "dailyViews": {
@@ -5066,7 +5066,7 @@
           "likes": 12,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 339.5,
+          "viewsPerDay": 334.9,
           "outlier": 0.99,
           "engRate": 0.4,
           "dailyViews": {
@@ -5093,7 +5093,7 @@
           "likes": 4,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 56.1,
+          "viewsPerDay": 55.4,
           "outlier": 0.17,
           "engRate": 0.78,
           "dailyViews": {
@@ -5120,7 +5120,7 @@
           "likes": 37,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 124.1,
+          "viewsPerDay": 122.5,
           "outlier": 0.38,
           "engRate": 3.26,
           "dailyViews": {
@@ -5147,8 +5147,8 @@
           "likes": 27,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 127.8,
-          "outlier": 0.42,
+          "viewsPerDay": 126.2,
+          "outlier": 0.41,
           "engRate": 2.16,
           "dailyViews": {
             "2026-12-10": 443,
@@ -5175,7 +5175,7 @@
           "likes": 17,
           "comments": 1,
           "viewsToday": 2,
-          "viewsPerDay": 307.1,
+          "viewsPerDay": 303.3,
           "outlier": 1.0,
           "engRate": 0.6,
           "dailyViews": {
@@ -5199,12 +5199,12 @@
           "thumbnail": "https://i.ytimg.com/vi/j05mQEsJJjU/mqdefault.jpg",
           "durationSec": 3485,
           "isShort": false,
-          "views": 59833,
-          "likes": 382,
+          "views": 60192,
+          "likes": 386,
           "comments": 16,
-          "viewsToday": 1602,
-          "viewsPerDay": 5764.9,
-          "outlier": 19.89,
+          "viewsToday": 1961,
+          "viewsPerDay": 5733.2,
+          "outlier": 19.95,
           "engRate": 0.67,
           "dailyViews": {
             "2026-12-10": 2471,
@@ -5217,7 +5217,7 @@
             "2026-12-17": 47478,
             "2026-12-18": 53409,
             "2026-12-19": 58231,
-            "2026-12-20": 59833
+            "2026-12-20": 60192
           }
         },
         {
@@ -5231,7 +5231,7 @@
           "likes": 14,
           "comments": 2,
           "viewsToday": 0,
-          "viewsPerDay": 202.0,
+          "viewsPerDay": 199.8,
           "outlier": 0.72,
           "engRate": 0.74,
           "dailyViews": {
@@ -5259,7 +5259,7 @@
           "likes": 37,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 151.8,
+          "viewsPerDay": 150.1,
           "outlier": 0.54,
           "engRate": 2.27,
           "dailyViews": {
@@ -5287,7 +5287,7 @@
           "likes": 5,
           "comments": 2,
           "viewsToday": 0,
-          "viewsPerDay": 42.2,
+          "viewsPerDay": 41.8,
           "outlier": 0.18,
           "engRate": 1.31,
           "dailyViews": {
@@ -5315,8 +5315,8 @@
           "likes": 47,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 138.7,
-          "outlier": 0.59,
+          "viewsPerDay": 137.4,
+          "outlier": 0.58,
           "engRate": 2.67,
           "dailyViews": {
             "2026-12-10": 1733,
@@ -5343,7 +5343,7 @@
           "likes": 25,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 86.2,
+          "viewsPerDay": 85.5,
           "outlier": 0.39,
           "engRate": 2.13,
           "dailyViews": {
@@ -5371,8 +5371,8 @@
           "likes": 128,
           "comments": 5,
           "viewsToday": 31,
-          "viewsPerDay": 797.0,
-          "outlier": 3.65,
+          "viewsPerDay": 790.1,
+          "outlier": 3.64,
           "engRate": 1.21,
           "dailyViews": {
             "2026-12-10": 7244,
@@ -5399,7 +5399,7 @@
           "likes": 30,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 114.4,
+          "viewsPerDay": 113.4,
           "outlier": 0.52,
           "engRate": 1.9,
           "dailyViews": {
@@ -5427,7 +5427,7 @@
           "likes": 44,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 122.4,
+          "viewsPerDay": 121.4,
           "outlier": 0.59,
           "engRate": 2.47,
           "dailyViews": {
@@ -5455,7 +5455,7 @@
           "likes": 29,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 94.5,
+          "viewsPerDay": 93.8,
           "outlier": 0.46,
           "engRate": 2.09,
           "dailyViews": {
@@ -5483,7 +5483,7 @@
           "likes": 22,
           "comments": 3,
           "viewsToday": 9,
-          "viewsPerDay": 174.8,
+          "viewsPerDay": 173.4,
           "outlier": 0.85,
           "engRate": 0.98,
           "dailyViews": {
@@ -5511,7 +5511,7 @@
           "likes": 0,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 323.0,
+          "viewsPerDay": 320.3,
           "outlier": 1.57,
           "engRate": 0.0,
           "dailyViews": {
@@ -5539,7 +5539,7 @@
           "likes": 26,
           "comments": 1,
           "viewsToday": 0,
-          "viewsPerDay": 86.0,
+          "viewsPerDay": 85.3,
           "outlier": 0.42,
           "engRate": 2.12,
           "dailyViews": {
@@ -5567,7 +5567,7 @@
           "likes": 44,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 147.7,
+          "viewsPerDay": 146.6,
           "outlier": 0.76,
           "engRate": 1.91,
           "dailyViews": {
@@ -5595,7 +5595,7 @@
           "likes": 44,
           "comments": 0,
           "viewsToday": 0,
-          "viewsPerDay": 130.7,
+          "viewsPerDay": 129.7,
           "outlier": 0.68,
           "engRate": 2.15,
           "dailyViews": {
@@ -5623,7 +5623,7 @@
           "likes": 28,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 57.7,
+          "viewsPerDay": 57.3,
           "outlier": 0.31,
           "engRate": 3.03,
           "dailyViews": {
@@ -5651,7 +5651,7 @@
           "likes": 5,
           "comments": 1,
           "viewsToday": 0,
-          "viewsPerDay": 20.0,
+          "viewsPerDay": 19.9,
           "outlier": 0.11,
           "engRate": 1.82,
           "dailyViews": {
@@ -5679,8 +5679,8 @@
           "likes": 32,
           "comments": 0,
           "viewsToday": 1,
-          "viewsPerDay": 137.4,
-          "outlier": 0.76,
+          "viewsPerDay": 136.4,
+          "outlier": 0.75,
           "engRate": 1.41,
           "dailyViews": {
             "2026-12-10": 2262,
@@ -5707,7 +5707,7 @@
           "likes": 20,
           "comments": 1,
           "viewsToday": 0,
-          "viewsPerDay": 94.0,
+          "viewsPerDay": 93.4,
           "outlier": 0.52,
           "engRate": 1.34,
           "dailyViews": {
