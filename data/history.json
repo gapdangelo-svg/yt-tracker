@@ -1,6 +1,6 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-29T12:54:07+07:00",
+  "updatedAt": "2026-12-29T21:03:15+07:00",
   "channels": {
     "ruengmeeyoowa": {
       "id": "ruengmeeyoowa",
@@ -256,9 +256,9 @@
         },
         {
           "date": "2026-12-29",
-          "subscribers": 1310,
+          "subscribers": 1330,
           "views": 1008549,
-          "videos": 84
+          "videos": 85
         }
       ]
     },
@@ -388,7 +388,7 @@
           "date": "2026-12-29",
           "subscribers": 321,
           "views": 167500,
-          "videos": 57
+          "videos": 59
         }
       ]
     }
